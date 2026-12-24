@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-uvault-status"
+description = "Enables the uvault_status command without any pre-configured scope."
+commands.allow = ["uvault_status"]
+
+[[permission]]
+identifier = "deny-uvault-status"
+description = "Denies the uvault_status command without any pre-configured scope."
+commands.deny = ["uvault_status"]

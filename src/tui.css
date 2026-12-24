@@ -1,0 +1,440 @@
+@font-face {
+  font-family: "Departure Mono";
+  src: url("./assets/fonts/departure-mono/DepartureMono-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root[data-ui="tui"] {
+  /* TUI takes its colours from the active theme (Neón violeta, Drácula…, light or dark): it only flattens them.
+     The theme's own variables are left alone, so the terminal/ANSI palette and every theme keep working. */
+  --tui-paper: var(--background);
+  --tui-ink: var(--foreground);
+  --tui-panel: var(--card);
+  --tui-raised: var(--secondary);
+  --tui-faint: var(--muted-foreground);
+  --tui-line: color-mix(in srgb, var(--tui-ink) 28%, transparent);
+  --tui-hover: color-mix(in srgb, var(--tui-ink) 12%, var(--tui-paper));
+  --tui-danger: var(--destructive);
+  /* inverse video for selected items: the theme's accent with its own ink */
+  --tui-select: var(--tint);
+  --tui-select-ink: var(--tint-ink);
+  --tui-font: "Departure Mono", "Cascadia Mono", Consolas, monospace;
+  --tui-fringe: -1px 0 rgb(0 140 255 / 50%), 1px 0 rgb(255 170 0 / 45%);
+
+  --radius: 0 !important;
+  --f-line: var(--tui-line) !important;
+  --window: var(--tui-panel);
+  --glass: var(--tui-panel);
+  --glass-strong: var(--tui-panel);
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+  --font-ui: var(--tui-font);
+  --font-display: var(--tui-font);
+  --font-weight-normal: 400;
+  --font-weight-medium: 400;
+  --font-weight-semibold: 400;
+  --font-weight-bold: 400;
+  --font-weight-extrabold: 400;
+  background-color: var(--tui-paper);
+  -webkit-font-smoothing: none;
+  text-rendering: auto;
+}
+
+:root[data-ui="tui"].light {
+  --tui-fringe: none;
+}
+
+:root[data-ui="tui"] body {
+  font-weight: 400;
+  letter-spacing: .035em;
+  text-shadow: none;
+  transition: none;
+}
+
+:root[data-ui="tui"] :where(button, label, h1, h2, h3, [role="menuitem"], [role="tab"]) {
+  text-transform: uppercase;
+}
+
+:root[data-ui="tui"] :where(.xterm, .cm-editor, [contenteditable], .prose) * {
+  text-transform: none;
+}
+
+:root[data-ui="tui"] :where(.app-root, button, input, select, textarea, [data-native-overlay],
+  .settings-panel, .settings-aside, .settings-card, .settings-input, .seg, .seg-thumb, .glass, .hud-glass,
+  .menu-panel, .menu-glass, .widget-window,
+  .dock-menu, .ios-switch, .ios-switch-knob, .wb-doc-tab, [role="menu"], [role="listbox"], [role="tooltip"]) {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+:root[data-ui="tui"] ::selection {
+  background-color: var(--tui-select);
+  color: var(--tui-select-ink);
+}
+
+:root[data-ui="tui"] :focus-visible {
+  outline: 1px dashed var(--tui-ink);
+  outline-offset: 2px;
+}
+
+:root[data-ui="tui"] :is(input, textarea, select):focus-visible {
+  outline: 1px solid var(--tui-ink);
+  outline-offset: -1px;
+}
+
+:root[data-ui="tui"] .app-wallpaper {
+  visibility: hidden;
+}
+
+:root[data-ui="tui"] .app-root[data-wallpaper] .app-main,
+:root[data-ui="tui"] :is(.app-root, .app-main) {
+  background: var(--tui-paper);
+}
+
+:root[data-ui="tui"] .app-main {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+}
+
+:root[data-ui="tui"] .app-topbar {
+  border-bottom: 1px solid var(--tui-line);
+  background: var(--tui-paper);
+}
+
+:root[data-ui="tui"] .canvas-grid {
+  background-image: none;
+}
+
+:root[data-ui="tui"] .xterm-helper-textarea:focus-visible {
+  outline: none;
+}
+
+:root[data-ui="tui"] .xterm-screen {
+  filter: none;
+}
+
+:root[data-ui="tui"] :is(.settings-panel, .widget-window, .menu-panel, .menu-glass, .dock-menu) {
+  border-color: var(--tui-line);
+}
+
+:root[data-ui="tui"] :is(.settings-panel, .menu-panel, .menu-glass, .dock-menu) {
+  background-color: var(--tui-panel);
+}
+
+:root[data-ui="tui"] :is(.app-topbar, .settings-panel) .seg {
+  border: 1px solid var(--tui-line);
+  background-color: var(--tui-paper);
+}
+
+:root[data-ui="tui"] :is(.app-topbar, .settings-panel) .seg > .seg-thumb {
+  background-color: var(--tui-select) !important;
+  border-color: var(--tui-select);
+  box-shadow: none !important;
+}
+
+:root[data-ui="tui"] :is(.app-topbar, .settings-panel) .seg > :is([aria-pressed="true"], [aria-selected="true"], [data-active="true"]) {
+  color: var(--tui-select-ink) !important;
+  border-radius: 0;
+  box-shadow: none !important;
+}
+
+:root[data-ui="tui"] .settings-panel .settings-row.flex:has(> div > .seg) {
+  display: grid;
+  justify-content: stretch;
+  gap: 8px;
+}
+
+:root[data-ui="tui"] .settings-panel .seg {
+  max-width: 100%;
+  flex-wrap: wrap;
+}
+
+:root[data-ui="tui"] .settings-panel .seg > button {
+  padding-inline: 9px;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+:root[data-ui="tui"] :is(.terminal-tab, .terminal-tabs, .bot-settings-panel) {
+  border-radius: 0;
+}
+
+:root[data-ui="tui"] :is(.terminal-tab, .terminal-tabs) {
+  box-shadow: none;
+}
+
+:root[data-ui="tui"] .app-topbar button {
+  letter-spacing: .015em;
+}
+
+:root[data-ui="tui"] .settings-panel h2::after,
+:root[data-ui="tui"] .bots-aside h2::after {
+  content: "_";
+  margin-inline-start: .25em;
+  animation: tui-blink 1s steps(1) infinite;
+}
+
+:root[data-ui="tui"] ::-webkit-scrollbar-thumb {
+  border-radius: 0;
+}
+
+/* Full-window top-layer dialog, shared by startup and switching to TUI. */
+:root:has(.tui-boot:modal) {
+  overflow: hidden;
+}
+
+.tui-boot {
+  position: fixed;
+  inset: 0;
+  max-width: none;
+  max-height: none;
+  width: 100vw;
+  height: 100vh;
+  zoom: calc(1 / var(--app-zoom));
+  margin: 0;
+  border: 0;
+  padding: 0;
+  overflow: hidden;
+  outline: none;
+  background: var(--tui-paper);
+  color: var(--tui-ink);
+  font: 400 11px/1.4 var(--tui-font);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  text-shadow: var(--tui-fringe);
+  user-select: none;
+}
+
+.tui-boot::backdrop {
+  background: transparent;
+}
+
+.tui-boot[data-fading] {
+  opacity: 0;
+  transition: opacity .25s steps(4);
+}
+
+.tui-boot-loader {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  width: min(326px, calc(100% - 32px));
+  display: grid;
+  gap: 8px;
+}
+
+.tui-boot-bar {
+  display: grid;
+  grid-template-columns: repeat(20, minmax(0, 1fr));
+  gap: 5px;
+  height: 34px;
+  border: 1px solid var(--tui-ink);
+  padding: 4px;
+}
+
+.tui-boot-bar [data-filled] {
+  background: var(--tui-ink);
+}
+
+.tui-boot-percent,
+.tui-boot-brand {
+  text-align: center;
+}
+
+.tui-boot-brand {
+  margin-top: 28px;
+  color: var(--tui-faint);
+  line-height: 18px;
+}
+
+.tui-boot-line {
+  position: absolute;
+  inset: 0 auto 0 50%;
+  width: 1px;
+  background: var(--tui-ink);
+  opacity: .75;
+}
+
+.tui-boot-line[data-side="left"] {
+  --tui-line-target: 0%;
+}
+
+.tui-boot-line[data-side="right"] {
+  --tui-line-target: calc(100% - 1px);
+}
+
+.tui-boot-line[data-side] {
+  animation: tui-spread .6s cubic-bezier(.6, 0, .3, 1) both;
+}
+
+.tui-boot-terminal {
+  position: absolute;
+  inset: 0 0 28px;
+  overflow: hidden;
+  padding: 16px;
+  container-type: size;
+}
+
+.tui-boot :is(.tui-boot-logo, .tui-boot-log) {
+  font-family: inherit;
+  white-space: pre;
+  margin: 0;
+}
+
+.tui-boot .tui-boot-logo {
+  height: 27em;
+  margin-bottom: 18px;
+  font-size: min(11px, 2.1cqh);
+  line-height: 1;
+}
+
+.tui-boot .tui-boot-log {
+  font-size: min(11px, 2.1cqh);
+  line-height: min(16px, 2.95cqh);
+}
+
+.tui-boot-footer {
+  position: absolute;
+  inset: auto 16px 0;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.tui-boot-footer button {
+  width: 200px;
+  border: 1px solid var(--tui-ink);
+  border-bottom: 0;
+  padding: 4px 8px;
+  text-align: start;
+  cursor: pointer;
+}
+
+.tui-boot-footer button::after {
+  content: "^";
+  float: right;
+}
+
+.tui-boot-footer span {
+  color: var(--tui-faint);
+  text-decoration: underline;
+}
+
+.tui-boot[data-phase="split"] :is(.tui-boot-terminal, .tui-boot-footer) {
+  animation: tui-reveal .6s cubic-bezier(.6, 0, .3, 1) both;
+}
+
+.tui-cursor {
+  animation: tui-blink 1s steps(1) infinite;
+}
+
+@keyframes tui-spread {
+  to { left: var(--tui-line-target); }
+}
+
+@keyframes tui-reveal {
+  from { clip-path: inset(0 50%); }
+  to { clip-path: inset(0 0); }
+}
+
+@keyframes tui-blink {
+  50% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-ui="tui"] :is(.settings-panel, .bots-aside) h2::after {
+    animation: none;
+  }
+}
+
+/* ---------- icons: drawn on the pixel grid like Departure Mono ----------
+   Line icons (lucide and the app's own 24x24 line icons) get a 1px stroke that ignores the icon's scale, square ends,
+   sharp corners and no anti-aliasing. Coloured marks, avatars, CLI sprites and progress rings are left alone. */
+:root[data-ui="tui"] :is(svg.lucide, svg[viewBox="0 0 24 24"][stroke="currentColor"]) {
+  shape-rendering: crispEdges;
+  stroke-linecap: square;
+  stroke-linejoin: miter;
+}
+
+:root[data-ui="tui"] :is(svg.lucide, svg[viewBox="0 0 24 24"][stroke="currentColor"]) :is(path, line, polyline, polygon, circle, ellipse, rect) {
+  vector-effect: non-scaling-stroke;
+  stroke-width: 1px;
+}
+
+:root[data-ui="tui"] :is(svg.lucide, svg[viewBox="0 0 24 24"][stroke="currentColor"]):is([stroke-width="2.5"], [stroke-width="2.75"], [stroke-width="3"]) :is(path, line, polyline, polygon, circle, ellipse, rect) {
+  stroke-width: 2px;
+}
+
+:root[data-ui="tui"] :is(svg.lucide, svg[viewBox="0 0 24 24"][stroke="currentColor"]) rect {
+  rx: 0;
+  ry: 0;
+}
+
+/* ---------- motion: an old system draws each state at once ----------
+   Every transition and entrance/exit animation ends the moment it starts (0s keeps the final state and still fires
+   animationend). Exempt, and moving as in every other style: the TUI boot, bots (avatars, the Bots family) and the
+   terminal's AI agents (CLI sprites, Clawd, agent spinners and status dots, pilot, live agent marks). */
+:root[data-ui="tui"] :not(:is(.tui-boot, .bot-avatar, .bs-avatar, .bots-family, .cli-agent-sprite, .cli-agent-motion, .clawd-sprite,
+    .terminal-nav-agent-spinner, .terminal-nav-collapsed-dot, .terminal-nav-process-dot, .halo, .terminal-tab-spinner, .pilot-spin, .wb-agent-mark,
+    .animate-spin, .animate-pulse, .vault-spin, .wb-spinner, .desktop-spin, .tx-spinner, .load-line, .wb-busy-line, .tx-gutter,
+    .terminal-recording-dot, .wb-live-dot, .settings-row-flash),
+  :is(.tui-boot, .bot-avatar, .bs-avatar, .bots-family, .cli-agent-sprite, .cli-agent-motion, .clawd-sprite) *),
+:root[data-ui="tui"] :not(:is(.tui-boot, .bot-avatar, .bs-avatar, .bots-family, .cli-agent-sprite, .cli-agent-motion, .clawd-sprite,
+    .terminal-nav-agent-spinner, .terminal-nav-collapsed-dot, .terminal-nav-process-dot, .halo, .terminal-tab-spinner, .pilot-spin, .wb-agent-mark,
+    .animate-spin, .animate-pulse, .vault-spin, .wb-spinner, .desktop-spin, .tx-spinner, .load-line, .wb-busy-line, .tx-gutter,
+    .terminal-recording-dot, .wb-live-dot, .settings-row-flash),
+  :is(.tui-boot, .bot-avatar, .bs-avatar, .bots-family, .cli-agent-sprite, .cli-agent-motion, .clawd-sprite) *)::before,
+:root[data-ui="tui"] :not(:is(.tui-boot, .bot-avatar, .bs-avatar, .bots-family, .cli-agent-sprite, .cli-agent-motion, .clawd-sprite,
+    .terminal-nav-agent-spinner, .terminal-nav-collapsed-dot, .terminal-nav-process-dot, .halo, .terminal-tab-spinner, .pilot-spin, .wb-agent-mark,
+    .animate-spin, .animate-pulse, .vault-spin, .wb-spinner, .desktop-spin, .tx-spinner, .load-line, .wb-busy-line, .tx-gutter,
+    .terminal-recording-dot, .wb-live-dot, .settings-row-flash),
+  :is(.tui-boot, .bot-avatar, .bs-avatar, .bots-family, .cli-agent-sprite, .cli-agent-motion, .clawd-sprite) *)::after {
+  transition-duration: 0s !important;
+  transition-delay: 0s !important;
+  animation-duration: 0s !important;
+  animation-delay: 0s !important;
+  scroll-behavior: auto !important;
+}
+
+/* Loading and live indicators keep going, but in jumps, like a |/-\ spinner. */
+:root[data-ui="tui"] :is(.animate-spin, .vault-spin, .wb-spinner, .desktop-spin, .tx-spinner) {
+  animation-timing-function: steps(8) !important;
+}
+
+:root[data-ui="tui"] .load-line::after,
+:root[data-ui="tui"] .wb-busy-line::before {
+  animation-timing-function: steps(10) !important;
+}
+
+:root[data-ui="tui"] :is(.animate-pulse, .terminal-recording-dot, .wb-live-dot, .settings-row-flash),
+:root[data-ui="tui"] .tx-gutter::before {
+  animation-timing-function: steps(1) !important;
+}
+
+/* the heading's blinking cursor already blinks in one jump */
+:root[data-ui="tui"] :is(.settings-panel, .bots-aside) h2::after {
+  animation: tui-blink 1s steps(1) infinite !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-ui="tui"] :is(.settings-panel, .bots-aside) h2::after {
+    animation: none !important;
+  }
+}
+
+/* the selected view button is filled with the accent: its icon takes the accent's ink, like its label */
+:root[data-ui="tui"] .app-topbar .view-switch > .view-switch-btn[aria-pressed="true"] svg {
+  color: var(--tui-select-ink);
+}
+
+/* split terminal panes: square cards, like every other TUI box */
+:root[data-ui="tui"] .terminal-pane::after,
+:root[data-ui="tui"] .terminal-pane > :is([data-terminal-presentation=terminal], .terminal-browser-pane, .terminal-notes-pane),
+:root[data-ui="tui"] .terminal-content {
+  border-radius: 0 !important;
+}

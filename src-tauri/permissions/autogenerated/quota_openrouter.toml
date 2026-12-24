@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-quota-openrouter"
+description = "Enables the quota_openrouter command without any pre-configured scope."
+commands.allow = ["quota_openrouter"]
+
+[[permission]]
+identifier = "deny-quota-openrouter"
+description = "Denies the quota_openrouter command without any pre-configured scope."
+commands.deny = ["quota_openrouter"]

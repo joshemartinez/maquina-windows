@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-android-apps-get-scrcpy"
+description = "Enables the android_apps_get_scrcpy command without any pre-configured scope."
+commands.allow = ["android_apps_get_scrcpy"]
+
+[[permission]]
+identifier = "deny-android-apps-get-scrcpy"
+description = "Denies the android_apps_get_scrcpy command without any pre-configured scope."
+commands.deny = ["android_apps_get_scrcpy"]

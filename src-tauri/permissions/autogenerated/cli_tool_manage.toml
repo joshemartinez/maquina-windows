@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-cli-tool-manage"
+description = "Enables the cli_tool_manage command without any pre-configured scope."
+commands.allow = ["cli_tool_manage"]
+
+[[permission]]
+identifier = "deny-cli-tool-manage"
+description = "Denies the cli_tool_manage command without any pre-configured scope."
+commands.deny = ["cli_tool_manage"]

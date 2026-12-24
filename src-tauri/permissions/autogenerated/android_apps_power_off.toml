@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-android-apps-power-off"
+description = "Enables the android_apps_power_off command without any pre-configured scope."
+commands.allow = ["android_apps_power_off"]
+
+[[permission]]
+identifier = "deny-android-apps-power-off"
+description = "Denies the android_apps_power_off command without any pre-configured scope."
+commands.deny = ["android_apps_power_off"]

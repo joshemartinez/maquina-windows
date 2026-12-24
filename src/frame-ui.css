@@ -1,0 +1,116 @@
+/* ------------------------------------------------------------------ */
+/* The frame, shared by every interface style.                        */
+/* Taller (data-ui="test", test-ui.css) introduced it: the top bar    */
+/* and the window edge are one darker frame, and everything else      */
+/* lives on a single rounded card set inside it, like a slate in its  */
+/* frame. Moderna, Vidrio and Optimizada take the same frame here;    */
+/* their own controls, menus, windows and colours stay as they were.  */
+/* Loaded after the style sheets so it wins over their bar and side   */
+/* panel shapes (Moderna/Vidrio used a floating capsule bar and       */
+/* floating side cards).                                              */
+/* ------------------------------------------------------------------ */
+
+:root:not([data-ui="test"]) {
+  /* every grey comes from the theme, as in Taller: the frame one step darker than the card it holds */
+  --f-frame: color-mix(in srgb, var(--background) 52%, #000);
+  --f-canvas: var(--background);
+  --f-line: color-mix(in srgb, var(--foreground) 7%, transparent);
+}
+
+:root:not([data-ui="test"]):not(.dark) {
+  --f-frame: color-mix(in srgb, var(--background) 95%, #000);
+  --f-line: color-mix(in srgb, var(--foreground) 9%, transparent);
+}
+
+/* ---------- the frame: the window edge and the top bar are one surface ---------- */
+
+:root:not([data-ui="test"]) .app-root {
+  background: var(--f-frame);
+}
+
+:root:not([data-ui="test"]) .app-topbar {
+  margin: 0;
+  height: 2.5rem;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  background: var(--f-frame);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: none;
+}
+
+/* ---------- the slate: one rounded card holds the whole view ---------- */
+
+:root:not([data-ui="test"]) .app-main {
+  margin: 0 5px 5px;
+  border: 1px solid var(--f-line);
+  border-radius: 14px;
+  background: var(--f-canvas);
+}
+
+/* with a wallpaper the card stays clear so the picture shows through */
+:root:not([data-ui="test"]) .app-root[data-wallpaper] .app-main {
+  background: transparent;
+}
+
+:root:not([data-ui="test"]) .app-root[data-wallpaper] {
+  background: var(--background);
+}
+
+/* full-window views sit on the card instead of painting their own floor */
+:root:not([data-ui="test"]) .bots-root.bg-black,
+:root:not([data-ui="test"]) .terminal-workbench {
+  background: transparent;
+}
+
+/* ---------- side panels: part of the card, divided by a hairline (no floating cards) ---------- */
+
+:root:not([data-ui="test"]) .bots-aside,
+:root:not([data-ui="test"]) .terminal-navigator,
+:root:not([data-ui="test"]) .terminal-sidebar-dock {
+  margin: 0;
+  border-width: 0;
+  border-radius: 0;
+  background-color: transparent !important;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: none;
+}
+
+:root:not([data-ui="test"]) .bots-aside,
+:root:not([data-ui="test"]) .terminal-navigator {
+  border-right: 1px solid var(--f-line) !important;
+}
+
+:root:not([data-ui="test"]) .terminal-sidebar-dock {
+  border-left: 1px solid var(--f-line) !important;
+}
+
+:root:not([data-ui="test"]) .bot-settings-panel {
+  background-color: transparent !important;
+  border-color: var(--f-line) !important;
+}
+
+/* ---------- near-black themes (pure black, OLED): frame and card are both black ---------- */
+/* applyThemeToDom sets data-deep-dark when the page is near-black; the card's edge then turns near-white so the
+   frame never disappears. Applies to every style, Taller included (this sheet loads after test-ui.css). */
+
+:root[data-deep-dark] .app-main {
+  border-color: rgba(240, 240, 240, 0.88);
+}
+
+/* the hairlines inside the card (side panels, tab bars, the terminal box) are 5–10 % white: visible on #141414,
+   lost on black. Near-black themes lift them to read like they do on the usual dark grey. !important because the
+   theme writes --border inline on <html>. */
+:root[data-deep-dark] {
+  --border: rgba(255, 255, 255, 0.16) !important;
+  --t-line: rgba(255, 255, 255, 0.13) !important;
+  --t-line-strong: rgba(255, 255, 255, 0.19) !important;
+  --f-line: rgba(255, 255, 255, 0.14) !important;
+}
+
+/* the terminal mixes its own line from --border and the page; on black that halves it again */
+:root[data-deep-dark] .terminal-workbench {
+  --terminal-chrome-line: rgba(255, 255, 255, 0.16);
+}

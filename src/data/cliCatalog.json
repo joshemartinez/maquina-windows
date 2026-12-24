@@ -1,0 +1,584 @@
+[
+  {
+    "id": "claude",
+    "name": "Claude Code",
+    "command": "claude",
+    "description": "Agente de Anthropic",
+    "docsUrl": "https://code.claude.com/docs/en/setup",
+    "methods": [
+      {
+        "manager": "npm",
+        "package": "@anthropic-ai/claude-code",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/claude.svg"
+  },
+  {
+    "id": "codex",
+    "name": "Codex CLI",
+    "command": "codex",
+    "description": "Agente de OpenAI",
+    "docsUrl": "https://github.com/openai/codex",
+    "methods": [
+      {
+        "manager": "npm",
+        "package": "@openai/codex",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/codex.svg"
+  },
+  {
+    "id": "deepseek-harness",
+    "name": "DeepSeek Harness",
+    "command": "dsh",
+    "description": "Harness de agentes de DeepSeek",
+    "docsUrl": "https://github.com/deepseek-ai/deepseek-harness",
+    "methods": [
+      {
+        "manager": "npm",
+        "package": "@deepseek-ai/dsh",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/deepseek-harness.svg",
+    "note": "Requiere Node.js 24.9.0 o superior. Inicia su interfaz con dsh web."
+  },
+  {
+    "id": "gemini",
+    "name": "Gemini CLI",
+    "command": "gemini",
+    "description": "Agente de Google Gemini",
+    "docsUrl": "https://github.com/google-gemini/gemini-cli",
+    "methods": [
+      {
+        "manager": "npm",
+        "package": "@google/gemini-cli",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/gemini.svg"
+  },
+  {
+    "id": "opencode",
+    "name": "OpenCode",
+    "command": "opencode",
+    "description": "Agente de código multiproveedor",
+    "docsUrl": "https://opencode.ai/docs/",
+    "methods": [
+      {
+        "manager": "npm",
+        "package": "@opencode/cli",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/opencode.svg",
+    "packageAliases": [
+      "opencode-ai"
+    ]
+  },
+  {
+    "id": "pi",
+    "name": "Pi",
+    "command": "pi",
+    "description": "Agente de código extensible",
+    "docsUrl": "https://github.com/earendil-works/pi",
+    "methods": [
+      {
+        "manager": "npm",
+        "package": "@earendil-works/pi-coding-agent",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/pi.svg",
+    "packageAliases": [
+      "@mariozechner/pi-coding-agent"
+    ]
+  },
+  {
+    "id": "qwen",
+    "name": "Qwen Code",
+    "command": "qwen",
+    "description": "Agente de código de Qwen",
+    "docsUrl": "https://github.com/QwenLM/qwen-code",
+    "methods": [
+      {
+        "manager": "npm",
+        "package": "@qwen-code/qwen-code",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/qwen.svg"
+  },
+  {
+    "id": "copilot",
+    "name": "GitHub Copilot CLI",
+    "command": "copilot",
+    "description": "Agente de terminal de GitHub",
+    "docsUrl": "https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli",
+    "methods": [
+      {
+        "manager": "npm",
+        "package": "@github/copilot",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/githubcopilot.svg"
+  },
+  {
+    "id": "continue",
+    "name": "Continue CLI",
+    "command": "cn",
+    "description": "Agente de código de Continue",
+    "docsUrl": "https://docs.continue.dev/guides/cli",
+    "methods": [
+      {
+        "manager": "npm",
+        "package": "@continuedev/cli",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/continue.svg"
+  },
+  {
+    "id": "cline",
+    "name": "Cline CLI",
+    "command": "cline",
+    "description": "Agente de código Cline",
+    "docsUrl": "https://docs.cline.bot/cline-cli/overview",
+    "methods": [
+      {
+        "manager": "npm",
+        "package": "cline",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/cline.svg"
+  },
+  {
+    "id": "kilo",
+    "name": "Kilo CLI",
+    "command": "kilo",
+    "description": "Agente de Kilo Code",
+    "docsUrl": "https://kilo.ai/docs/cli",
+    "methods": [
+      {
+        "manager": "npm",
+        "package": "@kilocode/cli",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/kilo.svg"
+  },
+  {
+    "id": "amp",
+    "name": "Amp",
+    "command": "amp",
+    "description": "Agente de Amp",
+    "docsUrl": "https://ampcode.com/manual",
+    "methods": [
+      {
+        "manager": "npm",
+        "package": "@sourcegraph/amp",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/amp.svg"
+  },
+  {
+    "id": "crush",
+    "name": "Crush",
+    "command": "crush",
+    "description": "Agente de código de Charm",
+    "docsUrl": "https://github.com/charmbracelet/crush",
+    "methods": [
+      {
+        "manager": "npm",
+        "package": "@charmland/crush",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/crush.svg"
+  },
+  {
+    "id": "openclaw",
+    "name": "OpenClaw",
+    "command": "openclaw",
+    "description": "Asistente y pasarela de agentes",
+    "docsUrl": "https://docs.openclaw.ai/install",
+    "methods": [
+      {
+        "manager": "npm",
+        "package": "openclaw",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/openclaw.svg"
+  },
+  {
+    "id": "mistral",
+    "name": "Mistral Vibe",
+    "command": "vibe",
+    "description": "Agente de código de Mistral",
+    "docsUrl": "https://github.com/mistralai/mistral-vibe",
+    "methods": [
+      {
+        "manager": "uv",
+        "package": "mistral-vibe",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "python": "3.12"
+      },
+      {
+        "manager": "pipx",
+        "package": "mistral-vibe",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/mistral.svg"
+  },
+  {
+    "id": "aider",
+    "name": "Aider",
+    "command": "aider",
+    "description": "Programación por parejas desde la terminal",
+    "docsUrl": "https://aider.chat/docs/install/uv.html",
+    "methods": [
+      {
+        "manager": "uv",
+        "package": "aider-chat",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "python": "3.12"
+      },
+      {
+        "manager": "pipx",
+        "package": "aider-chat",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/aider.svg"
+  },
+  {
+    "id": "openhands",
+    "name": "OpenHands CLI",
+    "command": "openhands",
+    "description": "Agente de desarrollo OpenHands",
+    "docsUrl": "https://docs.openhands.dev/openhands/usage/cli/installation",
+    "methods": [
+      {
+        "manager": "uv",
+        "package": "openhands",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "python": "3.12"
+      },
+      {
+        "manager": "pipx",
+        "package": "openhands",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/openhands.svg"
+  },
+  {
+    "id": "kimi",
+    "name": "Kimi CLI",
+    "command": "kimi",
+    "description": "Agente de Moonshot AI",
+    "docsUrl": "https://github.com/MoonshotAI/kimi-cli",
+    "methods": [
+      {
+        "manager": "uv",
+        "package": "kimi-cli",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "python": "3.12"
+      },
+      {
+        "manager": "pipx",
+        "package": "kimi-cli",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/kimi.svg"
+  },
+  {
+    "id": "hermes",
+    "name": "Hermes Agent",
+    "command": "hermes",
+    "description": "Agente de Nous Research",
+    "docsUrl": "https://hermes-agent.nousresearch.com/docs/getting-started/installation",
+    "methods": [
+      {
+        "manager": "uv",
+        "package": "hermes-agent",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "python": "3.12"
+      },
+      {
+        "manager": "pipx",
+        "package": "hermes-agent",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/hermes.svg"
+  },
+  {
+    "id": "nanobot",
+    "name": "Nanobot",
+    "command": "nanobot",
+    "description": "Asistente personal ligero",
+    "docsUrl": "https://github.com/HKUDS/nanobot",
+    "methods": [
+      {
+        "manager": "uv",
+        "package": "nanobot-ai",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "python": "3.12"
+      },
+      {
+        "manager": "pipx",
+        "package": "nanobot-ai",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/nanobot.svg"
+  },
+  {
+    "id": "interpreter",
+    "name": "Open Interpreter",
+    "command": "interpreter",
+    "description": "Asistente que ejecuta código local",
+    "docsUrl": "https://docs.openinterpreter.com/getting-started",
+    "methods": [
+      {
+        "manager": "uv",
+        "package": "open-interpreter",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "python": "3.12"
+      },
+      {
+        "manager": "pipx",
+        "package": "open-interpreter",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/interpreter.svg"
+  },
+  {
+    "id": "ollama",
+    "name": "Ollama",
+    "command": "ollama",
+    "description": "Ejecutor de modelos locales",
+    "docsUrl": "https://ollama.com/download",
+    "methods": [
+      {
+        "manager": "winget",
+        "package": "Ollama.Ollama",
+        "platforms": [
+          "windows"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/ollama.svg"
+  },
+  {
+    "id": "lmstudio",
+    "name": "LM Studio CLI",
+    "command": "lms",
+    "description": "Modelos locales y servidor API",
+    "docsUrl": "https://lmstudio.ai/docs/cli",
+    "methods": [
+      {
+        "manager": "winget",
+        "package": "ElementLabs.LMStudio",
+        "platforms": [
+          "windows"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/lmstudio.svg"
+  },
+  {
+    "id": "gh",
+    "name": "GitHub CLI",
+    "command": "gh",
+    "description": "Herramientas de GitHub",
+    "docsUrl": "https://cli.github.com/",
+    "methods": [
+      {
+        "manager": "winget",
+        "package": "GitHub.cli",
+        "platforms": [
+          "windows"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/github.svg"
+  },
+  {
+    "id": "goose",
+    "name": "Goose",
+    "command": "goose",
+    "description": "Agente de código de Block",
+    "docsUrl": "https://block.github.io/goose/docs/getting-started/installation",
+    "methods": [
+      {
+        "manager": "brew",
+        "package": "block-goose-cli",
+        "platforms": [
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/goose.svg"
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor Agent",
+    "command": "cursor-agent",
+    "description": "Agente de terminal de Cursor",
+    "docsUrl": "https://cursor.com/docs/cli/installation",
+    "methods": [],
+    "icon": "/integrations/clis/cursor.svg",
+    "note": "Instalador propio: usa la guía oficial para instalar o mantener esta CLI. La aplicación de escritorio no equivale a la CLI."
+  },
+  {
+    "id": "kiro",
+    "name": "Kiro CLI",
+    "command": "kiro-cli",
+    "description": "Agente de terminal de Kiro",
+    "docsUrl": "https://kiro.dev/docs/cli/",
+    "methods": [],
+    "icon": "/integrations/clis/kiro.svg",
+    "note": "Instalador propio: usa la guía oficial para instalar o mantener esta CLI. La aplicación de escritorio no equivale a la CLI."
+  },
+  {
+    "id": "antigravity",
+    "name": "Antigravity",
+    "command": "agy",
+    "description": "Herramientas de Google Antigravity",
+    "docsUrl": "https://antigravity.google/",
+    "methods": [
+      {
+        "manager": "winget",
+        "package": "Google.Antigravity",
+        "platforms": [
+          "windows"
+        ]
+      }
+    ],
+    "icon": "/integrations/clis/antigravity.svg"
+  }
+]

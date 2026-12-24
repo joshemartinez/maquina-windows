@@ -1,0 +1,46 @@
+.bots-welcome {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow-y: auto;
+  padding: 32px 24px;
+  text-align: center;
+}
+.bots-family {
+  position: relative;
+  flex-shrink: 0;
+  width: min(460px, 100%);
+  aspect-ratio: 2 / 1;
+  margin-bottom: 22px;
+  animation: bots-family-arrive 650ms ease-out both;
+}
+.bots-family-floor {
+  position: absolute;
+  inset: 65% 6% 0;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, color-mix(in srgb, var(--foreground) 5%, transparent), transparent 70%);
+  transform: scaleY(.55);
+}
+.bots-family-member { position: absolute; transform: translateX(-50%); aspect-ratio: 1; }
+/* recorded with 24px of room on every side of the 460 x 230 box (scripts/recordBotsWelcome.mjs) */
+.bots-family-video {
+  position: absolute;
+  left: -5.2174%;
+  top: -10.4348%;
+  width: 110.4348%;
+  height: 120.8696%;
+  max-width: none; /* the base styles cap img/video at 100% */
+  max-height: none;
+  pointer-events: none;
+  user-select: none;
+}
+.bots-welcome h2 { margin: 0; color: var(--foreground); font-size: 25px; font-weight: 600; letter-spacing: -.6px; }
+.bots-welcome p { max-width: 350px; margin: 12px 0 0; color: var(--muted-foreground); font-size: 13px; line-height: 1.8; text-wrap: pretty; }
+.bots-welcome-create { display: inline-flex; min-height: 40px; align-items: center; gap: 7px; margin-top: 24px; padding: 0 22px; border-radius: 999px; font-size: 13px; font-weight: 500; cursor: pointer; }
+.bots-welcome-create:focus-visible { outline: 2px solid var(--ring); outline-offset: 4px; }
+@keyframes bots-family-arrive { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@media (max-height: 560px) { .bots-welcome { justify-content: flex-start; } .bots-family { max-width: 330px; margin-bottom: 12px; } }
+@media (prefers-reduced-motion: reduce) { .bots-family, .bots-family * { animation: none !important; } }

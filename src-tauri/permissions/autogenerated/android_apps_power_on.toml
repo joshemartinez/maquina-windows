@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-android-apps-power-on"
+description = "Enables the android_apps_power_on command without any pre-configured scope."
+commands.allow = ["android_apps_power_on"]
+
+[[permission]]
+identifier = "deny-android-apps-power-on"
+description = "Denies the android_apps_power_on command without any pre-configured scope."
+commands.deny = ["android_apps_power_on"]

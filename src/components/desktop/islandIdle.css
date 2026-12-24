@@ -1,0 +1,183 @@
+/* What the dynamic island does at rest (IslandIdle.tsx). Everything is measured in --u, one point of the pill (37 pt
+   tall), and coloured from the island's own --island-accent / --island-fill / --island-ink.
+
+   Layering: the box makes no stacking context of its own, so on the island its parts sit among islandcn's layers: the
+   aurora (z-index -1) behind the pill, everything else (z-index 51, over islandcn's layer at 50) above the sensor's capsule that islandcn paints
+   over the resting pill. In a preview the box draws its own pill (.island-idle-fill, z-index 0) and isolates. */
+
+.island-idle { position: relative; border-radius: 999px; pointer-events: none; }
+.island-idle > *, .island-idle::before, .island-idle::after { pointer-events: none; }
+/* islandcn's own layer sits at z-index 50 */
+.island-idle > *, .island-idle::before, .island-idle::after { z-index: 51; }
+.island-idle.is-preview { isolation: isolate; width: calc(183 * var(--u)); height: calc(37 * var(--u)); flex: none; }
+.island-idle-fill { position: absolute; inset: 0; border-radius: inherit; background: var(--island-fill); z-index: 0 !important;
+  box-shadow: 0 0 0 calc(1.5 * var(--u)) color-mix(in srgb, var(--island-ink) 16%, transparent); }
+
+/* What turns or drifts is a still picture moved by the GPU inside a part that masks it. Animating the gradient itself
+   painted the island again on every frame of the screen, all day long. */
+.island-idle-ring, .island-idle-aura { overflow: hidden; }
+.island-idle-ring > i, .island-idle-aura > i { position: absolute; left: 50%; top: 50%; width: calc(420 * var(--u)); height: calc(420 * var(--u)); margin: calc(-210 * var(--u)) 0 0 calc(-210 * var(--u)); }
+
+/* breathe: a light round the edge and a glow drifting inside; edge: only the light, thinner and slower */
+.island-idle:is([data-style="breathe"], [data-style="edge"]) > .island-idle-ring {
+  position: absolute; inset: 0; border-radius: inherit; padding: calc(2 * var(--u));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude;
+  filter: drop-shadow(0 0 calc(3 * var(--u)) var(--island-accent));
+  animation: island-idle-breathe 5s ease-in-out infinite;
+}
+.island-idle:is([data-style="breathe"], [data-style="edge"]) > .island-idle-ring > i { animation: island-idle-turn 9s linear infinite;
+  background: conic-gradient(transparent 0 150deg, color-mix(in srgb, var(--island-accent) 45%, transparent) 230deg, var(--island-accent) 300deg, transparent 360deg); }
+.island-idle-glow { position: absolute; inset: 0; border-radius: inherit; overflow: hidden; animation: island-idle-breathe 5s ease-in-out infinite; }
+.island-idle-glow > i {
+  position: absolute; inset: 0 -100%;
+  background: radial-gradient(circle calc(44 * var(--u)) at 50% 50%, color-mix(in srgb, var(--island-accent) 38%, transparent),
+    color-mix(in srgb, var(--island-accent) 16%, transparent) 45%, color-mix(in srgb, var(--island-accent) 5%, transparent) 75%, transparent);
+  animation: island-idle-drift 7s ease-in-out infinite alternate;
+}
+.island-idle[data-style="edge"] > .island-idle-ring { padding: calc(1.2 * var(--u)); filter: none; animation: island-idle-soft 7s ease-in-out infinite; }
+.island-idle[data-style="edge"] > .island-idle-ring > i { animation-duration: 14s; }
+
+/* aurora: a soft many-coloured halo behind the pill */
+.island-idle-aura { position: absolute; inset: calc(-6 * var(--u)); border-radius: 999px; z-index: -1 !important;
+  filter: blur(calc(9 * var(--u))); opacity: .55; animation: island-idle-breathe 6s ease-in-out infinite; }
+.island-idle-aura > i { background: conic-gradient(#6ea8ff, #b58cff, #ff7eb6, #ffb86b, #7ee0c3, #6ea8ff); animation: island-idle-turn 8s linear infinite; }
+
+/* eyes and wave: a centred row */
+.island-idle-row { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: calc(14 * var(--u)); }
+.island-idle-row > i { display: block; width: calc(7 * var(--u)); height: calc(10 * var(--u)); border-radius: 50%; background: var(--island-accent);
+  animation: island-idle-blink 5.2s infinite, island-idle-glance 9s ease-in-out infinite; }
+.island-idle-row.is-wave { gap: calc(3 * var(--u)); }
+.island-idle-row.is-wave > i { width: calc(3 * var(--u)); height: calc(4 * var(--u)); border-radius: 99px; background: color-mix(in srgb, var(--island-accent) 80%, transparent);
+  animation: island-idle-wave 2.4s ease-in-out infinite; }
+
+/* beat: a standby light on the right */
+.island-idle-beat { position: absolute; inset: 0; display: flex; align-items: center; justify-content: flex-end; padding-right: calc(15 * var(--u)); }
+.island-idle-beat > i { display: block; width: calc(6 * var(--u)); height: calc(6 * var(--u)); border-radius: 50%; background: var(--island-accent);
+  box-shadow: 0 0 calc(6 * var(--u)) var(--island-accent); animation: island-idle-beat 2.6s ease-in-out infinite; }
+
+/* stars: points that light up and fade */
+.island-idle-star { position: absolute; width: calc(3 * var(--u)); height: calc(3 * var(--u)); border-radius: 50%; background: var(--island-accent);
+  box-shadow: 0 0 calc(4 * var(--u)) var(--island-accent); opacity: 0; animation: island-idle-twinkle 3.4s ease-in-out infinite; }
+
+/* comet: a bright head with a long tail running round the edge */
+.island-idle[data-style="comet"] > .island-idle-ring {
+  position: absolute; inset: 0; border-radius: inherit; padding: calc(1.8 * var(--u));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude;
+  filter: drop-shadow(0 0 calc(3 * var(--u)) var(--island-accent));
+}
+.island-idle[data-style="comet"] > .island-idle-ring > i { animation: island-idle-turn 3.2s linear infinite;
+  background: conic-gradient(transparent 0 250deg, color-mix(in srgb, var(--island-accent) 25%, transparent) 320deg, var(--island-accent) 356deg, #fff 359deg, transparent 360deg); }
+
+/* the parts that must stay inside the pill */
+.island-idle-clip { position: absolute; inset: 0; border-radius: inherit; overflow: hidden; }
+
+/* ripple: rings leaving the pill, behind it */
+.island-idle-ripple { position: absolute; inset: 0; border-radius: inherit; z-index: -1 !important; }
+.island-idle-ripple > i { position: absolute; inset: 0; border-radius: 999px; border: calc(1.5 * var(--u)) solid var(--island-accent);
+  opacity: 0; animation: island-idle-ripple 3.6s ease-out infinite; }
+
+/* scan: a band of light sweeping from side to side */
+.island-idle-scan { position: absolute; inset: 0; animation: island-idle-scan 3.4s ease-in-out infinite alternate; }
+.island-idle-scan::before { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: calc(22 * var(--u));
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--island-accent) 55%, transparent) 50%, transparent); }
+
+/* fireflies: soft lights floating about */
+.island-idle-firefly { position: absolute; width: calc(3.5 * var(--u)); height: calc(3.5 * var(--u)); border-radius: 50%; background: var(--island-accent);
+  box-shadow: 0 0 calc(5 * var(--u)) var(--island-accent); animation-name: island-idle-float, island-idle-glow;
+  animation-timing-function: ease-in-out; animation-iteration-count: infinite; animation-direction: alternate; }
+
+/* rain: little streaks falling inside */
+.island-idle-drop { position: absolute; top: 0; width: calc(1.3 * var(--u)); height: calc(8 * var(--u)); border-radius: 99px;
+  background: linear-gradient(transparent, var(--island-accent)); animation: island-idle-rain 1.9s linear infinite; }
+
+/* dots: three dots bouncing, as in a chat when someone is typing */
+.island-idle-row.is-dots { gap: calc(5 * var(--u)); }
+.island-idle-row.is-dots > i { width: calc(5.5 * var(--u)); height: calc(5.5 * var(--u)); border-radius: 50%;
+  animation: island-idle-bounce 1.4s ease-in-out infinite; }
+
+/* sunset: a warm glow rising and setting from the bottom */
+.island-idle-sun { position: absolute; inset: 0; opacity: .75; animation: island-idle-sunrise 9s ease-in-out infinite alternate; }
+.island-idle-sun::before { content: ""; position: absolute; inset: -100% 0;
+  background: radial-gradient(ellipse 75% calc(110% / 3) at 50% 50%, #ffd27a 0%, #ff8a5c 30%, color-mix(in srgb, #ff6fa8 60%, transparent) 55%, transparent 80%); }
+
+/* shimmer: now and then a reflection crosses the pill */
+.island-idle-sheen { position: absolute; top: 0; bottom: 0; left: 0; width: 60%;
+  background: linear-gradient(105deg, transparent 20%, color-mix(in srgb, var(--island-ink) 22%, transparent) 50%, transparent 80%);
+  translate: -110% 0; animation: island-idle-sheen 4.5s ease-in-out infinite; }
+
+/* orbit: two moons round a dim centre; the ring is flattened into an ellipse, the moons drawn tall to come out round */
+.island-idle-orbit { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+.island-idle-orbit > b { width: calc(4 * var(--u)); height: calc(4 * var(--u)); border-radius: 50%; background: color-mix(in srgb, var(--island-accent) 45%, transparent); }
+.island-idle-orbit > span { position: absolute; left: 50%; top: 50%; width: 0; height: 0; transform: scaleY(.3); }
+.island-idle-orbit > span > i { position: absolute; left: calc(-2.5 * var(--u)); top: calc(-8.3 * var(--u)); width: calc(5 * var(--u)); height: calc(16.6 * var(--u));
+  border-radius: 50%; background: var(--island-accent); animation: island-idle-orbit 6s linear infinite; }
+
+/* ecg: a heartbeat drawn over and over */
+.island-idle-ecg { position: absolute; left: calc(12 * var(--u)); right: calc(12 * var(--u)); top: 22%; height: 56%; width: auto; overflow: visible; }
+.island-idle-ecg path { fill: none; stroke: var(--island-accent); stroke-width: calc(1.6 * var(--u)); vector-effect: non-scaling-stroke;
+  stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 28 72; filter: drop-shadow(0 0 calc(2 * var(--u)) var(--island-accent));
+  animation: island-idle-ecg 2.4s linear infinite; }
+
+/* information screens: one side each side of the sensor, in the island's ink; the values in tabular figures */
+.island-idle-info { position: absolute; inset: 0; display: flex; align-items: center; justify-content: space-between;
+  padding: 0 calc(14 * var(--u)); color: var(--island-ink); font-size: calc(12.5 * var(--u)); line-height: 1;
+  font-variant-numeric: tabular-nums; letter-spacing: -.01em; white-space: nowrap; gap: calc(10 * var(--u)); animation: island-idle-in .45s ease-out both; }
+/* each side takes what it needs; a long one may use what the other leaves */
+.island-idle-side { display: inline-flex; align-items: center; gap: calc(4 * var(--u)); flex: 0 1 auto; min-width: 0; overflow: hidden; }
+.island-idle-side > * { flex: none; }
+/* only a side with a name gives way (the name is cut with an ellipsis); times and figures stay whole */
+.island-idle-side:not(:has(.island-idle-name)) { flex-shrink: 0; }
+/* the small pill: one centred line over the sensor */
+.island-idle-info.is-compact { justify-content: center; padding: 0 calc(11 * var(--u)); }
+.island-idle-side.is-one { max-width: 100%; animation: island-idle-in .45s ease-out both; }
+.island-idle-side > .island-idle-name { flex: 0 1 auto; }
+.island-idle-side b { font-weight: 600; }
+.island-idle-side.is-trail { color: var(--island-ink-2, color-mix(in srgb, var(--island-ink) 64%, transparent)); }
+.island-idle-side.is-trail b { color: var(--island-ink); }
+.island-idle-k { font-size: calc(9.5 * var(--u)); font-weight: 600; letter-spacing: .02em;
+  color: var(--island-ink-2, color-mix(in srgb, var(--island-ink) 64%, transparent)); }
+.island-idle-icon { width: calc(13 * var(--u)); height: calc(13 * var(--u)); flex: none; color: var(--island-accent); }
+.island-idle-name { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.island-idle .is-green { color: var(--island-green, #30d158) !important; }
+.island-idle .is-amber { color: var(--island-amber, #ffd60a) !important; }
+.island-idle .is-red { color: var(--island-red, #ff453a) !important; }
+/* the battery: a body with a cap, filled to the level; a bolt while plugged in */
+.island-idle-battery { position: relative; flex: none; width: calc(23 * var(--u)); height: calc(11.5 * var(--u)); border-radius: calc(3.5 * var(--u));
+  border: calc(1.2 * var(--u)) solid color-mix(in srgb, var(--island-ink) 45%, transparent); padding: calc(1.3 * var(--u)); margin-right: calc(2.5 * var(--u)); }
+.island-idle-battery::after { content: ""; position: absolute; right: calc(-3.6 * var(--u)); top: 50%; translate: 0 -50%; width: calc(1.6 * var(--u)); height: calc(4 * var(--u));
+  border-radius: 0 calc(1 * var(--u)) calc(1 * var(--u)) 0; background: color-mix(in srgb, var(--island-ink) 45%, transparent); }
+.island-idle-battery > i { display: block; height: 100%; border-radius: calc(1.6 * var(--u)); background: var(--island-ink); }
+.island-idle-battery.is-green > i { background: var(--island-green, #30d158); }
+.island-idle-battery.is-red > i { background: var(--island-red, #ff453a); }
+.island-idle-bolt { position: absolute; inset: 0; margin: auto; width: calc(9 * var(--u)); height: calc(9 * var(--u));
+  color: var(--island-ink); fill: var(--island-ink); filter: drop-shadow(0 0 calc(1 * var(--u)) var(--island-fill)); }
+/* the «Pausas» meter: how far towards the time for a pause */
+.island-idle-meter { display: block; width: calc(34 * var(--u)); height: calc(4 * var(--u)); border-radius: 99px; overflow: hidden;
+  background: var(--island-track, color-mix(in srgb, var(--island-ink) 16%, transparent)); }
+.island-idle-meter > i { display: block; height: 100%; border-radius: inherit; background: var(--island-accent); transition: width .6s ease; }
+
+@keyframes island-idle-in { from { opacity: 0; } }
+@keyframes island-idle-ripple { 0% { opacity: .7; transform: scale(1, 1); } 100% { opacity: 0; transform: scale(1.22, 1.9); } }
+@keyframes island-idle-scan { from { translate: calc(-22 * var(--u)) 0; } to { translate: 100% 0; } }
+@keyframes island-idle-float { 0% { translate: 0 0; } 33% { translate: calc(9 * var(--u)) calc(-6 * var(--u)); } 66% { translate: calc(-6 * var(--u)) calc(5 * var(--u)); } 100% { translate: calc(5 * var(--u)) calc(-3 * var(--u)); } }
+@keyframes island-idle-glow { from { opacity: .15; } to { opacity: 1; } }
+@keyframes island-idle-rain { from { translate: 0 calc(-10 * var(--u)); opacity: 0; } 20% { opacity: .8; } to { translate: 0 calc(40 * var(--u)); opacity: .2; } }
+@keyframes island-idle-bounce { 0%, 60%, 100% { translate: 0 0; opacity: .45; } 30% { translate: 0 calc(-5 * var(--u)); opacity: 1; } }
+@keyframes island-idle-sunrise { from { translate: 0 110%; } to { translate: 0 35%; } }
+@keyframes island-idle-sheen { 0%, 55% { translate: -110% 0; } 85%, 100% { translate: 280% 0; } }
+@keyframes island-idle-orbit { from { transform: rotate(0deg) translateX(calc(30 * var(--u))) rotate(0deg); } to { transform: rotate(360deg) translateX(calc(30 * var(--u))) rotate(-360deg); } }
+@keyframes island-idle-ecg { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+@keyframes island-idle-turn { to { rotate: 360deg; } }
+@keyframes island-idle-drift { from { translate: calc(-80% / 3) 0; } to { translate: calc(80% / 3) 0; } }
+@keyframes island-idle-breathe { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }
+@keyframes island-idle-soft { 0%, 100% { opacity: .2; } 50% { opacity: .6; } }
+@keyframes island-idle-blink { 0%, 44%, 50%, 100% { transform: scaleY(1); } 47% { transform: scaleY(.1); } 88% { transform: scaleY(1); } 90% { transform: scaleY(.1); } 92% { transform: scaleY(1); } }
+@keyframes island-idle-glance { 0%, 20% { translate: 0 0; } 28%, 40% { translate: calc(-6 * var(--u)) 0; } 50%, 62% { translate: calc(6 * var(--u)) calc(-1 * var(--u)); } 72%, 100% { translate: 0 0; } }
+@keyframes island-idle-beat { 0%, 100% { opacity: .25; transform: scale(.85); } 12% { opacity: 1; transform: scale(1.15); } 24% { opacity: .45; } 34% { opacity: .9; transform: scale(1.05); } 55% { opacity: .3; } }
+@keyframes island-idle-twinkle { 0%, 100% { opacity: 0; transform: scale(.4); } 50% { opacity: 1; transform: scale(1); } }
+@keyframes island-idle-wave { 0%, 100% { height: calc(3 * var(--u)); } 50% { height: calc(12 * var(--u)); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .island-idle > *, .island-idle > * > *, .island-idle::before, .island-idle::after { animation-duration: 0s !important; animation-iteration-count: 1 !important; }
+  .island-idle-star { opacity: .6; }
+}

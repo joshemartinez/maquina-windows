@@ -1,0 +1,2050 @@
+{
+  "crypto": {
+    "0XBTC": {
+      "file": "crypto-0xbtc.svg",
+      "sha256": "edf32cd28bd37f69e36f4449c472d20cbfad8e920d3a2505b6679f66e6e0048e"
+    },
+    "1INCH": {
+      "file": "crypto-1inch.svg",
+      "sha256": "6e2b48d4322c61da0831c804fdf1b72f03c4afee4b71152ea0daa1068946fc8c"
+    },
+    "2GIVE": {
+      "file": "crypto-2give.svg",
+      "sha256": "95a269490caeb28ee5ab34d122e1eb020eb85fe46c4a3a0fd403db738ff9a279"
+    },
+    "AAVE": {
+      "file": "crypto-aave.svg",
+      "sha256": "0884e64b1b44256a2c1dd4e2a195e7c929bf5b516c09d3f847f334b25ef6f878"
+    },
+    "ABT": {
+      "file": "crypto-abt.svg",
+      "sha256": "8171ed5985d762eca3a20a211d251a941c85e927f4e2aaec6aa9402deeef7c3a"
+    },
+    "ACT": {
+      "file": "crypto-act.svg",
+      "sha256": "e9e8faa7e36507528c53604602f94579f89665a9efe23c653e7afa2ad1ea77ca"
+    },
+    "ACTN": {
+      "file": "crypto-actn.svg",
+      "sha256": "6b0931cf3cd9ccd49bfd523ff4b51f00ee0d20342529c2feec0070595ab5f134"
+    },
+    "ADA": {
+      "file": "crypto-ada.svg",
+      "sha256": "db824768c06f9d2e7cfe0c361da4e67eb6106b9d962f4190068b778e7314894e"
+    },
+    "ADD": {
+      "file": "crypto-add.svg",
+      "sha256": "174d78d4469e049ae5dd32d608a36028705a37505ee54e6d9c907a36967b8597"
+    },
+    "ADX": {
+      "file": "crypto-adx.svg",
+      "sha256": "1a3c69967a1363f11612d45dbde9beabbf3918b1f8b9bf021523e8e3d7c5a120"
+    },
+    "AE": {
+      "file": "crypto-ae.svg",
+      "sha256": "571046d8b1c7fc5c5d3fd0c343d8506a3dcf461e36d4e196521b384fcc09d9b8"
+    },
+    "AEON": {
+      "file": "crypto-aeon.svg",
+      "sha256": "dd442629d3b9cae852905db67c2555ee5059f62bb021b3089a9a3e6306eadcbc"
+    },
+    "AEUR": {
+      "file": "crypto-aeur.svg",
+      "sha256": "2bd04d5565e384bf2036fe337304c2144e59c751d3b2e7f2bffde6bc92cb087f"
+    },
+    "AGI": {
+      "file": "crypto-agi.svg",
+      "sha256": "041dddaa4d27d41b9c806e49f23a6016e3e5feefd2a1cf43e5fabca81423ad13"
+    },
+    "AGRS": {
+      "file": "crypto-agrs.svg",
+      "sha256": "4b7be230845ac51fa8c5c124587db3edb6c786a4967628b45c40f65c7aa88e47"
+    },
+    "AION": {
+      "file": "crypto-aion.svg",
+      "sha256": "fd332434ba1e27c604343fc3492609689cd0de348c2bc8c8d56987f43a86cfa5"
+    },
+    "ALGO": {
+      "file": "crypto-algo.svg",
+      "sha256": "40e5b4857131bc975581026267ffce1a5e057282d75115d048a6bc12b405d69b"
+    },
+    "AMB": {
+      "file": "crypto-amb.svg",
+      "sha256": "2d81015c80d3b88e729912953ad77d92edfc0d51ec699c835c61eb13a6df481d"
+    },
+    "AMP": {
+      "file": "crypto-amp.svg",
+      "sha256": "2fb1bec911835fa7f73a00377d1a7d89a29b7a956c5719f1ba83c4aff29166fe"
+    },
+    "AMPL": {
+      "file": "crypto-ampl.svg",
+      "sha256": "3f49585822e02485da562fdb7c19f6cbecdbde1bb12e49aff424f63aaa83dd13"
+    },
+    "ANKR": {
+      "file": "crypto-ankr.svg",
+      "sha256": "10932c8cddceb741989aedfb2f9731857e8ef5026107aa3caef263be96c1576f"
+    },
+    "ANT": {
+      "file": "crypto-ant.svg",
+      "sha256": "4e0b7ff2c49049430da3e00d78c5370c34477e7a211568cffac0025f356e8a89"
+    },
+    "APE": {
+      "file": "crypto-ape.svg",
+      "sha256": "8493d72f34178e5893d5f5c2daf65bc352a1e2f55ba3fd0891466c1755bc89ea"
+    },
+    "APEX": {
+      "file": "crypto-apex.svg",
+      "sha256": "6f3c3fedb38b4f62f4c6bbccc19b320bcb197d6a54b670d8463c369f65631fa4"
+    },
+    "APPC": {
+      "file": "crypto-appc.svg",
+      "sha256": "44eceb0bf5f02d2d1ee65a0d1d8a73c6993b24e2f3e044fd90f0da92e7d5a4ef"
+    },
+    "ARDR": {
+      "file": "crypto-ardr.svg",
+      "sha256": "b94612e32015c9d92ab462a595b6e694b08161e749490c09d645ba81574d42f0"
+    },
+    "ARG": {
+      "file": "crypto-arg.svg",
+      "sha256": "88c97fbc79c3dcd0b4bfe093946a2c3c56446b54dba74b1bfb60d96f85b68651"
+    },
+    "ARK": {
+      "file": "crypto-ark.svg",
+      "sha256": "7323db837cd7c2d82a3bfd7b98568b68e4c39f9c573c8e10addbc0223ebdb099"
+    },
+    "ARN": {
+      "file": "crypto-arn.svg",
+      "sha256": "460b54d9e303e11cda22669a617dd177e95bbbf03b4515367ed00f44700a28fe"
+    },
+    "ARNX": {
+      "file": "crypto-arnx.svg",
+      "sha256": "4959e76772636925bf361b5bb2fd21ec093c1927425e306172c03693536c52e0"
+    },
+    "ARY": {
+      "file": "crypto-ary.svg",
+      "sha256": "e8520a895a2c1c0008982422daef11d7218f38f83a8af570a3c351d828547d42"
+    },
+    "AST": {
+      "file": "crypto-ast.svg",
+      "sha256": "9c375ce516197e0d3057d985add12f64eb158dd8fbdf33a546dcb808ea5ad856"
+    },
+    "ATLAS": {
+      "file": "crypto-atlas.svg",
+      "sha256": "46f515a16c3c549086eca115a017861f12b6d577b567c8827e69f6adee070968"
+    },
+    "ATM": {
+      "file": "crypto-atm.svg",
+      "sha256": "40d622defb7bb5fa86edb60a9136b41684bb8aeca97aab4016332402933ba404"
+    },
+    "ATOM": {
+      "file": "crypto-atom.svg",
+      "sha256": "e4ad7c3bdc0e8106ac66d57461d3d9f34fa19cf9d42e65b7ffc8f6c8066640e3"
+    },
+    "AUDR": {
+      "file": "crypto-audr.svg",
+      "sha256": "95e318a0e9718521f531b4afbf288d7c17847c7c907a2029cc08bf6063e867fd"
+    },
+    "AURY": {
+      "file": "crypto-aury.svg",
+      "sha256": "7405ae3c173613efd543e1b64c3136f1f08454fcec49425a465fb77cc9ab76b3"
+    },
+    "AUTO": {
+      "file": "crypto-auto.svg",
+      "sha256": "a60ff6cc5782b222003068b93bb9a3726959bde1f0c1a0d5066e39a24046d189"
+    },
+    "AVAX": {
+      "file": "crypto-avax.svg",
+      "sha256": "95cf2aa72897c349695944c02f285630be4f9feffae91c138c552ad9112ea5de"
+    },
+    "AYWA": {
+      "file": "crypto-aywa.svg",
+      "sha256": "719e5512885ba91a18fdb99c024ead4ce17fec182b4909e685ae743b70754d44"
+    },
+    "BAB": {
+      "file": "crypto-bab.svg",
+      "sha256": "e944b3635597e0e73578f6f1fa8659d0c522048e984874fdcf9c65f951c7d918"
+    },
+    "BAL": {
+      "file": "crypto-bal.svg",
+      "sha256": "2fec2636e6426cdc2dac40a2bf262263b2bb8b6dd56f52df5ab933e85997cee6"
+    },
+    "BAND": {
+      "file": "crypto-band.svg",
+      "sha256": "b897d8373f0cdcbb7094d8bd5ba95c62c92e74b2118ff39bc0d9bc646b08f3d5"
+    },
+    "BAT": {
+      "file": "crypto-bat.svg",
+      "sha256": "bd91e570f61e397ae2ca5dff52def3a24d7a46792972e1777b58f156367ca7c2"
+    },
+    "BAY": {
+      "file": "crypto-bay.svg",
+      "sha256": "09cbb10d0066a4577d91025ba4efbcd10f307a2ec0fe3b886a73ecec2e5f37bf"
+    },
+    "BCBC": {
+      "file": "crypto-bcbc.svg",
+      "sha256": "74455a8334b2db4f879710d7077f9da762b7fc4b713207142fae2ee585a010e3"
+    },
+    "BCC": {
+      "file": "crypto-bcc.svg",
+      "sha256": "095bef123210a7bd4e6a5b3301d114d36c5609be1ccdaa128b9e7389a947444d"
+    },
+    "BCD": {
+      "file": "crypto-bcd.svg",
+      "sha256": "4fb89081605913f1b8696ade0ae47cb998819c63de6e687b0e32542f03ee3af2"
+    },
+    "BCH": {
+      "file": "crypto-bch.svg",
+      "sha256": "b4067ef1f7f07fbd0edeea44fbfce80aec7cf7ca80ea3c269ad654b601073267"
+    },
+    "BCIO": {
+      "file": "crypto-bcio.svg",
+      "sha256": "0b80ba5f7ee21a29721cef56eb88290e2618334c30c68c5c090416040defa502"
+    },
+    "BCN": {
+      "file": "crypto-bcn.svg",
+      "sha256": "e0325cc53ac5ab1610dc13a3a77d755be8f3061e7f597951276fb1b81f15e029"
+    },
+    "BCO": {
+      "file": "crypto-bco.svg",
+      "sha256": "1960cae2b283c85eaff17888e936bf2020496db27164917220ea9ebaefedfdc1"
+    },
+    "BCPT": {
+      "file": "crypto-bcpt.svg",
+      "sha256": "392cf040927bfb42e60c0ef2dfaabbbf3288c04c05e9b4107f72be0d6021eda9"
+    },
+    "BDL": {
+      "file": "crypto-bdl.svg",
+      "sha256": "afd24850184473e685836d4671fcd4b19edc62afdce9c27fb454878f6aa2ae64"
+    },
+    "BEAM": {
+      "file": "crypto-beam.svg",
+      "sha256": "2e111b37a219b16441ddbae9b1717cd4346fcf5a0ae38bc87c4563e946e4c145"
+    },
+    "BELA": {
+      "file": "crypto-bela.svg",
+      "sha256": "d092b3ea58a38e841c89df8ba4d1711ffce7b2d72bdb6c9de7e1e509023914ce"
+    },
+    "BIX": {
+      "file": "crypto-bix.svg",
+      "sha256": "54c8e5cb0c0dae21306147cf7ea18de4bca6215676456d59b3e8f3dc8ca03fbb"
+    },
+    "BLCN": {
+      "file": "crypto-blcn.svg",
+      "sha256": "fce92aeb4d6407a25ba0c8a64fc541905a178b663fef77042733a37f030e1020"
+    },
+    "BLK": {
+      "file": "crypto-blk.svg",
+      "sha256": "4dc7b58a4592167f2bfe03350297846a0b950234da9b2402e638d75fb10c419f"
+    },
+    "BLOCK": {
+      "file": "crypto-block.svg",
+      "sha256": "096f7de43fd1187f61d9ba47b560ad75a973dca073ff270b3337eea9eff01212"
+    },
+    "BLZ": {
+      "file": "crypto-blz.svg",
+      "sha256": "9044d6a48db15acf897e2989290ec95f0c32238919993698da32a05d8b5a9671"
+    },
+    "BNB": {
+      "file": "crypto-bnb.svg",
+      "sha256": "ce2befc91baa544c13b63d6c02a12cfcf84702a5ec29b650e358a8b4a96c4ce8"
+    },
+    "BNT": {
+      "file": "crypto-bnt.svg",
+      "sha256": "b071fea06ebfaa6b97c4867e45d9d2bb91bd97baa81975bab750710af1e3cdb4"
+    },
+    "BNTY": {
+      "file": "crypto-bnty.svg",
+      "sha256": "4eb2a641732f935f4daa4ed09fab96cbf8e4d8c6f7ff2c39e7bce1c85fb1f058"
+    },
+    "BOOTY": {
+      "file": "crypto-booty.svg",
+      "sha256": "f01e08f2a6defc425926b0dd1daaeb1b88279f31cae3489213db8b640ff8bcf7"
+    },
+    "BOS": {
+      "file": "crypto-bos.svg",
+      "sha256": "fa11da60208c7d9fdb99214a5008a86dc0e4be9f1df41826f62425272eacf1d6"
+    },
+    "BPT": {
+      "file": "crypto-bpt.svg",
+      "sha256": "9aa09d6e2fcea1ae0426b1e0a4fb8f447bb37877f02f0886fec43b5715c683d0"
+    },
+    "BQ": {
+      "file": "crypto-bq.svg",
+      "sha256": "0f827fad968f1e0d822c9772bd20cfe83a6180eb16e5e9c022bda443a5013b11"
+    },
+    "BRD": {
+      "file": "crypto-brd.svg",
+      "sha256": "9b9912f3c850131c9aa65f6c196314b22b3bb9c145f47e8aeef2be7794dabdc3"
+    },
+    "BSD": {
+      "file": "crypto-bsd.svg",
+      "sha256": "a0b497a688c53b6e53138c22b3fb65bb26f870342c1847981d0099543c4a106b"
+    },
+    "BSV": {
+      "file": "crypto-bsv.svg",
+      "sha256": "6523fceb3a64ac5b4fb3b4f43f3c8fc9ab23e3cd9f62d8ef0e330ab20ed6820c"
+    },
+    "BTC": {
+      "file": "crypto-btc.svg",
+      "sha256": "5a8131ecdf855b12cb56080aeeeefea266976529c45b2d58c284a13b7519f4ca"
+    },
+    "BTCD": {
+      "file": "crypto-btcd.svg",
+      "sha256": "92c094dc1549cb1e67bf4a4b91759bcd67db8861ae07e9a0861d940f419b604d"
+    },
+    "BTCH": {
+      "file": "crypto-btch.svg",
+      "sha256": "1fd2e6b30bcb6e5b408c3f7ef249e68bef369a85e500fbfaf7fbcf57df57487c"
+    },
+    "BTCP": {
+      "file": "crypto-btcp.svg",
+      "sha256": "bf73e9b377416382753f0c866808f8892b3b71eab6f261e8e65e9083e80b70e1"
+    },
+    "BTCZ": {
+      "file": "crypto-btcz.svg",
+      "sha256": "b4a697a06317adbbc007ba743bc17749d775cb0a2a1e5b16bc6e202c0defbb4a"
+    },
+    "BTDX": {
+      "file": "crypto-btdx.svg",
+      "sha256": "1ecfc56619f029189925636af7e4699268949a3e116bd940b42d8b58f84d9a58"
+    },
+    "BTG": {
+      "file": "crypto-btg.svg",
+      "sha256": "3b70473c28f4e95aeb608fc3afb10c9c3ccbd80e159b2a2b7b4e981acf5cb7af"
+    },
+    "BTM": {
+      "file": "crypto-btm.svg",
+      "sha256": "d4364c15a0aeee1e2bb87ae87cff789b2c46427e6fc0a7e8c2f413b0cd4cf633"
+    },
+    "BTS": {
+      "file": "crypto-bts.svg",
+      "sha256": "30d07bc13c4ecc30abb10ffaa62c050ce33343cb1366d093789395e20989e5d6"
+    },
+    "BTT": {
+      "file": "crypto-btt.svg",
+      "sha256": "4c0d670ef8e3e69b034bd97752bec9165befc6d29d791d33ef9f22fd8d076209"
+    },
+    "BTX": {
+      "file": "crypto-btx.svg",
+      "sha256": "8e312924aff0720af64c512a6fa39d33d4d11fc998e41dcf10095efdea03eb8e"
+    },
+    "BURST": {
+      "file": "crypto-burst.svg",
+      "sha256": "6faeef8318779681561f32ae4d4926c7482f9b6f7e51ebb8290903923f603727"
+    },
+    "BZE": {
+      "file": "crypto-bze.svg",
+      "sha256": "9a24b694f2ea1beb3abda1332e352101c939944d09c8cd4552d187eb3abc27d7"
+    },
+    "CALL": {
+      "file": "crypto-call.svg",
+      "sha256": "6d22b71f7dbc89f277c13554dd81c52ca252bddcb6db6c65a783a307f77dd400"
+    },
+    "CC": {
+      "file": "crypto-cc.svg",
+      "sha256": "905a25dc5307b576a44cbc634d782a810050ac9e0e742e9c435a5d1d26e72cde"
+    },
+    "CDN": {
+      "file": "crypto-cdn.svg",
+      "sha256": "659af2acea14f0e5e5380813c35774da60deb9b23b15949ae699a49c96a8f15a"
+    },
+    "CDT": {
+      "file": "crypto-cdt.svg",
+      "sha256": "228e26049ab662535b0767efc6890cd66f0e90199569ab37328796599d45eda1"
+    },
+    "CENZ": {
+      "file": "crypto-cenz.svg",
+      "sha256": "b2da98b00ce7637a4b826b9cd1bed4b94ad8f6f60e28d96b49928da71608af4d"
+    },
+    "CHAIN": {
+      "file": "crypto-chain.svg",
+      "sha256": "7cbefc117ef7112b5ac9a3ea7dc761b97479cabc918cc3c44cc58cde51fa4e65"
+    },
+    "CHAT": {
+      "file": "crypto-chat.svg",
+      "sha256": "00df110c3ae17b6527b7735300aa775c3f01b307c9265a62677f5e8b7f3ea78f"
+    },
+    "CHIPS": {
+      "file": "crypto-chips.svg",
+      "sha256": "16a8c2cc94d8e2a478371791ca00244412eea282072eadf315814c72efe93a6a"
+    },
+    "CHSB": {
+      "file": "crypto-chsb.svg",
+      "sha256": "f1f74d25960ff4e13976f920d2eff5b97c8b5f1483bd5c22c211b981202a207c"
+    },
+    "CHZ": {
+      "file": "crypto-chz.svg",
+      "sha256": "05d68d57f6c3041a4b4308cae8ce8ca24cfef8131df87b54cc25714c6c7c1b9b"
+    },
+    "CIX": {
+      "file": "crypto-cix.svg",
+      "sha256": "e24c5dcb26f423c88cc3f8709056f8c9444f99aca61e0e60e40e4bbef98e0415"
+    },
+    "CLAM": {
+      "file": "crypto-clam.svg",
+      "sha256": "d967874ca751361aca83c5fe07a9a4cbef1b5303adbf40432a0999d2f12b0c8b"
+    },
+    "CLOAK": {
+      "file": "crypto-cloak.svg",
+      "sha256": "98a1acb405cca753a00945966121d13b50f8196dca05da557f527d15db5c40bc"
+    },
+    "CMM": {
+      "file": "crypto-cmm.svg",
+      "sha256": "a173f17de05b9f259a702f2db16c4f038a49a0adcc0e6c06a35a4ff6256a359f"
+    },
+    "CMT": {
+      "file": "crypto-cmt.svg",
+      "sha256": "4ae871c942ece74266fd09d95ceb51924208bbdc0ca971f718e730e96ff79f6e"
+    },
+    "CND": {
+      "file": "crypto-cnd.svg",
+      "sha256": "10245d9783914fa6cb5b70ee6cd2d9712d9dd9cf1a555a290f15a10d58e1445f"
+    },
+    "CNX": {
+      "file": "crypto-cnx.svg",
+      "sha256": "84aa440da6ef19c348548f532c6be4675ce4107e225b07ceb7c079dda23fa58c"
+    },
+    "CNY": {
+      "file": "crypto-cny.svg",
+      "sha256": "88492f5a6d4d0a31eb1e76da13a0f31f222c1f112e7eb8cee39a4161d4d3cc1c"
+    },
+    "COB": {
+      "file": "crypto-cob.svg",
+      "sha256": "d88addea5692bdf4191354b56450d8d7c9a70cf09e525b1997e07226bdea8e29"
+    },
+    "COLX": {
+      "file": "crypto-colx.svg",
+      "sha256": "00bbe448c3ae92403ffae5cdfafb6d8d0c9ec9c9aa4c9e0badfd81b8f753bb66"
+    },
+    "COMP": {
+      "file": "crypto-comp.svg",
+      "sha256": "9e1d0804087a4990ddcb37a6654fde3cf8abe7a467a6bc3e266986f077b4f947"
+    },
+    "COQUI": {
+      "file": "crypto-coqui.svg",
+      "sha256": "773f4d11d9c1818688bd02a4add162b8337b46e8ef13cb9fac00bb8cac109cf4"
+    },
+    "CRED": {
+      "file": "crypto-cred.svg",
+      "sha256": "0470da8c59b7dd1c21ad23e9a5f31d12a7dec47c5abf1556aa802f4f2a9ba9f7"
+    },
+    "CRPT": {
+      "file": "crypto-crpt.svg",
+      "sha256": "ccbff0107d299ad767395056062d5fca80f3f59007f313f3a680cbbd30d4027d"
+    },
+    "CRV": {
+      "file": "crypto-crv.svg",
+      "sha256": "cbdd5669bfe5b3d38e08bff83e9186d57561ff79cda39507742ca640c62f6f86"
+    },
+    "CRW": {
+      "file": "crypto-crw.svg",
+      "sha256": "d9a452c3e3cd9ab49186e82eb8cfc082c0908cf0992fc07718993814312ae3d9"
+    },
+    "CS": {
+      "file": "crypto-cs.svg",
+      "sha256": "8bdccc6457988650fb3a3526e72b2bca67c87832b7492907065a2a2b111816c9"
+    },
+    "CTR": {
+      "file": "crypto-ctr.svg",
+      "sha256": "1dc5934837b267e69dd1bf27dcedf1d26d2e89e27b3787d7d91e87fc1eaef0df"
+    },
+    "CTXC": {
+      "file": "crypto-ctxc.svg",
+      "sha256": "cb02c5c11d834cea7d8ad336394df14601a1c975f3f5f0dd758b98fdc716a2a9"
+    },
+    "CVC": {
+      "file": "crypto-cvc.svg",
+      "sha256": "4da7a427dc2ff0d6cdd82acf5092b7dc0cd1d4d9a1addcbdd4d8464db87a5117"
+    },
+    "D": {
+      "file": "crypto-d.svg",
+      "sha256": "8735d195c0d17cc9daa188b7c2e8f7f9a2606a85f1815abf073d5e96a095904d"
+    },
+    "DAI": {
+      "file": "crypto-dai.svg",
+      "sha256": "030fdb32f1563c8d0997ff87940587a65af3a41171bba668f55b361d5ce6b561"
+    },
+    "DASH": {
+      "file": "crypto-dash.svg",
+      "sha256": "32c0b3e26e091f76e42f16147c58f1e6247d1307ace6c09483a70dfe64f831f6"
+    },
+    "DAT": {
+      "file": "crypto-dat.svg",
+      "sha256": "679ae8e30dbec7ac140a3d4b7c5313d6456ad96881a9e36b1aa4867f08cbdb4d"
+    },
+    "DATA": {
+      "file": "crypto-data.svg",
+      "sha256": "74f2af4a5fae48b023a7df3743bffd5aa3f82dbb7341e4fff2fc2e8e323ca191"
+    },
+    "DBC": {
+      "file": "crypto-dbc.svg",
+      "sha256": "75173508e443761c8a1709a0a456bd5b67b4179afa9737bb35af30fc374f2d71"
+    },
+    "DCN": {
+      "file": "crypto-dcn.svg",
+      "sha256": "fdde2a0fed7f4151ce324f915a73f8bcc7928f66f6a700e886b1334e605b9f60"
+    },
+    "DCR": {
+      "file": "crypto-dcr.svg",
+      "sha256": "7286a68eb862b4b5ff5c36d8ea9d8e15eada66125b2d59c07a1a07550475382e"
+    },
+    "DEEZ": {
+      "file": "crypto-deez.svg",
+      "sha256": "a7007fa3d229028f70d53f3ef3b07155877976811c7c572258111c525a2e27c0"
+    },
+    "DENT": {
+      "file": "crypto-dent.svg",
+      "sha256": "7388ab424c08f81a58e04c16b68af534cc9c28bcf6259b7346b6b0e3dc559c24"
+    },
+    "DEW": {
+      "file": "crypto-dew.svg",
+      "sha256": "a0ba282596000a49d0c7be3209f61bfc76547c08178e391c17736a40799834fe"
+    },
+    "DGB": {
+      "file": "crypto-dgb.svg",
+      "sha256": "a03704cb7e1e7a020c898cf199606fe86dac8df216b63648fbbc26aedaa19a1c"
+    },
+    "DGD": {
+      "file": "crypto-dgd.svg",
+      "sha256": "ccad87a0e4d7d75168c138b8f573ceef51cff8a650ff65cdd42605e785c88c6a"
+    },
+    "DLT": {
+      "file": "crypto-dlt.svg",
+      "sha256": "5d0e4f775b5def3a9ae9c1ee20be99b8b1446e638a1cc46a5a1986c75c7dadd5"
+    },
+    "DNT": {
+      "file": "crypto-dnt.svg",
+      "sha256": "60c8a95242de434bb638e594db1bfc209a76b3f2a57d3c81129994bcda2d53e6"
+    },
+    "DOCK": {
+      "file": "crypto-dock.svg",
+      "sha256": "027aad132bfc25c08ee7c07b8148a6bb57a951bdb42a3c3bb1e11955f205134d"
+    },
+    "DOGE": {
+      "file": "crypto-doge.svg",
+      "sha256": "bad8366eea35df4e3185ba24aeaedf4b5ab702d1bb959de47085fb762916d16f"
+    },
+    "DOT": {
+      "file": "crypto-dot.svg",
+      "sha256": "28b435de1f05fb44e8fa6af6980777d71482c2bea13db52cffebafd98d45ccb3"
+    },
+    "DRGN": {
+      "file": "crypto-drgn.svg",
+      "sha256": "e49e3b3718c8cd0e9316fc4ee125bebcafd7418af0b3d8a3b172b47359de7c6b"
+    },
+    "DROP": {
+      "file": "crypto-drop.svg",
+      "sha256": "f1091a1ef344535d64296f290822f8a6131ac77e883a3b7fe0be26814e7e2656"
+    },
+    "DTA": {
+      "file": "crypto-dta.svg",
+      "sha256": "64f5c8caffc3e0b7bc2880734e72a439df7a63d8f0884d4a76bd499a67db2b59"
+    },
+    "DTH": {
+      "file": "crypto-dth.svg",
+      "sha256": "3122eeaf8b813efe56e56a154c2fc116223fe5bfedfc64cb7c7bbd9cda709603"
+    },
+    "DTR": {
+      "file": "crypto-dtr.svg",
+      "sha256": "521391acdab6db331eccae6113d197f780bb128c66b405bbc02e89adaea7a189"
+    },
+    "EBST": {
+      "file": "crypto-ebst.svg",
+      "sha256": "800f9e3c23f6186396160325c4612a00293eab4e59b17fa1a6a1f6609edb1be5"
+    },
+    "ECA": {
+      "file": "crypto-eca.svg",
+      "sha256": "dcb1dcd445bf066a007227bd81917240f632cc9b40c413cadf92e21d9c9909ea"
+    },
+    "EDG": {
+      "file": "crypto-edg.svg",
+      "sha256": "385112038d2ef56ef44dee40eecbfb67f73d2d762632bec0cc48e5a72b7cb15f"
+    },
+    "EDO": {
+      "file": "crypto-edo.svg",
+      "sha256": "5e90fcd91a11eb3c5197295dbac4602ec65cd31e15baf4009548a79f94f34a7c"
+    },
+    "EDOGE": {
+      "file": "crypto-edoge.svg",
+      "sha256": "58641d40d960bab3c54b1bc7c9bbcedfbbfa7f6d490b734eb8cd6cb291ccfc3a"
+    },
+    "ELA": {
+      "file": "crypto-ela.svg",
+      "sha256": "38ccef5ef1ea6c5e4c50b049e60f6bdc38bc92220421f30060b44f3517fba57b"
+    },
+    "ELEC": {
+      "file": "crypto-elec.svg",
+      "sha256": "a53cc1fb8c0dac5002e0335c51804c3c251641130e716578a808faf53855c223"
+    },
+    "ELF": {
+      "file": "crypto-elf.svg",
+      "sha256": "582c51999b618cd18898959de2c026cc36dd0f5377fb1262db58146a58b475db"
+    },
+    "ELIX": {
+      "file": "crypto-elix.svg",
+      "sha256": "0e4a77851f1808e63adac1a5d8817cd68eba1dde91c0844d09534a0cc56bf9c6"
+    },
+    "ELLA": {
+      "file": "crypto-ella.svg",
+      "sha256": "9915ba2037ecd64fe2f7a21fe6c126003fe00c21e0258fa49837080ad90de884"
+    },
+    "EMB": {
+      "file": "crypto-emb.svg",
+      "sha256": "cf694dc6c4b0d6e47b98ed7a09b7d435c02a2d8a47bfd487cd45eb6712baeb72"
+    },
+    "EMC": {
+      "file": "crypto-emc.svg",
+      "sha256": "11671d8f1451d8fc95de87687bfc08a678453c6f0ed8bdd5d61170342a837efa"
+    },
+    "EMC2": {
+      "file": "crypto-emc2.svg",
+      "sha256": "5261289a456f55410ec98042952c9e7b631347ee5ad91a2b8b8b048396fc1d96"
+    },
+    "ENG": {
+      "file": "crypto-eng.svg",
+      "sha256": "6e7af5d6f53f60e9e8d964e8b309c409f3c024e682684f95085cd8e384a88ed1"
+    },
+    "ENJ": {
+      "file": "crypto-enj.svg",
+      "sha256": "c79f3fe027272376e1a9350c32dea7a4ac1c8b5bf6f81fa1b3b19d7016e69655"
+    },
+    "ENTRP": {
+      "file": "crypto-entrp.svg",
+      "sha256": "1de3e16b6df74311b9a7a70c88ac2500afa5f1911d3e1d858bce098740a55f8a"
+    },
+    "EON": {
+      "file": "crypto-eon.svg",
+      "sha256": "6445e654bac21b3038264d56c7a04e03148ed6ae99d94ace01fa332614f61b21"
+    },
+    "EOP": {
+      "file": "crypto-eop.svg",
+      "sha256": "2f5f3f5be0334df7b59614cf3fdfbd1ba2b4800a07b24a64ec23961523c885f8"
+    },
+    "EOS": {
+      "file": "crypto-eos.svg",
+      "sha256": "079834a15012b29d532a518e4be94d6aa2e1c78eb6174c17801f5473de60bd4f"
+    },
+    "EQLI": {
+      "file": "crypto-eqli.svg",
+      "sha256": "e7bb036fb4a3a9ee4fb5559c523ce66e14247fe97e2defcac56863a3ce861e96"
+    },
+    "EQUA": {
+      "file": "crypto-equa.svg",
+      "sha256": "d18f19b69ef25e049f3bd6e7d0c606bf2b886efc824ef100d72d489853dc4fad"
+    },
+    "ETC": {
+      "file": "crypto-etc.svg",
+      "sha256": "d8e9654408cb133a902c38004281998dd1d778402c8b88998e5373f5e5a962de"
+    },
+    "ETH": {
+      "file": "crypto-eth.svg",
+      "sha256": "1f94df8533f61806f7b17eaf9cd28678cdba66e1d82a9ca8f9fb38d35a907e9c"
+    },
+    "ETHOS": {
+      "file": "crypto-ethos.svg",
+      "sha256": "3c01677c86c5bfa22e41cf377b26ab7d275c2f0d72be5b7625c529a3e499ee04"
+    },
+    "ETN": {
+      "file": "crypto-etn.svg",
+      "sha256": "c15cd74552e93d407e9de3ee5229954ec3e1c3bb015fcf741c56253401011d20"
+    },
+    "ETP": {
+      "file": "crypto-etp.svg",
+      "sha256": "442536dea8e3d945f158a6d1655696a6cbdfe5fcb9a85302749e97a52e3a5d63"
+    },
+    "EUR": {
+      "file": "crypto-eur.svg",
+      "sha256": "5e9651355da9c82492cdc0b5ab930cf2c75b54264e8c6e4bf31d32c9b8c2e887"
+    },
+    "EVX": {
+      "file": "crypto-evx.svg",
+      "sha256": "5b0f1cac8c479738fd182fa84570e18020f3d08f87dc242a0d94881b8ac7914d"
+    },
+    "EXMO": {
+      "file": "crypto-exmo.svg",
+      "sha256": "3367cad12d84ae8189799760540c5b2c5f63eeeb3ad9a2ad7c4c2d8100aa68b8"
+    },
+    "EXP": {
+      "file": "crypto-exp.svg",
+      "sha256": "748222805c917a8ef0dea09cfe4dfe492a653629e3ba704cd99697b706e453e7"
+    },
+    "FAIR": {
+      "file": "crypto-fair.svg",
+      "sha256": "48cd2fecdcdb12b4dd5c6956322a9108136da4072f38e52ac417a55058129583"
+    },
+    "FCT": {
+      "file": "crypto-fct.svg",
+      "sha256": "d43e466f7bc1b21a159c968e855f80938904424556a7605764ea08d2b3c114a9"
+    },
+    "FIDA": {
+      "file": "crypto-fida.svg",
+      "sha256": "b9a6ae3306e9603293f3968071cf63ebbea97452a588af7a7c941cc6592f7318"
+    },
+    "FIL": {
+      "file": "crypto-fil.svg",
+      "sha256": "411886e70daabfd8a0d3adf92b7e9603d92944d592ec00d9b0667555aee7c9e2"
+    },
+    "FJC": {
+      "file": "crypto-fjc.svg",
+      "sha256": "5605c54a72c964f889dd324fbe19141fceb427d943e255ab54c1506931512ebc"
+    },
+    "FLDC": {
+      "file": "crypto-fldc.svg",
+      "sha256": "26de774e981ff49f8331117f7d13fd6d147d0a2c2173424ccb673f6370d23e03"
+    },
+    "FLO": {
+      "file": "crypto-flo.svg",
+      "sha256": "7805db65ffbf5db33d98a32ced9a31b3e9e47d450b01d7c75807f24cd34a667c"
+    },
+    "FLUX": {
+      "file": "crypto-flux.svg",
+      "sha256": "df20e229305e48e25e3e1324a50f4c5da5dc06de1bcb639bee1bf71504cde878"
+    },
+    "FSN": {
+      "file": "crypto-fsn.svg",
+      "sha256": "9a3ca8850cdce353230a5f18093c0e72cb58cdfc8b6c1c6a79c93f6342b32475"
+    },
+    "FTC": {
+      "file": "crypto-ftc.svg",
+      "sha256": "7dab1723b5eb0a381f5584e34353b739ca2d285c2ce698929178a7f296325145"
+    },
+    "FUEL": {
+      "file": "crypto-fuel.svg",
+      "sha256": "8e3e00cdcc7093fbddf247015f00eaa87a43b976658cd17a7b05a80722d51fd8"
+    },
+    "FUN": {
+      "file": "crypto-fun.svg",
+      "sha256": "f937ebe3679d08564f42d2c238202b7e4a132f399d86ee7f4039dde243e011a8"
+    },
+    "GAME": {
+      "file": "crypto-game.svg",
+      "sha256": "2fff9be504adf736af07135f45c927fd7ba50d0652f04e061efe1e0709df676b"
+    },
+    "GAS": {
+      "file": "crypto-gas.svg",
+      "sha256": "e6975772080d71e8d8a821a6d26f0f23566c0c8642b2659d202028edf7f7ee5e"
+    },
+    "GBP": {
+      "file": "crypto-gbp.svg",
+      "sha256": "ec8a8cea2f3065bb6d66f8caf1f06a8e02743e6a704ca4827a1e2bf012e569cc"
+    },
+    "GBX": {
+      "file": "crypto-gbx.svg",
+      "sha256": "b70b15630e4594be0e7c3a1799a4eb4c4b91a541489129a933dc0416f036e668"
+    },
+    "GBYTE": {
+      "file": "crypto-gbyte.svg",
+      "sha256": "95f939ce65150025229e06debd4a4e73c4fe5debd529afa94292d6a6ebd92110"
+    },
+    "GIN": {
+      "file": "crypto-gin.svg",
+      "sha256": "b4ad0017ebc7888a4fed4d85806f96d275e1a5956240034fe59d01d5a6b5704c"
+    },
+    "GLXT": {
+      "file": "crypto-glxt.svg",
+      "sha256": "98ccc4f3abc2cc25ab3619d92a7fea59eb4e0a78c2c6d229f01aa1bbc290c9a2"
+    },
+    "GMR": {
+      "file": "crypto-gmr.svg",
+      "sha256": "d15779536034e7e62e50ab1adedbb28ef55d91093618a93632608c77a9d251ed"
+    },
+    "GMT": {
+      "file": "crypto-gmt.svg",
+      "sha256": "9c5fd96c1898e16390b9318105d6237dd10bb0bc36e02f517fd872212e82e804"
+    },
+    "GNO": {
+      "file": "crypto-gno.svg",
+      "sha256": "7494440b4c0df0256aecda9264cb2aa60421577fce6c2334f5d1a71db689e4bc"
+    },
+    "GNT": {
+      "file": "crypto-gnt.svg",
+      "sha256": "0e8bac4667ad30f4059304908cc1fe43742f2c64f1ecef8e5b83af8311530913"
+    },
+    "GOLD": {
+      "file": "crypto-gold.svg",
+      "sha256": "cc73c6cbb75155b6b96ca25cf0817a307bcbe9def4fdc130eaa8ed831813e4e9"
+    },
+    "GRC": {
+      "file": "crypto-grc.svg",
+      "sha256": "13c441efe16e43dc9d5df3c1e18b25e83c45c5b0360c8522075fd3bb0b1f591f"
+    },
+    "GRIN": {
+      "file": "crypto-grin.svg",
+      "sha256": "f1fabf215f935155872b3e1c22bd5c8e883bfd44d87f1f16dd7473eaf0efbcf6"
+    },
+    "GRS": {
+      "file": "crypto-grs.svg",
+      "sha256": "7860142140daa485c820cb3e5d659f90368440e1aea6f43b1f6d28e5859174c2"
+    },
+    "GRT": {
+      "file": "crypto-grt.svg",
+      "sha256": "facbee95a50a2a175193787656201f5d745ca00ee72e8592f4b26a73a542a336"
+    },
+    "GSC": {
+      "file": "crypto-gsc.svg",
+      "sha256": "125e841832dcf58cfacc11f4608a922a9b7ae3951f8ea79606852274262f1a70"
+    },
+    "GTO": {
+      "file": "crypto-gto.svg",
+      "sha256": "cbd0192931c585dca5dddbea61a18424dabb2306715c22a68794c235cbf1ce4a"
+    },
+    "GUP": {
+      "file": "crypto-gup.svg",
+      "sha256": "15033fe1b901d9b30cf1680966104b151b4ea320a33451d58850e6d0b4b7672d"
+    },
+    "GUSD": {
+      "file": "crypto-gusd.svg",
+      "sha256": "03512df331fa7958c9559847a7cb95a228c18ab562c56c7868565b5c45901c01"
+    },
+    "GVT": {
+      "file": "crypto-gvt.svg",
+      "sha256": "4df58ab8a9ee6030f0d395ccd795d612a520215a451da8051379b75f3a39a449"
+    },
+    "GXS": {
+      "file": "crypto-gxs.svg",
+      "sha256": "ca2774b60db122668fcb6c1ec55c1c58065b8320a4a6298d2ba0b4fc5c391681"
+    },
+    "GZR": {
+      "file": "crypto-gzr.svg",
+      "sha256": "64dce2ff617b20c4bb77c7d8ad883514ed382e82cde3925f3cbb530594dbf850"
+    },
+    "HIGHT": {
+      "file": "crypto-hight.svg",
+      "sha256": "fa7868476920df6c6f1b2b691d0319b095cce8adcee5863351e7f3e429ef77fa"
+    },
+    "HNS": {
+      "file": "crypto-hns.svg",
+      "sha256": "4e87aa83a05acab6128247038cc9e7831e0a95db0836a285d566d357845fa8f0"
+    },
+    "HODL": {
+      "file": "crypto-hodl.svg",
+      "sha256": "56047255b664cabc7131b4e648c33e5c67d1e416fb7638a2119aea5e23f24d31"
+    },
+    "HOT": {
+      "file": "crypto-hot.svg",
+      "sha256": "e9b405b8b56695eba096dde35539b6967befddc97b8a2b53fa47b78807495ab2"
+    },
+    "HPB": {
+      "file": "crypto-hpb.svg",
+      "sha256": "172875ce75bf8f1ad674ca72f602bf508cca9f4b00aad5c09973910b83d7948f"
+    },
+    "HSR": {
+      "file": "crypto-hsr.svg",
+      "sha256": "a66fb97bc02c2154c40dbaa74147b0e4274f389cdd3c87230245a4424f2d53f5"
+    },
+    "HT": {
+      "file": "crypto-ht.svg",
+      "sha256": "8ce855b4160a8594646d76997721557ed3720b259f4a3c787bf69fe0691f687e"
+    },
+    "HTML": {
+      "file": "crypto-html.svg",
+      "sha256": "cbbb046291e28673dd115f7390728227a818f7d9d21d0126768dcac580e97421"
+    },
+    "HUC": {
+      "file": "crypto-huc.svg",
+      "sha256": "1f4a7a4628c44d0bfdc71910bc836384cd089e24caad89d73c771dce7a113fa3"
+    },
+    "HUSD": {
+      "file": "crypto-husd.svg",
+      "sha256": "a93c2de6fd3e1ba34dc4f12690f2d50c37fb729778b5d6efb13486f2f754cac1"
+    },
+    "HUSH": {
+      "file": "crypto-hush.svg",
+      "sha256": "6425140f990713580562cfe322d3a74196501a9d642617a3cce6f5f141fc471d"
+    },
+    "ICN": {
+      "file": "crypto-icn.svg",
+      "sha256": "e160635af73df979e54dcaeb7c3a7ae3d2c93fc1effb4870f76c30fc4179ee71"
+    },
+    "ICP": {
+      "file": "crypto-icp.svg",
+      "sha256": "891f685f0d302892d204043338e9dacc0d710003ce452a881b8993fa23436964"
+    },
+    "ICX": {
+      "file": "crypto-icx.svg",
+      "sha256": "1d46f55bc2409b5ac83da373c52e41b3048eaf59130aa433027c533e16abdd9c"
+    },
+    "IGNIS": {
+      "file": "crypto-ignis.svg",
+      "sha256": "04d32748f0429ccdbd3290ea08dcedcdea32ff44f2f8d166d8b0be36e31caa4f"
+    },
+    "ILK": {
+      "file": "crypto-ilk.svg",
+      "sha256": "87b9326fa28f5685dee8030f2dccf7d191fc84767f3588dd87992b73a0223665"
+    },
+    "INK": {
+      "file": "crypto-ink.svg",
+      "sha256": "dc1076645f22edf6e3efe4becce77264a57d5f61c6e9bc12520882b29854158c"
+    },
+    "INS": {
+      "file": "crypto-ins.svg",
+      "sha256": "16e377f4dec11a22ebedbf70a0df5d8b2a1d4e895143fea217c906c2418d9bd9"
+    },
+    "ION": {
+      "file": "crypto-ion.svg",
+      "sha256": "2c152afd47b0d16138cf3a6ea9756a9deed9f0cb8797551efcf8d4b553136c1d"
+    },
+    "IOP": {
+      "file": "crypto-iop.svg",
+      "sha256": "343c6e70ab10213892334341c02386e5bca6dc8144b595c6f1b255433597d192"
+    },
+    "IOST": {
+      "file": "crypto-iost.svg",
+      "sha256": "7df268d611e08cac02f1626cdc6c2b81c2755e825c90968af10b29215d43e0d1"
+    },
+    "IOTX": {
+      "file": "crypto-iotx.svg",
+      "sha256": "217a65d2c853377ab81c854104e56bb7e3143aa3aa87e86eefd73b6b55f2e97e"
+    },
+    "IQ": {
+      "file": "crypto-iq.svg",
+      "sha256": "90aaf26eaac829ba6ff79c0d529dde566c3026e82bb8a7a238614e4ede850ec1"
+    },
+    "ITC": {
+      "file": "crypto-itc.svg",
+      "sha256": "5178be6ef7b4e614e04c379804fed935f3eecf19717539666ef9a3bceb15e45f"
+    },
+    "JNT": {
+      "file": "crypto-jnt.svg",
+      "sha256": "e394f33bba7cd35a31cb9ea36864fa1671d1ce88ea499552d8173b15895162a2"
+    },
+    "JPY": {
+      "file": "crypto-jpy.svg",
+      "sha256": "43d6c579b7e30f5540d79f6d78a89c5d972e5ff8e01aea2b4f1fd0679dc48dec"
+    },
+    "KCS": {
+      "file": "crypto-kcs.svg",
+      "sha256": "78441036d820d1f781bd50201a168ca44ea32da2c883400c820b9c009f87313f"
+    },
+    "KIN": {
+      "file": "crypto-kin.svg",
+      "sha256": "d0f727189be6d5b283b1a1dc5ab0d77d8421c53a0fbba968ed90053b125ef3f3"
+    },
+    "KLOWN": {
+      "file": "crypto-klown.svg",
+      "sha256": "4eb63ad01bffd25c67d012bd567cbb7b4adddb9adad3fdbc0d8cfcf6cf198580"
+    },
+    "KMD": {
+      "file": "crypto-kmd.svg",
+      "sha256": "e38c315fa6004d2698cb52b942bcb4ddc850ac36ec119ecb04c6204557840649"
+    },
+    "KNC": {
+      "file": "crypto-knc.svg",
+      "sha256": "2ad3c9c95091945b911b548825348bcc2c02908954a0be64ea2998dfb60366d7"
+    },
+    "KRB": {
+      "file": "crypto-krb.svg",
+      "sha256": "40dc3045b7313c7f6f804497264c43494b609ea721d2ea4ba0eaebc76b39d908"
+    },
+    "KSM": {
+      "file": "crypto-ksm.svg",
+      "sha256": "7833f4d02513b375889bfebd2b2951ee30bb58e80db16bf94f808dd01d673907"
+    },
+    "LBC": {
+      "file": "crypto-lbc.svg",
+      "sha256": "5277ca099c5a1256f8bab43b4fe17d02e30e435cb858a2d035ddba6d43fc36b6"
+    },
+    "LEND": {
+      "file": "crypto-lend.svg",
+      "sha256": "49c726036a00cd6eddf8520a736be1b454003ae09fa0ce70143c280481e3219c"
+    },
+    "LEO": {
+      "file": "crypto-leo.svg",
+      "sha256": "ceed3845d96cbfc81a7cf8b9c61760dad2095d30f5087603cfe3f7d753b406e7"
+    },
+    "LINK": {
+      "file": "crypto-link.svg",
+      "sha256": "2457990f68e333130633497d20456de38af8421aba8fdb4149900e4e051f10fa"
+    },
+    "LKK": {
+      "file": "crypto-lkk.svg",
+      "sha256": "051f9919ae91338fb8c224055b549c6dcc9770361f536334c1af8f2fb5d63c08"
+    },
+    "LOOM": {
+      "file": "crypto-loom.svg",
+      "sha256": "821a0736c3174cafe70ff4835482cf8d879fb8677ec66794af3bfefd3c5485df"
+    },
+    "LPT": {
+      "file": "crypto-lpt.svg",
+      "sha256": "2af4904a76ebe446904c07d505ff1b5c84dde52aab70ea59ad33192ea07bafbd"
+    },
+    "LRC": {
+      "file": "crypto-lrc.svg",
+      "sha256": "38865546c900a5a32e2a953dc0ab36f8aea9c8c3c6403c11e58129f6dffc3d75"
+    },
+    "LSK": {
+      "file": "crypto-lsk.svg",
+      "sha256": "e76166ab5715e07d5d53410828d41c9b0e308a5545890195cfe2be425cbbb84e"
+    },
+    "LTC": {
+      "file": "crypto-ltc.svg",
+      "sha256": "21b1ffe201826ba5d027f814baab9103938898c0be374d3cc948bd119b55ce66"
+    },
+    "LUN": {
+      "file": "crypto-lun.svg",
+      "sha256": "251d3fd2e3ddaa3d9419f4afcf511c73dfe983e7d6591d6fd9653180857b7a6e"
+    },
+    "MAID": {
+      "file": "crypto-maid.svg",
+      "sha256": "4db02edfadbd8659d2f763da83e2434a055d08a7bdd3415b565db8a72fc6928a"
+    },
+    "MANA": {
+      "file": "crypto-mana.svg",
+      "sha256": "9bcdb5ee75989d67a05112afa0b3f17a3bf84e222958feeaae64678ff89033d0"
+    },
+    "MATIC": {
+      "file": "crypto-matic.svg",
+      "sha256": "479d03ee43daed6989b6debeff4ca7710411366fec06d9d7641f44710ea80117"
+    },
+    "MAX": {
+      "file": "crypto-max.svg",
+      "sha256": "a94c3b531c70e43838c03d67d49ff52bc59ad90fafc2fbe6bb87ff279e1bbec7"
+    },
+    "MCAP": {
+      "file": "crypto-mcap.svg",
+      "sha256": "e707edcf2d6f5b2f51a0b8c9dd72937c432ad3870f00e7358af4179ccc927c7b"
+    },
+    "MCO": {
+      "file": "crypto-mco.svg",
+      "sha256": "d597ffb8f933f820eee4a81fa84cc20d4993f34c5197316df14644b093f1570e"
+    },
+    "MDA": {
+      "file": "crypto-mda.svg",
+      "sha256": "3d505f6547da168dade25b4341780a0abc5de550f26a05c75203eadcdca52275"
+    },
+    "MDS": {
+      "file": "crypto-mds.svg",
+      "sha256": "94314a7a2a6f99b380f1da5eef44a2b4f5762520c91331cefdc50549c7279523"
+    },
+    "MED": {
+      "file": "crypto-med.svg",
+      "sha256": "d2d83fd6252e723b6ae849874b0a1449d22bc44024a20099bc9f61e8910e9d25"
+    },
+    "MEETONE": {
+      "file": "crypto-meetone.svg",
+      "sha256": "93a937037c0145feec356ea21738b0c34e06a4522f91760ab55918b054534139"
+    },
+    "MFT": {
+      "file": "crypto-mft.svg",
+      "sha256": "b24c065ca14834a98e3425a0e8d836fab8150ab689093ca90c7aaf717858db94"
+    },
+    "MIOTA": {
+      "file": "crypto-miota.svg",
+      "sha256": "e5285b572ca6203e499601cd65cd5ebf8f2a58710fbdd1ee151da866853bcdab"
+    },
+    "MITH": {
+      "file": "crypto-mith.svg",
+      "sha256": "e11e5cf8120fff8b94474c5576912c41241680cfd53b25f2673f7e853bf4d3a9"
+    },
+    "MKR": {
+      "file": "crypto-mkr.svg",
+      "sha256": "b0f766e536978c5675b9884219f0738ad729b0a075b073e62a2484c73c78ebf6"
+    },
+    "MLN": {
+      "file": "crypto-mln.svg",
+      "sha256": "b6d569d783bcc98a729c30f0c49b1d935a390b4669a0ca0da4d1b72f163b95a2"
+    },
+    "MNX": {
+      "file": "crypto-mnx.svg",
+      "sha256": "14f54814e76e36bc6c1e0dd33e14718d496fd76632af25ea1bfa47d7d0fbcc93"
+    },
+    "MNZ": {
+      "file": "crypto-mnz.svg",
+      "sha256": "d4ffd2649bfea70f11b303e9a97db554093eda31e08ad2162feb5c96b20021c7"
+    },
+    "MOAC": {
+      "file": "crypto-moac.svg",
+      "sha256": "03f045582b29d001440e9083f7d43a0745db71575b4cbac2b32f8b7a0b1db6b4"
+    },
+    "MOD": {
+      "file": "crypto-mod.svg",
+      "sha256": "f57a482b1e3abe07031370b4687e92c144606706e017daa5c972b4e6d47b285f"
+    },
+    "MONA": {
+      "file": "crypto-mona.svg",
+      "sha256": "399b5fcea5b11e44b3e315deeacbfd0a515051797d8c045528a503d780bdce51"
+    },
+    "MSR": {
+      "file": "crypto-msr.svg",
+      "sha256": "5975cf3387ea6d6a3d31ce6c44681740bee13c9bc17e704d0cad53fb3b43c6b2"
+    },
+    "MTH": {
+      "file": "crypto-mth.svg",
+      "sha256": "16a4076c3dae4666683bca1d8c1c2e2b390740137c0445411496ea627e7fae5a"
+    },
+    "MTL": {
+      "file": "crypto-mtl.svg",
+      "sha256": "3077ad7f50fdfd90324aedd04422452b49bcecc56f392dcbe056b3d75ad80112"
+    },
+    "MUSIC": {
+      "file": "crypto-music.svg",
+      "sha256": "6d4fe4569322d9a2f5cc4213418940b864fd66dbe471fe7638b2570772af9b90"
+    },
+    "MZC": {
+      "file": "crypto-mzc.svg",
+      "sha256": "82c85b2a76fdc765d036ea8f5a4adab926887ac297a5157ecf3e255a8cae9fbd"
+    },
+    "NANO": {
+      "file": "crypto-nano.svg",
+      "sha256": "1976d994cb92f42255a7f52db328265b8ef6bc09a929cd249a64402f9e0b7970"
+    },
+    "NAS": {
+      "file": "crypto-nas.svg",
+      "sha256": "2f0f429246b38bfce49726aec8cf3226667bc69da23c4bf370cb88a47f8518c3"
+    },
+    "NAV": {
+      "file": "crypto-nav.svg",
+      "sha256": "8adf6a2bdd61c2db8723a8e4a395eb959c3da57e6c716c167fa862b5eaeb8677"
+    },
+    "NCASH": {
+      "file": "crypto-ncash.svg",
+      "sha256": "62f81811d39ad0058c44f9eb8b0684548d33b70442c2fb77bb9815d6e24067b2"
+    },
+    "NDZ": {
+      "file": "crypto-ndz.svg",
+      "sha256": "14b3c743ff88defe0aa4ae1b544b25b96dc68ed01118a25c6ebec3acc6cddf11"
+    },
+    "NEBL": {
+      "file": "crypto-nebl.svg",
+      "sha256": "35dd172d9d8b5db063f7a7a19066ba2bb36b85d59952d40c7ee3db765641dac3"
+    },
+    "NEO": {
+      "file": "crypto-neo.svg",
+      "sha256": "e6975772080d71e8d8a821a6d26f0f23566c0c8642b2659d202028edf7f7ee5e"
+    },
+    "NEOS": {
+      "file": "crypto-neos.svg",
+      "sha256": "5689753d47591c88c8999a41cd847d5061dbea2052a45a24741f18ba08a4bf2d"
+    },
+    "NEU": {
+      "file": "crypto-neu.svg",
+      "sha256": "2802e958f86d2404d99b3fd491e6eef168628f770ef0617650ee3b671aaeef0c"
+    },
+    "NEXO": {
+      "file": "crypto-nexo.svg",
+      "sha256": "70bc41d5f5c02981df0ddb4c3ace194ac00dcf3c79801e694689b70137fa5fdc"
+    },
+    "NGC": {
+      "file": "crypto-ngc.svg",
+      "sha256": "629905277a141f34921b0bf096554a2ee52b0fee27d38f1e1f80327e21f24ae2"
+    },
+    "NIO": {
+      "file": "crypto-nio.svg",
+      "sha256": "27de4b4c5efe2af3f0815eb6bdd979eaa12361ca10c6983775fcef2864f6eee3"
+    },
+    "NKN": {
+      "file": "crypto-nkn.svg",
+      "sha256": "4f8378d4cc1ee6fe10bbcc35791fbe6b22757b9b2c82ad27add171db9b92147a"
+    },
+    "NLC2": {
+      "file": "crypto-nlc2.svg",
+      "sha256": "de64c8e39539c2625e6be6d02bb8e60f3fa9e1d21651a1b8435476c3e7f88b25"
+    },
+    "NLG": {
+      "file": "crypto-nlg.svg",
+      "sha256": "dfbd4212636d78f0061379c07fee5eed7b1f61070c0d5fc43e9502f54fb23146"
+    },
+    "NMC": {
+      "file": "crypto-nmc.svg",
+      "sha256": "98b16b211985ffde0f9ddb383fe0f649df0b391d1c57fc41f76ff8072cf4013d"
+    },
+    "NMR": {
+      "file": "crypto-nmr.svg",
+      "sha256": "f5e5b0acd755a77da9cf5b98b640e33f7195e0535d07828edd6bc12b467b8d20"
+    },
+    "NPXS": {
+      "file": "crypto-npxs.svg",
+      "sha256": "2b81c5e3f6441b3cb32208b81abed723b0bbefe45fda92d71fd60409b070f935"
+    },
+    "NTBC": {
+      "file": "crypto-ntbc.svg",
+      "sha256": "3f51a45a058fafddfc8e6ea6e1c9b31c8d2faad553fa407bda5f8c754103510e"
+    },
+    "NULS": {
+      "file": "crypto-nuls.svg",
+      "sha256": "c1ea0fd37ffc0d633bebfc6544f739bcbb0f71336445c32ee666f2353df16d78"
+    },
+    "NXS": {
+      "file": "crypto-nxs.svg",
+      "sha256": "d38aa7116c9bc121ba85585ddf5b1e6bdde2e9d33fc9b4e989ef50785e5b6b35"
+    },
+    "NXT": {
+      "file": "crypto-nxt.svg",
+      "sha256": "1b6eee44f3e6939eea398834a43533d0c8f4dde1e4b1976f743c8514570df37d"
+    },
+    "OAX": {
+      "file": "crypto-oax.svg",
+      "sha256": "5012d6e0887bdc0991d22312a042f61045c9479fe7a8f15713fc1eec7ae95fb4"
+    },
+    "OK": {
+      "file": "crypto-ok.svg",
+      "sha256": "e3ad09de4b69b6ae678bce3117992475c2ae9153ae3de29ad45fc0cb17049b7e"
+    },
+    "OMG": {
+      "file": "crypto-omg.svg",
+      "sha256": "21e62ed09b80044b7f67344506df8877d991a940207d7e84d21455d4c79f45d7"
+    },
+    "OMNI": {
+      "file": "crypto-omni.svg",
+      "sha256": "e2583dbe07367ca38577abb3b65b3fbd986fa7259b1514df5a2e2fcc3c5b04d1"
+    },
+    "ONE": {
+      "file": "crypto-one.svg",
+      "sha256": "15fe6ed46df0d407fc7708e7f8400ea51ac5a8c608c922ea46936f22f10a05b2"
+    },
+    "ONG": {
+      "file": "crypto-ong.svg",
+      "sha256": "75b47358b3b1734dbba3aeffa4b106cf025db061634ab78a953ed7993ab2d659"
+    },
+    "ONT": {
+      "file": "crypto-ont.svg",
+      "sha256": "c0b36726e36266ac51ca7b937102e13a0bbc1285c8c02cc1597cb58fc3ab3899"
+    },
+    "OOT": {
+      "file": "crypto-oot.svg",
+      "sha256": "3c1ff2ee784d190162758d3fdaa332ddeb7dfe644e4522654c828315902ae1a3"
+    },
+    "OST": {
+      "file": "crypto-ost.svg",
+      "sha256": "5d7601217b5016acf84657ff378de00de8c129780559353327839cd9baf10dc9"
+    },
+    "OX": {
+      "file": "crypto-ox.svg",
+      "sha256": "36f6f3b2c86eeff7f65acd9bee795cd184362c3b3492d5d38df274fc4e9bfe4d"
+    },
+    "OXT": {
+      "file": "crypto-oxt.svg",
+      "sha256": "cac37c89c58855d1eb612eeb9f226ca86a00e9b7f060b5a75bdccf0db56ceae1"
+    },
+    "OXY": {
+      "file": "crypto-oxy.svg",
+      "sha256": "494f0eab66d9625bcc5cd16daab4c1abdc6b40ebf83a82a68c750a27667fbbf7"
+    },
+    "PART": {
+      "file": "crypto-part.svg",
+      "sha256": "1a3aaa7e0f43c4643014035243989df1f79838ea4185ac80b0ed2bc36c058cee"
+    },
+    "PASC": {
+      "file": "crypto-pasc.svg",
+      "sha256": "4c0991205bea6c0b29bcea4b37ef7ac4dee9bc165dc77e383bb7fd4db4ae71f1"
+    },
+    "PASL": {
+      "file": "crypto-pasl.svg",
+      "sha256": "81371e9758fe7407030035446e077af7238f82ece2f866151fc47132f17c4e0c"
+    },
+    "PAX": {
+      "file": "crypto-pax.svg",
+      "sha256": "ba0f1136d774ea2b9cf5c3409b86ea03d944882f3e9348ded2cd936918a9690a"
+    },
+    "PAXG": {
+      "file": "crypto-paxg.svg",
+      "sha256": "64cb8bc6b8883a0a0e2d67ad844714079487c2426b5461363449926a4d4d6b49"
+    },
+    "PAY": {
+      "file": "crypto-pay.svg",
+      "sha256": "16daa9141078e82e4548ee6daebddab0d719d2a3d2322700dc44ac553f5a53d0"
+    },
+    "PAYX": {
+      "file": "crypto-payx.svg",
+      "sha256": "c2724adc8658e93278069c1db3287b565731d14195807d8271ecfd3ec41a83b5"
+    },
+    "PINK": {
+      "file": "crypto-pink.svg",
+      "sha256": "a406c581c649eb43e6aaf50124b1e6b9b412e1ba99088253bc4800b02055ae8d"
+    },
+    "PIRL": {
+      "file": "crypto-pirl.svg",
+      "sha256": "9a25f7e50ca78c524ce86e03f0b15cd4dd6cb39153666c39a3d234b27e877a20"
+    },
+    "PIVX": {
+      "file": "crypto-pivx.svg",
+      "sha256": "a53aa31109f7fd68530d0891d9f0cb8d593a0eda83122a3c95ad6fc6a30652e9"
+    },
+    "PLR": {
+      "file": "crypto-plr.svg",
+      "sha256": "476368e3fc7dc57831742147180d70790dc24d34c635aaacb1a20be93348d1a9"
+    },
+    "POA": {
+      "file": "crypto-poa.svg",
+      "sha256": "b4726ab4f5f864e5885b2f9234e0e7c55b0110a8ac8faa860721347670cc7b5f"
+    },
+    "POE": {
+      "file": "crypto-poe.svg",
+      "sha256": "4e3e93fc34caec72b173890421f891c3f052202a1ddbf06b226510fc8fb86bca"
+    },
+    "POLIS": {
+      "file": "crypto-polis.svg",
+      "sha256": "904d0c700791a843439bc380e1f803c52ca684707b0d4066a4fecfa9eb11d298"
+    },
+    "POLY": {
+      "file": "crypto-poly.svg",
+      "sha256": "ecdb99007813c47017e91010bbced6f00fec0e0e9e52bf3480bee5b574ef27e5"
+    },
+    "POT": {
+      "file": "crypto-pot.svg",
+      "sha256": "df7288dbbfbf2e9c6a91caa878fc0297bfb57c2aaac82d191bc992419682f41f"
+    },
+    "POWR": {
+      "file": "crypto-powr.svg",
+      "sha256": "0a74bb27b155e2e87278d06c59c20bd8df35221d5f134241df421c5791ce844a"
+    },
+    "PPC": {
+      "file": "crypto-ppc.svg",
+      "sha256": "19d78e0061daf4a77622bbb0ab40ceb744d9ce0b810591617c8e1de140f99c0a"
+    },
+    "PPP": {
+      "file": "crypto-ppp.svg",
+      "sha256": "81b3ec13b90e2dfcc727f4d9c714edcc19b824a1b01421208e4d2c93ac71d825"
+    },
+    "PPT": {
+      "file": "crypto-ppt.svg",
+      "sha256": "a803a7b7366e81452cb5b990bb5db8d4a3b5c43a4e17b69d6df1dd882fc0b09c"
+    },
+    "PRE": {
+      "file": "crypto-pre.svg",
+      "sha256": "d784b79a89b5896243393b062f2bbd1964dc77956d08f365cfcc85ffa8f3fe35"
+    },
+    "PRL": {
+      "file": "crypto-prl.svg",
+      "sha256": "497af9e13b700c3d642d052da07430fbdccdf07983e1d7f5a2329f5db36c12a2"
+    },
+    "PUNGO": {
+      "file": "crypto-pungo.svg",
+      "sha256": "ce36aaedc5813d916bdde538982ed9c8a388ceed6b46859103449559d1f4e49b"
+    },
+    "PURA": {
+      "file": "crypto-pura.svg",
+      "sha256": "253edff5252c4374711b8febaee067ed9eb0e8237cc678dc4d42a34c0addb3aa"
+    },
+    "QASH": {
+      "file": "crypto-qash.svg",
+      "sha256": "4792e8e34e8bc1b5510d0a66e0a2d5626ddd4e8e4c33d7f3394342ce4b92ab25"
+    },
+    "QIWI": {
+      "file": "crypto-qiwi.svg",
+      "sha256": "15004a0cef9e513960bbbfd416a850ca75b197e4775764da1dc4a31d21e2c1b2"
+    },
+    "QLC": {
+      "file": "crypto-qlc.svg",
+      "sha256": "5c17f75eaa70cabc85d0ca8d0bf1e9d1ccdb94212a77c05821698fd864198a69"
+    },
+    "QNT": {
+      "file": "crypto-qnt.svg",
+      "sha256": "c09cf511f38c879a0a60e315b2311c44e04a60b10222df3bc2e5ed51eb6c9412"
+    },
+    "QRL": {
+      "file": "crypto-qrl.svg",
+      "sha256": "54b8005ff524c633d1908de786b699a2d4fb256c140ec8ad2688df83ed224f4c"
+    },
+    "QSP": {
+      "file": "crypto-qsp.svg",
+      "sha256": "21dea0fd4e69cbb6ee235ec68c70da1d91e60d109b35c22920c085f486651b01"
+    },
+    "QTUM": {
+      "file": "crypto-qtum.svg",
+      "sha256": "70adb506de7a4a6626a46cbf35a0b93f94ee08a2eb3c3802f7182b30b343e75a"
+    },
+    "R": {
+      "file": "crypto-r.svg",
+      "sha256": "f0e7e5e344ff998cb60b8f80e6cc0624c37e48487bf7ecc8991689285c126a9a"
+    },
+    "RADS": {
+      "file": "crypto-rads.svg",
+      "sha256": "f353c9adcecc7dc06a461147fe76840baef49d50375c78bef58401fd76a1610e"
+    },
+    "RAP": {
+      "file": "crypto-rap.svg",
+      "sha256": "76d1825e16e497b22a6008a6d35df9f2efb3aa74c2b05bfda28dae2855ae0860"
+    },
+    "RAY": {
+      "file": "crypto-ray.svg",
+      "sha256": "8e1f9652252ce0aea0cc24cd4a099581eba2b696ae966aa92b6a86ee16d249f7"
+    },
+    "RCN": {
+      "file": "crypto-rcn.svg",
+      "sha256": "347d3e4bc4255169428422eaf6f1dabc3258958c0c48ed2e0079bca7886fc499"
+    },
+    "RDD": {
+      "file": "crypto-rdd.svg",
+      "sha256": "64b8aedaaf987cb192fbc114584fed5fecf92787a9cd1cd720afa9c93ad1bb0d"
+    },
+    "RDN": {
+      "file": "crypto-rdn.svg",
+      "sha256": "3d8842bbd572875fe395f1156ec7e6317d325e6cfd4bf1a5a1f04f26af189fbc"
+    },
+    "REN": {
+      "file": "crypto-ren.svg",
+      "sha256": "1ef05f8c10cf9145008bcd6299af03c7222e83f3fcc88b04079a1aa952eae4e3"
+    },
+    "REP": {
+      "file": "crypto-rep.svg",
+      "sha256": "0a80125320977fcf6af91fbe96c880e9328a267e731bd5bee59ecec29101e75b"
+    },
+    "REPV2": {
+      "file": "crypto-repv2.svg",
+      "sha256": "b5a1663dfb83734f14be5ec7488eb9bf32bf8ff767ed6f20beeb4197148eb0b7"
+    },
+    "REQ": {
+      "file": "crypto-req.svg",
+      "sha256": "15ec4c2dfbe9d54a5ec7e8741e54df5335b8e90ef0c5773d54c49840b91677f7"
+    },
+    "RHOC": {
+      "file": "crypto-rhoc.svg",
+      "sha256": "c02e276bbb691f9021b630ab3e60157a3b00aafec124591d2225f8b5f96cc332"
+    },
+    "RIC": {
+      "file": "crypto-ric.svg",
+      "sha256": "0b278a6fa0f197347a3c7d34c35bebe22ebffd29947fa7a6c94249f938f2af31"
+    },
+    "RISE": {
+      "file": "crypto-rise.svg",
+      "sha256": "771cb4535bd9580e203a4df479a7fd9d8cf0568619b1ed38e1f356246b3fa1a3"
+    },
+    "RLC": {
+      "file": "crypto-rlc.svg",
+      "sha256": "85c22f13cfd8204f9e22ab7078e7d3ecb1d923c05258c7324b30f5315afcc786"
+    },
+    "RPX": {
+      "file": "crypto-rpx.svg",
+      "sha256": "4bb98044ed0c4a574d4e9df472c2158dd4a75e72e6d0f4524934e2b5b5466b0a"
+    },
+    "RUB": {
+      "file": "crypto-rub.svg",
+      "sha256": "b224f70c0f3b2fede4525ceb297c16d0a7a7460576bcfad1ec2e20e14f3ffe0b"
+    },
+    "RVN": {
+      "file": "crypto-rvn.svg",
+      "sha256": "9bfe0110a69908d177214a6d3ab6896c89cd4b2966a21c892ec6b4e9451d0288"
+    },
+    "RYO": {
+      "file": "crypto-ryo.svg",
+      "sha256": "0ebf4a79039b7e7ea00b2a3d1bf9f5cbd6a74e74e47e52a79dbf29630f8f9d3f"
+    },
+    "SAFE": {
+      "file": "crypto-safe.svg",
+      "sha256": "dfbc770ffb6689489af9dabe482650e4d49fc0dc406ae352001619c946eb3648"
+    },
+    "SAFEMOON": {
+      "file": "crypto-safemoon.svg",
+      "sha256": "f7e00e8018450b6e6132ff34e76f402c67b0553e2e499e989394d09f41526a75"
+    },
+    "SAI": {
+      "file": "crypto-sai.svg",
+      "sha256": "0dcc5843ef010fa8e9bbaef3e66a787224a4c2d7b158c971792e66925846419a"
+    },
+    "SALT": {
+      "file": "crypto-salt.svg",
+      "sha256": "4c527508c5e37396e4e5a4a5269e678e09c4542692e392874a5759765c49fa13"
+    },
+    "SAN": {
+      "file": "crypto-san.svg",
+      "sha256": "b607f688ecc36d83dc3189efb8e186838dcba7953ebd0dffa8dd4801f2a0443f"
+    },
+    "SAND": {
+      "file": "crypto-sand.svg",
+      "sha256": "1441b86c9692b72cac6bb034afd8c10c5c3a956a1df6a3fde3af88b745b26628"
+    },
+    "SBD": {
+      "file": "crypto-sbd.svg",
+      "sha256": "998475d578b476840056b3456de3cff9ad94c53df3f3fdbc31dadc63983f6c19"
+    },
+    "SBERBANK": {
+      "file": "crypto-sberbank.svg",
+      "sha256": "ec032ea9787661fd59a759eaf91abec18bc6b73b6bbe5ce6dfc0809d81a54180"
+    },
+    "SC": {
+      "file": "crypto-sc.svg",
+      "sha256": "f921de13077d38cd7aba8746b7a6c98a442554a0d4b6b1f43d69697c7323e646"
+    },
+    "SER": {
+      "file": "crypto-ser.svg",
+      "sha256": "14a310442916a8346ba5715da910bf2f64e20c32dff766f42d602db357f25d62"
+    },
+    "SHIFT": {
+      "file": "crypto-shift.svg",
+      "sha256": "546215778d24a76e340936b9913fb6cbe9fe0482791b6e837d984f43ca6014cf"
+    },
+    "SIB": {
+      "file": "crypto-sib.svg",
+      "sha256": "00e73320084e132ce33b7debf9b4c6b5a752955d5ff4c44f5fce39a495b30e67"
+    },
+    "SIN": {
+      "file": "crypto-sin.svg",
+      "sha256": "599c861ee2051d2112ff797642a82fd6dbfc1cab36de8829ba5a2b164d8675e2"
+    },
+    "SKL": {
+      "file": "crypto-skl.svg",
+      "sha256": "8c8196e67325d6af893399dcecf9d23c5380d8f565297966be2355209601ddef"
+    },
+    "SKY": {
+      "file": "crypto-sky.svg",
+      "sha256": "e6f16e169e10036a5a9b19edb7b4dac25e35d4931ac0d690f0645f051836de2f"
+    },
+    "SLR": {
+      "file": "crypto-slr.svg",
+      "sha256": "adf17014e426f8afe535bafcece9812d0c730d1f5eb13cbff7b81f9eff1e3d86"
+    },
+    "SLS": {
+      "file": "crypto-sls.svg",
+      "sha256": "16418eacd23b3f08133adcbe6745caca23592b2c1f4945fcba09c3757d0cb9f3"
+    },
+    "SMART": {
+      "file": "crypto-smart.svg",
+      "sha256": "1d4c200fc5375d19bd07458dbf30c24954e14d62e6c38c16a0a674d4c9db9d25"
+    },
+    "SNGLS": {
+      "file": "crypto-sngls.svg",
+      "sha256": "f39e03d578b5ae19e7ad681ef77aac1677ae920084162902363ff4ac97c56951"
+    },
+    "SNM": {
+      "file": "crypto-snm.svg",
+      "sha256": "1397ed15bbb4d744aacbfb4afee470eed5663aff8ff9c8b52c60fdfcef461d24"
+    },
+    "SNT": {
+      "file": "crypto-snt.svg",
+      "sha256": "95a38ff4002db706486ded6d1c2761ca044f82a76e8849af064cb8fc71f6dfe7"
+    },
+    "SNX": {
+      "file": "crypto-snx.svg",
+      "sha256": "a76e2f20585d41d3083dd2e56b1ef8bbe2bf660c70412e0eec7090d1f61d7bfd"
+    },
+    "SOC": {
+      "file": "crypto-soc.svg",
+      "sha256": "1f5da69bc9f536945eb83b6a7013ade09f6689ee44be9cfea02d544bdbbc913c"
+    },
+    "SOL": {
+      "file": "crypto-sol.svg",
+      "sha256": "94e47e7c108a338cc4a79b82673d66cfbadfcf4c934ccb9c2ca8f13e8ea7dbb2"
+    },
+    "SPACEHBIT": {
+      "file": "crypto-spacehbit.svg",
+      "sha256": "67486f287cbff75c0c017e9ad8d05706821560058c42da7f8b7b467e247e80c4"
+    },
+    "SPANK": {
+      "file": "crypto-spank.svg",
+      "sha256": "606efc60cec3677260967c60165c644ed3f13e7b2e58add421827b34ab425d28"
+    },
+    "SPHTX": {
+      "file": "crypto-sphtx.svg",
+      "sha256": "d4b86adf641793e9e83a9132a333fd025c0350eef6ee159e0dac81c3c25f0027"
+    },
+    "SRN": {
+      "file": "crypto-srn.svg",
+      "sha256": "d22b0fe898e7a0d14606b956b9139645a0bcb309ec13c7baca4001019858b35f"
+    },
+    "STAK": {
+      "file": "crypto-stak.svg",
+      "sha256": "4717566e00e3471c8d14af367a047c078445bd1f0a592f11fe157ce17f46b87d"
+    },
+    "START": {
+      "file": "crypto-start.svg",
+      "sha256": "861c11848ae0c1c23d386213d5a2a0f687e932c8a623a620146c42c8b7bcf0f6"
+    },
+    "STEEM": {
+      "file": "crypto-steem.svg",
+      "sha256": "e185167e46c43cda2403abfd2458a8fb4a1d9e8350de40edccf8eab64d2bf43e"
+    },
+    "STORJ": {
+      "file": "crypto-storj.svg",
+      "sha256": "9c5ebc229d2f7b37f7827c913c7715b9c4a590d5cfccea6ae475b727f9777e18"
+    },
+    "STORM": {
+      "file": "crypto-storm.svg",
+      "sha256": "9d72608c296c9ae138a5bf4afa7013289565307bb6c5275feb5e32e113dd9b53"
+    },
+    "STOX": {
+      "file": "crypto-stox.svg",
+      "sha256": "99e15a383b7a3ee6f502e5e31c41c36484eeb0744bf48659c142506891e4115a"
+    },
+    "STQ": {
+      "file": "crypto-stq.svg",
+      "sha256": "ff5470293048524ecc78b765f43897fcc6981e5f1c5deb1eb19b123335a01387"
+    },
+    "STRAT": {
+      "file": "crypto-strat.svg",
+      "sha256": "ae392ef1ce32e908def318b6c853d96fe75dffd97ac72c011df99330ea26c200"
+    },
+    "STX": {
+      "file": "crypto-stx.svg",
+      "sha256": "2c546d73b22846b2f6b2314822861a489a0715349982b19127364342f36ac94d"
+    },
+    "SUB": {
+      "file": "crypto-sub.svg",
+      "sha256": "ab741b101c2d6fd4cf9dac9fd9f41e5d14f5a089eb7a0ac927fdd5d54160e164"
+    },
+    "SUMO": {
+      "file": "crypto-sumo.svg",
+      "sha256": "992be020f8b20492ebb68310e7daa7d1156f2284e3a49ffc4737b4a1121cff5e"
+    },
+    "SUSHI": {
+      "file": "crypto-sushi.svg",
+      "sha256": "183df6a30d9fc9c1b0e69f70ca46da85d5803683162b5d5b1abbfead5e05a85e"
+    },
+    "SYS": {
+      "file": "crypto-sys.svg",
+      "sha256": "2c44467489b2a34fb7f3e8410b0dcd46605d97728bfd4fdbe0c6f67850d21250"
+    },
+    "TAAS": {
+      "file": "crypto-taas.svg",
+      "sha256": "4a2e6c80aebc926b016e4a67fc5d609f426a7ce6c53c8c4ad6c3359426cf5848"
+    },
+    "TAU": {
+      "file": "crypto-tau.svg",
+      "sha256": "02107f86395f51cab3dd8506dfe0e16ef2289c51e7c83ded72e813f84e02dd4a"
+    },
+    "TBX": {
+      "file": "crypto-tbx.svg",
+      "sha256": "017f16913061af7b1e26eb1d1edba7ae3601522e2017ca87be1f48a2694c8ec3"
+    },
+    "TEL": {
+      "file": "crypto-tel.svg",
+      "sha256": "95b2ac785370e8f5fb4c8159919af4fc2a73cb656877f5ecbb74c2e7757cff77"
+    },
+    "TEN": {
+      "file": "crypto-ten.svg",
+      "sha256": "c58b3810d2d7aa9efff73326dd42ddb8676704b20558f35e0d740ae25676a7e5"
+    },
+    "TERN": {
+      "file": "crypto-tern.svg",
+      "sha256": "b13ade56b08b13defbb69a4a2dd8c7280d82e7bd3553ad60d70208243e3d555a"
+    },
+    "TGCH": {
+      "file": "crypto-tgch.svg",
+      "sha256": "6f969e857595f157b729ad00c5ab2d884c20c61b6739c4f410bca20c32cf5eac"
+    },
+    "THETA": {
+      "file": "crypto-theta.svg",
+      "sha256": "cf9eb0089aa3d1fe59c557bd309879aaba482e8f7abe3f1c498a128e7e80fa83"
+    },
+    "TIX": {
+      "file": "crypto-tix.svg",
+      "sha256": "c251995fc61aab3bea5e2854cd5ca593eb20057500a2b1c3b5c800b9ea150e75"
+    },
+    "TKN": {
+      "file": "crypto-tkn.svg",
+      "sha256": "383ca665038d68f7835175eff27ad13d61d9ef1ecb7b4a604d73869b8d0d0df7"
+    },
+    "TKS": {
+      "file": "crypto-tks.svg",
+      "sha256": "4073f48eb4e0eef01474c266b537db7b640990e878e72a5bf4dbc8bac77a3f07"
+    },
+    "TNB": {
+      "file": "crypto-tnb.svg",
+      "sha256": "4fd4d0f8a3f5fc5dd92b494fc1f3571378972f4760e6874651f8dd74d5ae7e4b"
+    },
+    "TNC": {
+      "file": "crypto-tnc.svg",
+      "sha256": "4d32c9e2c405361d98909ec2d74f2cdc2d4922e268637e1de2c54fb3276c783c"
+    },
+    "TNT": {
+      "file": "crypto-tnt.svg",
+      "sha256": "94d02c16a76fcf8c588edd64a222c71f0af1f799a49ddfb419e638cf0a2179e8"
+    },
+    "TOMO": {
+      "file": "crypto-tomo.svg",
+      "sha256": "b5f4d9b0f136db3d43cdf4879fbc018852b41d42f8c6855f667b4261c1c5d0a1"
+    },
+    "TPAY": {
+      "file": "crypto-tpay.svg",
+      "sha256": "d1dd06c3e36ce14f676ff27a959e7ae5e9d85005294ae90d30a4a0edadd7f460"
+    },
+    "TRIG": {
+      "file": "crypto-trig.svg",
+      "sha256": "7cd41b703eb1b0ef66806551803c594a35b0a35147683a92d7a6c59ad9a13eb8"
+    },
+    "TRTL": {
+      "file": "crypto-trtl.svg",
+      "sha256": "c8394e37ba02f7bcaed9a1494189d7752081808687c710e8b66c0efba4b435fd"
+    },
+    "TRX": {
+      "file": "crypto-trx.svg",
+      "sha256": "5b6b648320b6e99b8e60d447271f753dc9989183e3a07f0300ee44d0743130f0"
+    },
+    "TUSD": {
+      "file": "crypto-tusd.svg",
+      "sha256": "b24b326473679793701af62e13964ce9c4bd52e563232c557f5745964002ac35"
+    },
+    "TZC": {
+      "file": "crypto-tzc.svg",
+      "sha256": "bfe3cd7ca91b787997ce9ccc7803c7d0a8518bdbcad67e50ee04c0edaa9d3a69"
+    },
+    "UBQ": {
+      "file": "crypto-ubq.svg",
+      "sha256": "978de0c16ff20ead5c476ee69d575e0073b4f564589507332793650a759ac481"
+    },
+    "UMA": {
+      "file": "crypto-uma.svg",
+      "sha256": "ca8856ce824d18bbf45be82294e7d1bae75385fe0e5d1734cbccceba1a669be4"
+    },
+    "UNI": {
+      "file": "crypto-uni.svg",
+      "sha256": "2a3192f07ade04f86a45b30de0b006400803b84488b2d4266a4dd33cda192773"
+    },
+    "UNITY": {
+      "file": "crypto-unity.svg",
+      "sha256": "83db03dc8419b367d79d86f310bafe58a3ebdc4659738282bd4ef7fe07c6591b"
+    },
+    "USD": {
+      "file": "crypto-usd.svg",
+      "sha256": "60c951edd9bda664e2623252f1f7eb9964f9d931836c4baebb91f0321f5cb10d"
+    },
+    "USDC": {
+      "file": "crypto-usdc.svg",
+      "sha256": "7281e8cadfe9abc14e98b15b05cdc24cc24d68533a51e746141d4d98f2ca2bc8"
+    },
+    "USDT": {
+      "file": "crypto-usdt.svg",
+      "sha256": "cddba428a029844888b59bae59c6400ee684b0d51dfc490a4374eef6bb63ea16"
+    },
+    "UTK": {
+      "file": "crypto-utk.svg",
+      "sha256": "1b3d6a5f33494ace93a2420384d18465afa0ade538ce83e5395d2dc1ae7cae5b"
+    },
+    "VERI": {
+      "file": "crypto-veri.svg",
+      "sha256": "0b11cebd352fa65abf746feb4b511139b8cf8d73c00bc9ffa8815d9a54fcb4cb"
+    },
+    "VET": {
+      "file": "crypto-vet.svg",
+      "sha256": "6f5075e4d0364ad3f1a658afa7fcfb10f2732f0174609c66cdda44848528057f"
+    },
+    "VIA": {
+      "file": "crypto-via.svg",
+      "sha256": "6ac0372d6ced4d33b7ead2e53b5bb52c604a9e128f7d914466e08751c9c91591"
+    },
+    "VIB": {
+      "file": "crypto-vib.svg",
+      "sha256": "1090dba8c911122586fdcb4e2479a639b5fb694731a9fda73f70f44c623bc4ee"
+    },
+    "VIBE": {
+      "file": "crypto-vibe.svg",
+      "sha256": "679b0bf397e6be482eb803a2f3761bf31bda9be2ac18860ee444de17c3ea24cc"
+    },
+    "VIVO": {
+      "file": "crypto-vivo.svg",
+      "sha256": "6c94fe392505c054268ccee3e56adfa0fa6dde3d32a80c289e73d80517d8de02"
+    },
+    "VRC": {
+      "file": "crypto-vrc.svg",
+      "sha256": "6244aa9ee395a3d54373949fc17220f7a9706d4296fbedf8f29a6b3290c8dc28"
+    },
+    "VRSC": {
+      "file": "crypto-vrsc.svg",
+      "sha256": "f0f624c87ac0fd8a7ab83e783e696aee9091d1d6ca401b3d98362cf3feba529e"
+    },
+    "VTC": {
+      "file": "crypto-vtc.svg",
+      "sha256": "2f7c96e7b3d68fba3164186e149241487dcf2740d340cec768ff34c714b211c2"
+    },
+    "VTHO": {
+      "file": "crypto-vtho.svg",
+      "sha256": "dca823d9824bbc0069953e2a9738be2db5f9303de03d80c58ec22cc3a473c580"
+    },
+    "WABI": {
+      "file": "crypto-wabi.svg",
+      "sha256": "6958c3e47603503ea9d6e242371e497b5f64be9b746de39dff933da0390aa5ee"
+    },
+    "WAN": {
+      "file": "crypto-wan.svg",
+      "sha256": "13eb7048aabca910095dfbee784aa93a7af5fe1836b31fbef6dd8b9e25a77a3f"
+    },
+    "WAVES": {
+      "file": "crypto-waves.svg",
+      "sha256": "296db81aad5e8b2f22a4d1f877bb523b31a46962c2463f5bb53b586b761fea1b"
+    },
+    "WAX": {
+      "file": "crypto-wax.svg",
+      "sha256": "b9352d34ba1b060c0846a3cd5089d7e8df76314955712a6492deb77655ba12ab"
+    },
+    "WBTC": {
+      "file": "crypto-wbtc.svg",
+      "sha256": "3a57d25e32ace908c7a33d8ca3e30b8f6eda95eff2604799c504a4509bd657f5"
+    },
+    "WGR": {
+      "file": "crypto-wgr.svg",
+      "sha256": "974f2fc83ccb42501769bcdd25681d37a498a89fd81b89401f46ddecbeaf13cc"
+    },
+    "WICC": {
+      "file": "crypto-wicc.svg",
+      "sha256": "9efe7c6e6aa490d107ca6d883d9b4ac3be2dbc22b19ace85833225c625ade90c"
+    },
+    "WINGS": {
+      "file": "crypto-wings.svg",
+      "sha256": "0338d4ba5e408bc941abcb4a821496e45f8d4890df7a8d697eb24dd0bbbccf7b"
+    },
+    "WPR": {
+      "file": "crypto-wpr.svg",
+      "sha256": "544678ef4252f36e737e45628efa36fc5c590c5cf3d82b18312bc8cfedeba286"
+    },
+    "WTC": {
+      "file": "crypto-wtc.svg",
+      "sha256": "a69d35f576351a5549d3d4cfe9e9eb7916f658e262e71b3a26b33a0f8bff80d8"
+    },
+    "X": {
+      "file": "crypto-x.svg",
+      "sha256": "08e8375bd5506e1c88b6e697a0d407450328e91b6edd05f3d8c9680f007f480a"
+    },
+    "XAS": {
+      "file": "crypto-xas.svg",
+      "sha256": "46862767600c32d91b05dced6a06f15ab76751d9c986ca124abbd72f0bf05c06"
+    },
+    "XBC": {
+      "file": "crypto-xbc.svg",
+      "sha256": "603ad356311b56be69619bafbeea64f8ece66d602c54c481bc01bad6a10b2965"
+    },
+    "XBP": {
+      "file": "crypto-xbp.svg",
+      "sha256": "7af6a42c65eb6f2fefaf117e733c31b007bd8f4d1d66b2af3385e3144d0d75cf"
+    },
+    "XBY": {
+      "file": "crypto-xby.svg",
+      "sha256": "82790bf9e5fd78f1ea572bad2981599b8be7f5f232864c674cfd834270efbfd0"
+    },
+    "XCP": {
+      "file": "crypto-xcp.svg",
+      "sha256": "5cd8f95671ecc247930d862bbd22b125c6712daa87b1dca199805f8997c5df3b"
+    },
+    "XDN": {
+      "file": "crypto-xdn.svg",
+      "sha256": "6123fbc128fa07e2befe15c601593e0561ef3c6e8b7797ae97f918eb937ba58f"
+    },
+    "XEM": {
+      "file": "crypto-xem.svg",
+      "sha256": "f53aded7bd92a681ec600e6764184f71ccecd16e21a8eaf683b5a15d0e9a4b08"
+    },
+    "XIN": {
+      "file": "crypto-xin.svg",
+      "sha256": "b66455651927bd43aecb7844f77a0604e412f708db69728d300552f4c8bcd7a8"
+    },
+    "XLM": {
+      "file": "crypto-xlm.svg",
+      "sha256": "65b922105452f2c5276a2da9c289ac839b8a4d1b94d716c1aa5dd5b7f06fe52e"
+    },
+    "XMCC": {
+      "file": "crypto-xmcc.svg",
+      "sha256": "c6deac9a4c3cb2def5abef78f97c7789d6661c1d5999a0561ad766ed41a8b1ee"
+    },
+    "XMG": {
+      "file": "crypto-xmg.svg",
+      "sha256": "63f5a0c163ed77a515e5163c60734da54958ac55320712605e7109ac22db4b26"
+    },
+    "XMO": {
+      "file": "crypto-xmo.svg",
+      "sha256": "0c7fad56b0f396c762217753aa1610a458ab1463a0297e9d3cb16308389e5b0d"
+    },
+    "XMR": {
+      "file": "crypto-xmr.svg",
+      "sha256": "0ba4288b46abfe05366f1aa1c76c6b8a265af5c621dcee34eba2d2b9beeeff87"
+    },
+    "XMY": {
+      "file": "crypto-xmy.svg",
+      "sha256": "dedfe85335ba3081b85bb7846f554452a326bab9f708220e90cb3e50ece11d48"
+    },
+    "XP": {
+      "file": "crypto-xp.svg",
+      "sha256": "1206a53c54aba59833ff3f1c2323651c761c52cd6475d7072740037bceed1636"
+    },
+    "XPA": {
+      "file": "crypto-xpa.svg",
+      "sha256": "c88d9a9b2dce468d0e98d4747d08c58499dc06aee36a3ad44bc78e5d456063cf"
+    },
+    "XPM": {
+      "file": "crypto-xpm.svg",
+      "sha256": "1e34bd90ea64674d742626895795c6e05cfd28b81f7177a5e26d8c89c47562a3"
+    },
+    "XPR": {
+      "file": "crypto-xpr.svg",
+      "sha256": "185f161adba28deee9b918944cb873bb435925406e16c5b484c320b7720acd21"
+    },
+    "XRP": {
+      "file": "crypto-xrp.svg",
+      "sha256": "31fe41b6b3a4d98c9b46d7c37d60dea97fa5d9ebbd235ac5bfe23e4fd1eb8361"
+    },
+    "XSG": {
+      "file": "crypto-xsg.svg",
+      "sha256": "d17bc477ff4223212c01121e79e01c791909a1da93ffb95753437f2b321494ca"
+    },
+    "XTZ": {
+      "file": "crypto-xtz.svg",
+      "sha256": "70dae521a69f174fdb626814add9e9082a9a0354112f1f14ae785eac99df57cf"
+    },
+    "XUC": {
+      "file": "crypto-xuc.svg",
+      "sha256": "489b44371c2198a539291940707a65db619dafd1856aa67a5113ebff6a1af0f9"
+    },
+    "XVC": {
+      "file": "crypto-xvc.svg",
+      "sha256": "6b6c36a7a4ae0fc7c0505612139eaf706fba2975de3206717a3dd2cbd5373019"
+    },
+    "XVG": {
+      "file": "crypto-xvg.svg",
+      "sha256": "6ef3ed776442703b018ecaa443933aad4926d7d1bc5e9b99c90868ab35bb1065"
+    },
+    "XZC": {
+      "file": "crypto-xzc.svg",
+      "sha256": "2168d8b3550509e0d328bb405e5e4ca185fcdf7affef332bf7b5671bbce4e6b1"
+    },
+    "YFI": {
+      "file": "crypto-yfi.svg",
+      "sha256": "7e7b0d3a567c85d2622b7236accde43ba2bad117733c8f1f1316a7066b5260c9"
+    },
+    "YOYOW": {
+      "file": "crypto-yoyow.svg",
+      "sha256": "e74e27c924ead5ea2b6571489c9ee000e131efd42a49b1eeb190ba25cf8adfe6"
+    },
+    "ZCL": {
+      "file": "crypto-zcl.svg",
+      "sha256": "c0bb98c57c02bb029c2af7193fa578bb9e88c599d64aaa4fbd34b4e644f27c90"
+    },
+    "ZEC": {
+      "file": "crypto-zec.svg",
+      "sha256": "fa169a9b7a336a220cc233570e205a7a680796e856c62f835696682795ebb299"
+    },
+    "ZEL": {
+      "file": "crypto-zel.svg",
+      "sha256": "43c998d6d0e27afafd1ee075b9ef9399500e3e52d3d7dcb8c0216cdc38c423c6"
+    },
+    "ZEN": {
+      "file": "crypto-zen.svg",
+      "sha256": "af8d932bbd9964ee887997d49027b7c4ea50b8ee8a40a02cbeaeb9c04194e6b4"
+    },
+    "ZEST": {
+      "file": "crypto-zest.svg",
+      "sha256": "ed7850b033c8f75389a6ad3ad7d50df8749a6a72b1811f6b699d06298ed9bdda"
+    },
+    "ZIL": {
+      "file": "crypto-zil.svg",
+      "sha256": "78eb1dc596d228da8994a15a3856c02567e9d8d9f45cec9ad875cc1deab3d9f9"
+    },
+    "ZILLA": {
+      "file": "crypto-zilla.svg",
+      "sha256": "939493222d27f236903135e54978a1a6608eca04b279d7891d6796e429c2737c"
+    },
+    "ZRX": {
+      "file": "crypto-zrx.svg",
+      "sha256": "47b333b183e83c2b536d07c652843bf1dc7996aa5d00ba0809195d46b9c18832"
+    }
+  },
+  "stocks": {
+    "AAPL": {
+      "file": "stock-aapl.svg",
+      "sha256": "2a1509dccd25e6d2bc7a11a8e52941077e1a48555e192ce638699b9f083c2a7c"
+    },
+    "NVDA": {
+      "file": "stock-nvda.svg",
+      "sha256": "b0e4cfc12712c840d4d630c9a717200fbd09aeeadbd3faeac13bda2e2ed050b0"
+    },
+    "MSFT": {
+      "file": "stock-msft.svg",
+      "sha256": "f0fdaef83e59660c4da6e3988ca41fbe907e420cb86b48a94746caefec015bf9"
+    },
+    "AMZN": {
+      "file": "stock-amzn.svg",
+      "sha256": "f7ef379d2ea0da19e63e74e394ec6a1423e335ef785a456729da66a840858dbf"
+    },
+    "TSLA": {
+      "file": "stock-tsla.svg",
+      "sha256": "4b94d9eaf23849d6feec7a9c819e3699a35cbb76045ba7d482d17cbcc97414a5"
+    },
+    "META": {
+      "file": "stock-meta.svg",
+      "sha256": "e3e9db62f59dc477e5917687349b8aa9685b841d40300c1afad60ad85075cd2e"
+    },
+    "NFLX": {
+      "file": "stock-nflx.svg",
+      "sha256": "953016177fafc83dc8a51868a584600b39dfeff652a07be028a61283915df547"
+    },
+    "AMD": {
+      "file": "stock-amd.svg",
+      "sha256": "c4c2f985dc1427aa7a54e3f80ef5ca35dba911bbed184a0dc6def148c1dfa420"
+    },
+    "INTC": {
+      "file": "stock-intc.svg",
+      "sha256": "25d0d4387af0999eb5dc79b165ecfd7b972ff43047406da533f3207ac92c0a57"
+    },
+    "IBM": {
+      "file": "stock-ibm.svg",
+      "sha256": "0ebc89fa1d6618f1d376e5915004b99f27d708305d66ddb4a605fe40b16dfc3e"
+    },
+    "ORCL": {
+      "file": "stock-orcl.svg",
+      "sha256": "d355bd1561de9aea08928e662bdce5b4834f0dcb6096aa0b04b4eed23fc1fcb9"
+    },
+    "ADBE": {
+      "file": "stock-adbe.svg",
+      "sha256": "f52f92ca8caa174286ecd26be270f1667dc800f0a5c23af3defba59a24711688"
+    },
+    "CRM": {
+      "file": "stock-crm.svg",
+      "sha256": "9f8adb4f73acb235b2fe1c721f17d915d3559c905d1de9c7b678d76d0687eb08"
+    },
+    "PYPL": {
+      "file": "stock-pypl.svg",
+      "sha256": "085dc5ea611b62480a6d72a82a8da096142c63374319c73bf24ac3a1782b8c1a"
+    },
+    "SHOP": {
+      "file": "stock-shop.svg",
+      "sha256": "a5ea31f53511bb0b3663cb73ff96eaa8d0451fe9cad586625adfc02b729e4d4d"
+    },
+    "SPOT": {
+      "file": "stock-spot.svg",
+      "sha256": "b9ec9bec7769c35643981586d6ea0d675aaf3871b32f8a291bcac7a87fff0bc1"
+    },
+    "COIN": {
+      "file": "stock-coin.svg",
+      "sha256": "94dd360e4a750ce3a902c8bd7c83d9db8078bf923e4a040b538d92e0967a9d4d"
+    },
+    "UBER": {
+      "file": "stock-uber.svg",
+      "sha256": "8e580232236d43c715637618ce31621f2afc802a22af9b12706dc153c6a52002"
+    },
+    "ABNB": {
+      "file": "stock-abnb.svg",
+      "sha256": "04afb2a1db3f619be9030b38fd43440034a58db16adc8fed49de87b90b9e2778"
+    },
+    "V": {
+      "file": "stock-v.svg",
+      "sha256": "7cce4eea7b16b6eddf60d7d78b7b814d13ab3001bfa5e184480a7ff4a895e4ad"
+    },
+    "MA": {
+      "file": "stock-ma.svg",
+      "sha256": "b6e25beff2c54363d6c79d58a7c924cd484908c8f6203388b6c1fe34accfffaa"
+    },
+    "SONY": {
+      "file": "stock-sony.svg",
+      "sha256": "d012ec936e65a255f7b7b49a7e99c5aa7ab919fbc1487d8e09af82031c0e7090"
+    },
+    "SAP": {
+      "file": "stock-sap.svg",
+      "sha256": "79127bd0cdb41e5940ddbe895da58c4fe1fb6a912a7178f4bb4e108fb39c8758"
+    },
+    "ZM": {
+      "file": "stock-zm.svg",
+      "sha256": "da5b2f13d38ca61c88a227f58e3bebcbcbb55412d97678ecff49ae7c603f9a7b"
+    }
+  },
+  "sources": {
+    "crypto": {
+      "repository": "https://github.com/spothq/cryptocurrency-icons",
+      "revision": "1a63530be6e374711a8554f31b17e4cb92c25fa5",
+      "license": "CC0-1.0"
+    },
+    "stocks": {
+      "repository": "https://github.com/simple-icons/simple-icons",
+      "revision": "11.15.0",
+      "license": "CC0-1.0"
+    },
+    "indices": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Standard_and_Poor%27s_500_logo.svg",
+      "source": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/#overview",
+      "license": "PD-textlogo",
+      "description": "S&P 500 index wordmark; Wikimedia Commons file metadata identifies the originating index page."
+    }
+  },
+  "indices": {
+    "^GSPC": {
+      "file": "index-sp500.svg",
+      "sha256": "2d645738ab0631c8a23d29b569afd3a8c478b43b53fefe07123e32f80c0cd8dc"
+    }
+  }
+}

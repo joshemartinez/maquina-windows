@@ -1,0 +1,109 @@
+[package]
+name = "maquina"
+version = "0.1.0"
+description = "Maquina — Spatial Infinite Canvas & Tiling Terminal Workspace with Multi-Agent AI"
+authors = ["Maquina Creator"]
+edition = "2021"
+
+[lib]
+name = "maquina_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["unstable", "protocol-asset", "tray-icon"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "1"
+# reads the usage Antigravity keeps in one SQLite store per conversation (read-only)
+rusqlite = { version = "0.32", features = ["bundled"] }
+regex = "1"
+portable-pty = "0.8"
+parking_lot = "0.12"
+uuid = { version = "1", features = ["v4"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "blocking", "rustls-tls", "stream"] }
+chrono = { version = "0.4", features = ["serde"] }
+jiff = { version = "0.2", features = ["tzdb-bundle-always"] }
+png = "0.18"
+resvg = { version = "0.49", default-features = false, features = ["text"] }
+include_dir = "0.7.4"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+futures-util = "0.3"
+hmac = "0.12"
+sha2 = "0.10"
+ring = "0.17"
+sha1 = "0.10"
+base64 = "0.22"
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+iroh = { version = "1.6.0", default-features = false, features = ["tls-ring"] }
+tempfile = "3"
+webpki-roots = "0.26"
+jsonwebtoken = "9"
+nostr-sdk = "0.45.6"
+nostr = { version = "0.45.7", features = ["nip04"] }
+tokio = { version = "1", features = ["net", "rt-multi-thread", "sync", "time"] }
+ed25519-dalek = "2"
+tungstenite = { version = "0.28", features = ["rustls-tls-webpki-roots"] }
+cpal = "0.15"
+# 0.15+ genera sus bindings con bindgen >= 0.72: el 0.71 de whisper-rs 0.14 produce bindings rotos
+# con el glibc actual de Arch (2.42+), que es donde corre Omarchy.
+whisper-rs = "0.16"
+sherpa-onnx = "2.0.1"
+bzip2 = "0.6"
+tar = "0.4"
+tauri-plugin-global-shortcut = "2"
+tauri-plugin-notification = "2"
+tauri-plugin-single-instance = "2"
+keyring = { version = "3", features = ["windows-native"] }
+sysinfo = { version = "0.33", default-features = false, features = ["system", "disk", "network"] }
+# project explorer: walks folders honouring .gitignore (search, quick open) and watches them for changes
+ignore = "0.4"
+notify = "8"
+
+# Linux/Omarchy: credentials go to the Secret Service (gnome-keyring); without this keyring falls back to a memory store
+[target.'cfg(target_os = "linux")'.dependencies]
+keyring = { version = "3", features = ["sync-secret-service", "crypto-rust"] }
+# the embedded browser is placed inside its card through GTK (see src/linux_webviews.rs); same versions Tauri uses
+gtk = "0.18"
+webkit2gtk = "2.0"
+
+# whisper.cpp must be optimised even in debug builds, otherwise transcription is unusably slow
+[target.'cfg(windows)'.dependencies]
+webview2-com = "0.39"
+windows = { version = "0.62", features = [
+  "Foundation", "Foundation_Collections", "Media", "Media_Core", "Media_SpeechSynthesis", "Storage", "Storage_Streams", "Graphics_Capture", "Graphics_DirectX", "Graphics_DirectX_Direct3D11",
+  "Win32_Foundation", "Win32_Globalization", "Win32_Graphics_Direct3D", "Win32_Graphics_Direct3D11", "Win32_Graphics_Dxgi", "Win32_Graphics_Dxgi_Common",
+  "Win32_Graphics_Gdi", "Win32_Graphics_Dwm", "Win32_Media_MediaFoundation", "Win32_Security", "Win32_System_Com", "Win32_System_Com_StructuredStorage", "Win32_System_JobObjects", "Win32_System_Performance", "Win32_System_Threading",
+  "Win32_System_LibraryLoader", "Win32_System_Memory", "Win32_System_ProcessStatus", "Win32_System_Registry", "Win32_Storage_FileSystem",
+  "Win32_System_WinRT", "Win32_System_WinRT_Direct3D11", "Win32_System_WinRT_Graphics_Capture",
+  "Win32_UI_Shell", "Win32_UI_Shell_Common", "Win32_UI_WindowsAndMessaging", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_HiDpi",
+] }
+
+# Release: LTO fino + una unidad de códigogen + sin símbolos = binario más chico y más rápido,
+# sin ningún cambio de comportamiento.
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+
+# the vault's PIN check (PBKDF2, 210 000 rounds) takes seconds unoptimized; ring's code is not generic, so this applies
+[profile.dev.package.ring]
+opt-level = 3
+
+[profile.dev.package.whisper-rs-sys]
+opt-level = 3
+
+[profile.dev.package.whisper-rs]
+opt-level = 3
+
+# unpacking model packages (bzip2) is painfully slow unoptimized
+[profile.dev.package."libbz2-rs-sys@0.2.5"]
+opt-level = 3
+
+[profile.dev.package."bzip2@0.6.1"]
+opt-level = 3
+
+[profile.dev.package.tar]
+opt-level = 3

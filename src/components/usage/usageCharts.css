@@ -1,0 +1,82 @@
+/* Usage panel charts. Categorical steps are the validated light/dark pairs; text never takes a series colour. */
+:root {
+  --usage-src-antigravity: #3987e5;
+  --usage-src-claude: #d95926;
+  --usage-src-codex: #199e70;
+  --usage-src-mistral: #c98500;
+  --usage-src-chat: #d55181;
+  --usage-src-opencode: #9085e9;
+  --usage-kind-cache-read: #3987e5;
+  --usage-kind-input: #d95926;
+  --usage-kind-cache-write: #199e70;
+  --usage-kind-output: #c98500;
+  --usage-kind-output-ink: #ffffff;
+  --usage-grid: color-mix(in srgb, var(--foreground) 9%, transparent);
+  --usage-baseline: color-mix(in srgb, var(--foreground) 22%, transparent);
+}
+:root.light {
+  --usage-src-antigravity: #2a78d6;
+  --usage-src-claude: #eb6834;
+  --usage-src-codex: #1baf7a;
+  --usage-src-mistral: #eda100;
+  --usage-src-chat: #e87ba4;
+  --usage-src-opencode: #6250d6;
+  --usage-kind-cache-read: #2a78d6;
+  --usage-kind-input: #eb6834;
+  --usage-kind-cache-write: #1baf7a;
+  --usage-kind-output: #eda100;
+  --usage-kind-output-ink: #0b0b0b;
+}
+
+.usage-chart-col {
+  transition: opacity 120ms ease;
+}
+.usage-chart[data-hovering="true"] .usage-chart-slot:not([data-active="true"]) .usage-chart-col {
+  opacity: 0.45;
+}
+.usage-chart-slot:focus-visible {
+  outline: none;
+}
+.usage-chart-slot:focus-visible .usage-chart-col {
+  box-shadow: 0 0 0 2px var(--ring);
+}
+.usage-chart-tip {
+  background: var(--popover, var(--card));
+  color: var(--popover-foreground, var(--foreground));
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.18);
+}
+.usage-seg-block {
+  transition: filter 120ms ease;
+}
+.usage-seg-block:hover,
+.usage-seg-block:focus-visible {
+  filter: brightness(1.12);
+  outline: none;
+}
+
+/* Daily heatmap: one green, empty → busiest (sequential, never categorical) */
+:root {
+  --usage-heat-0: color-mix(in srgb, var(--foreground) 8%, transparent);
+  --usage-heat-1: color-mix(in srgb, #2fbf71 30%, transparent);
+  --usage-heat-2: color-mix(in srgb, #2fbf71 52%, transparent);
+  --usage-heat-3: color-mix(in srgb, #2fbf71 76%, transparent);
+  --usage-heat-4: #2fbf71;
+}
+:root.light {
+  --usage-heat-0: color-mix(in srgb, var(--foreground) 7%, transparent);
+  --usage-heat-1: color-mix(in srgb, #1a9f55 30%, transparent);
+  --usage-heat-2: color-mix(in srgb, #1a9f55 52%, transparent);
+  --usage-heat-3: color-mix(in srgb, #1a9f55 76%, transparent);
+  --usage-heat-4: #13843f;
+}
+.usage-heat-cell {
+  transition: filter 120ms ease;
+}
+.usage-heat-cell:hover {
+  filter: brightness(1.25);
+}
+.usage-heat-cell:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 1px;
+}

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-git-commit-details"
+description = "Enables the git_commit_details command without any pre-configured scope."
+commands.allow = ["git_commit_details"]
+
+[[permission]]
+identifier = "deny-git-commit-details"
+description = "Denies the git_commit_details command without any pre-configured scope."
+commands.deny = ["git_commit_details"]

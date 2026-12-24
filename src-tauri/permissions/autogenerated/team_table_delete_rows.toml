@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-team-table-delete-rows"
+description = "Enables the team_table_delete_rows command without any pre-configured scope."
+commands.allow = ["team_table_delete_rows"]
+
+[[permission]]
+identifier = "deny-team-table-delete-rows"
+description = "Denies the team_table_delete_rows command without any pre-configured scope."
+commands.deny = ["team_table_delete_rows"]

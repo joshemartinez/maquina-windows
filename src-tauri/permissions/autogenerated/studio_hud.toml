@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-studio-hud"
+description = "Enables the studio_hud command without any pre-configured scope."
+commands.allow = ["studio_hud"]
+
+[[permission]]
+identifier = "deny-studio-hud"
+description = "Denies the studio_hud command without any pre-configured scope."
+commands.deny = ["studio_hud"]

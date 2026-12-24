@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-git-snapshot-list"
+description = "Enables the git_snapshot_list command without any pre-configured scope."
+commands.allow = ["git_snapshot_list"]
+
+[[permission]]
+identifier = "deny-git-snapshot-list"
+description = "Denies the git_snapshot_list command without any pre-configured scope."
+commands.deny = ["git_snapshot_list"]

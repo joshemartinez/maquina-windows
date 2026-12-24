@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-navigate-child-webview"
+description = "Enables the navigate_child_webview command without any pre-configured scope."
+commands.allow = ["navigate_child_webview"]
+
+[[permission]]
+identifier = "deny-navigate-child-webview"
+description = "Denies the navigate_child_webview command without any pre-configured scope."
+commands.deny = ["navigate_child_webview"]

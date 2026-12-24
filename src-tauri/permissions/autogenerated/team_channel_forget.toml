@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-team-channel-forget"
+description = "Enables the team_channel_forget command without any pre-configured scope."
+commands.allow = ["team_channel_forget"]
+
+[[permission]]
+identifier = "deny-team-channel-forget"
+description = "Denies the team_channel_forget command without any pre-configured scope."
+commands.deny = ["team_channel_forget"]

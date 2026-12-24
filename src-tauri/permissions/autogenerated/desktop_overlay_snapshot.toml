@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-desktop-overlay-snapshot"
+description = "Enables the desktop_overlay_snapshot command without any pre-configured scope."
+commands.allow = ["desktop_overlay_snapshot"]
+
+[[permission]]
+identifier = "deny-desktop-overlay-snapshot"
+description = "Denies the desktop_overlay_snapshot command without any pre-configured scope."
+commands.deny = ["desktop_overlay_snapshot"]

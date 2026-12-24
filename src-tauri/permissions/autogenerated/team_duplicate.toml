@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-team-duplicate"
+description = "Enables the team_duplicate command without any pre-configured scope."
+commands.allow = ["team_duplicate"]
+
+[[permission]]
+identifier = "deny-team-duplicate"
+description = "Denies the team_duplicate command without any pre-configured scope."
+commands.deny = ["team_duplicate"]

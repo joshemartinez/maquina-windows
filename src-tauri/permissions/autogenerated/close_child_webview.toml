@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-close-child-webview"
+description = "Enables the close_child_webview command without any pre-configured scope."
+commands.allow = ["close_child_webview"]
+
+[[permission]]
+identifier = "deny-close-child-webview"
+description = "Denies the close_child_webview command without any pre-configured scope."
+commands.deny = ["close_child_webview"]

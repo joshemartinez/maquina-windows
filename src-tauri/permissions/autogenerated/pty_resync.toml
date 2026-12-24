@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-pty-resync"
+description = "Enables the pty_resync command without any pre-configured scope."
+commands.allow = ["pty_resync"]
+
+[[permission]]
+identifier = "deny-pty-resync"
+description = "Denies the pty_resync command without any pre-configured scope."
+commands.deny = ["pty_resync"]

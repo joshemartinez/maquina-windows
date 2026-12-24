@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-terminal-ports"
+description = "Enables the terminal_ports command without any pre-configured scope."
+commands.allow = ["terminal_ports"]
+
+[[permission]]
+identifier = "deny-terminal-ports"
+description = "Denies the terminal_ports command without any pre-configured scope."
+commands.deny = ["terminal_ports"]

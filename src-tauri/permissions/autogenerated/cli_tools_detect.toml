@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-cli-tools-detect"
+description = "Enables the cli_tools_detect command without any pre-configured scope."
+commands.allow = ["cli_tools_detect"]
+
+[[permission]]
+identifier = "deny-cli-tools-detect"
+description = "Denies the cli_tools_detect command without any pre-configured scope."
+commands.deny = ["cli_tools_detect"]

@@ -1,0 +1,253 @@
+/* ------------------------------------------------------------------ */
+/* The floating bots dock: its own transparent window on a screen edge */
+/* (left, right or top). The rail is cut from the same cloth as the    */
+/* app frame: one solid colour with a faint keyline, with concave       */
+/* fillets where it meets the screen edge so it seems to grow out of   */
+/* it. The chat panel opens beside it in that same colour.             */
+/* ------------------------------------------------------------------ */
+
+html.desktop-overlay-document, body.desktop-overlay-document, .desktop-overlay-document #root { background: transparent !important; margin: 0; padding: 0; overflow: hidden; width: 100%; height: 100%; }
+
+.desktop-overlay {
+  --dock: #0d0d0d;
+  --dock-surface: #212121;
+  --dock-raised: #242424;
+  --dock-line: rgba(255, 255, 255, 0.08);
+  /* hovers are the text colour at low strength, so they suit any theme */
+  --dock-hover: color-mix(in srgb, var(--dock-text) 7%, transparent);
+  --dock-text: #ffffff;
+  --dock-muted: #979797;
+  --dock-error: #ff6069;
+  --dock-invert: #f0f0f0;
+  --dock-invert-ink: #141414;
+  --dock-fillet: calc(24px * var(--dock-scale, 1));
+  /* the keyline: a thin band of the text colour just outside every shape, as the dynamic island draws it (1.5 pt at
+     16 %), so the dock stands apart from a wallpaper or window of its own colour */
+  --dock-keyline: color-mix(in srgb, var(--dock-text) 16%, transparent);
+  --dock-keyline-width: 1.5px;
+  --dock-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dock-spring: cubic-bezier(0.34, 1.32, 0.64, 1);
+  --desktop-muted: var(--dock-muted);
+  color: var(--dock-text);
+  font-family: "Inter", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  font-size: 13px; line-height: 18px; font-weight: 400;
+  overflow: hidden; position: relative; color-scheme: dark; user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+.desktop-overlay[data-theme=light] {
+  --dock: #e8e8eb;
+  --dock-surface: #ffffff;
+  --dock-raised: #fcfcfc;
+  --dock-line: rgba(20, 20, 20, 0.1);
+  --dock-text: #141414;
+  --dock-muted: #6b6b70;
+  --dock-error: #c0141d;
+  --dock-invert: #1c1c1e;
+  --dock-invert-ink: #ffffff;
+  color-scheme: light;
+}
+.desktop-overlay * { box-sizing: border-box; }
+.desktop-overlay button { color: inherit; background: none; border: 0; cursor: pointer; font: inherit; display: inline-flex; align-items: center; justify-content: center; gap: 7px; border-radius: 8px; padding: 7px; flex-shrink: 0; transition: scale 160ms var(--dock-ease), opacity 120ms; }
+.desktop-overlay button:hover { background: var(--dock-hover); }
+.desktop-overlay button:not(:disabled):active { scale: 0.96; }
+.desktop-overlay button:focus-visible, .desktop-overlay input:focus-visible, .desktop-overlay textarea:focus-visible { outline: 1px solid var(--dock-muted); outline-offset: 2px; }
+.desktop-overlay button:disabled { opacity: .42; cursor: default; }
+.desktop-overlay strong { font-weight: 600; }
+.desktop-overlay small { color: var(--dock-muted); font-size: 12px; line-height: 16px; display: block; }
+
+/* ---------- avatars and their status marks ---------- */
+
+.desktop-face { display: inline-flex; position: relative; align-items: center; justify-content: center; flex-shrink: 0; }
+/* Maquina's own marks: a small dot cut out of the avatar by a ring of the dock colour; busy bots get a slow halo */
+.desktop-status { position: absolute; bottom: -1px; right: -2px; width: 12px; height: 12px; border: 2.5px solid var(--dock); border-radius: 50%; background: #6a6a6a; }
+.desktop-status.idle { display: none; }
+/* drawn over its halo (Halo.tsx) */
+.desktop-status.working { background: none; border: 0; }
+.desktop-status.working::after { content: ""; position: absolute; inset: 0; border: 2.5px solid var(--dock); border-radius: 50%; background: #8fd3ff; }
+.desktop-status.waiting { width: 14px; height: 14px; background: #ffa733; }
+.desktop-status.unread { background: #31cf76; }
+.desktop-status.error { background: #fd2f3b; }
+.desktop-status.queued { background: #b9a3e6; }
+
+/* ---------- layout: rail on the edge, panel beside it (or below it on top) ---------- */
+
+.desktop-dock { display: flex; align-items: center; gap: 18px; flex-direction: row-reverse; }
+.desktop-dock[data-edge=left] { flex-direction: row; }
+.desktop-dock[data-edge=top] { flex-direction: column; align-items: stretch; gap: 18px; }
+.desktop-panel-slot { display: flex; align-items: center; height: 100%; min-height: 0; }
+.desktop-dock[data-edge=top] .desktop-panel-slot { width: min(380px, 100%); align-items: flex-start; }
+.desktop-dock[data-edge=top] .desktop-panel-slot > .desktop-panel { width: 100%; }
+
+/* ---------- the rail ---------- */
+
+.desktop-rail { position: relative; background: var(--dock); padding: 10px; display: flex; flex-direction: column; align-items: center; gap: 10px; flex-shrink: 0; border-radius: 22px 0 0 22px; }
+.desktop-dock[data-edge=left] .desktop-rail { border-radius: 0 22px 22px 0; }
+.desktop-dock[data-edge=top] .desktop-rail { flex-direction: row; border-radius: 0 0 22px 22px; }
+
+.desktop-rail { box-shadow: 0 0 0 var(--dock-keyline-width) var(--dock-keyline); }
+/* the concave fillets that blend the rail into the screen edge; the keyline runs round their curve up to the edge,
+   and the fillets' solid side covers the rail's own keyline where they meet it */
+.desktop-rail::before, .desktop-rail::after { content: ""; position: absolute; width: var(--dock-fillet); height: var(--dock-fillet); pointer-events: none; --hole: transparent calc(var(--dock-fillet) - var(--dock-keyline-width) - 0.5px), var(--dock-keyline) calc(var(--dock-fillet) - var(--dock-keyline-width)), var(--dock-keyline) calc(var(--dock-fillet) - 0.5px), var(--dock) var(--dock-fillet); }
+.desktop-dock[data-edge=right] .desktop-rail::before { right: 0; bottom: 100%; background: radial-gradient(circle at 0 0, var(--hole)); }
+.desktop-dock[data-edge=right] .desktop-rail::after { right: 0; top: 100%; background: radial-gradient(circle at 0 100%, var(--hole)); }
+.desktop-dock[data-edge=left] .desktop-rail::before { left: 0; bottom: 100%; background: radial-gradient(circle at 100% 0, var(--hole)); }
+.desktop-dock[data-edge=left] .desktop-rail::after { left: 0; top: 100%; background: radial-gradient(circle at 100% 100%, var(--hole)); }
+.desktop-dock[data-edge=top] .desktop-rail::before { top: 0; right: 100%; background: radial-gradient(circle at 0 100%, var(--hole)); }
+.desktop-dock[data-edge=top] .desktop-rail::after { top: 0; left: 100%; background: radial-gradient(circle at 100% 100%, var(--hole)); }
+
+.desktop-rail-items { overflow-y: auto; overflow-x: hidden; min-height: 0; width: calc(100% + 12px); margin: -6px; padding: 6px; display: flex; flex-direction: column; align-items: center; gap: 10px; scrollbar-width: none; flex: 1; }
+.desktop-rail-items::-webkit-scrollbar { display: none; }
+/* room around the seats so a raised seat is never clipped */
+.desktop-dock[data-edge=top] .desktop-rail-items { flex-direction: row; min-width: 0; width: auto; height: calc(100% + 12px); margin: -6px; padding: 6px; overflow-x: auto; overflow-y: hidden; }
+
+/* seats: just the avatar, a little larger on hover, larger still while its chat is open */
+.desktop-rail-items > button, .desktop-rail > .desktop-add { width: calc(44px * var(--dock-scale, 1)); height: calc(44px * var(--dock-scale, 1)); padding: 0; border-radius: 999px; transition: scale 160ms var(--dock-ease); }
+.desktop-rail-items > button:hover, .desktop-rail > .desktop-add:hover { background: none; scale: 1.06; }
+.desktop-rail-items > button:not(:disabled):active { scale: 0.92; }
+.desktop-rail-items > button[aria-pressed=true] { scale: 1.12; background: none; }
+.desktop-rail > .desktop-add { color: var(--dock-muted); }
+.desktop-rail > .desktop-add:hover { color: var(--dock-text); }
+
+/* Maquina's grip: a short bar at the end of the rail */
+.desktop-grip { color: transparent !important; touch-action: none; cursor: ns-resize !important; padding: 0 !important; width: 28px; height: 12px; position: relative; }
+.desktop-grip::before { content: ""; position: absolute; inset: 4px 2px; border-radius: 99px; background: var(--dock-muted); opacity: .45; transition: opacity 120ms, inset 120ms; }
+.desktop-grip:hover { background: none !important; }
+.desktop-grip:hover::before { opacity: .9; inset: 3px 0; }
+.desktop-dock[data-edge=top] .desktop-grip { width: 12px; height: 28px; cursor: ew-resize !important; }
+.desktop-dock[data-edge=top] .desktop-grip::before { inset: 2px 4px; }
+.desktop-dock[data-edge=top] .desktop-grip:hover::before { inset: 0 3px; }
+
+/* tucked away: a thin tab of the dock colour, flat against the edge */
+.desktop-dock.is-hidden .desktop-rail { padding: 0; border-radius: 6px 0 0 6px; }
+.desktop-dock.is-hidden .desktop-rail::before, .desktop-dock.is-hidden .desktop-rail::after { display: none; }
+.desktop-dock.is-hidden[data-edge=left] .desktop-rail { border-radius: 0 6px 6px 0; }
+.desktop-dock.is-hidden[data-edge=top] .desktop-rail { border-radius: 0 0 6px 6px; }
+
+/* ---------- panels: same cloth as the rail, round corners and its keyline ---------- */
+
+/* the panel touches its window's edges, so its keyline runs just inside the edge instead of outside */
+.desktop-panel { background: var(--dock); box-shadow: inset 0 0 0 var(--dock-keyline-width) var(--dock-keyline); border-radius: 24px; width: 380px; max-width: 100%; overflow: hidden; transform-origin: right center; animation: dock-panel-in 460ms var(--dock-spring) both; }
+.desktop-dock[data-edge=left] .desktop-panel { transform-origin: left center; }
+.desktop-dock[data-edge=top] .desktop-panel { transform-origin: top center; }
+@keyframes dock-panel-in { from { opacity: 0; transform: scale(0.82, 0.9); border-radius: 40px; } 60% { opacity: 1; } }
+.desktop-panel > * { animation: dock-content-in 340ms var(--dock-ease) 120ms both; }
+@keyframes dock-content-in { from { opacity: 0; transform: translateY(6px); filter: blur(4px); } }
+
+.desktop-panel header { display: flex; align-items: center; gap: 10px; padding: 12px 12px 8px 16px; }
+.desktop-panel header > strong, .desktop-title { flex: 1; min-width: 0; }
+.desktop-title strong { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; }
+.desktop-panel header > button { width: 30px; height: 30px; padding: 0; border-radius: 999px; color: var(--dock-muted); }
+.desktop-panel header > button:hover { background: var(--dock-surface); color: var(--dock-text); }
+
+/* ---------- chat ---------- */
+
+.desktop-chat { height: 100%; display: flex; flex-direction: column; }
+.desktop-chat > header, .desktop-chat-tools, .desktop-composer { flex-shrink: 0; }
+.desktop-chat-tools { padding: 0 12px 6px; min-height: 0; flex-shrink: 1; overflow-y: auto; }
+.desktop-chat-toolbar, .desktop-thread-bar, .desktop-details-title, .desktop-details-actions { display: flex; align-items: center; gap: 6px; }
+.desktop-chat-toolbar > button, .desktop-thread-bar > button { display: flex; align-items: center; justify-content: center; gap: 5px; min-height: 30px; border-radius: 10px; padding: 4px 8px; color: var(--dock-muted); font-size: 11px; }
+.desktop-chat-toolbar > button:hover, .desktop-thread-bar > button:hover { background: var(--dock-surface); color: var(--dock-text); }
+.desktop-runtime { flex: 1; min-width: 0; justify-content: space-between !important; }
+.desktop-runtime span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.desktop-runtime svg, .desktop-context-ring { flex-shrink: 0; }
+.desktop-context-ring { color: var(--dock-accent); }
+.desktop-context-ring.is-warning { color: #d69e36; }
+.desktop-context-ring.is-danger { color: var(--dock-error); }
+.desktop-thread-bar { margin-top: 3px; }
+.desktop-overlay select { min-width: 0; font: inherit; color: var(--dock-text); background: var(--dock-surface); border: 1px solid var(--dock-line); border-radius: 8px; padding: 5px 7px; }
+.desktop-thread-bar select { flex: 1; width: 0; font-size: 11px; }
+.desktop-chat-details { margin-top: 6px; padding: 10px; background: var(--dock-surface); border-radius: 12px; max-height: 225px; overflow: auto; font-size: 12px; }
+.desktop-details-title { justify-content: space-between; margin-bottom: 8px; }
+.desktop-details-title > button { display: flex; padding: 3px; border-radius: 6px; }
+.desktop-chat-details form, .desktop-chat-details label { display: flex; flex-direction: column; gap: 5px; }
+.desktop-chat-details form { gap: 8px; }
+.desktop-chat-details label { color: var(--dock-muted); font-size: 11px; }
+.desktop-chat-details select, .desktop-chat-details input { width: 100%; border-radius: 8px; font-size: 12px; }
+.desktop-chat-details p { line-height: 1.5; margin: 6px 0 10px; }
+.desktop-chat-details progress { display: block; width: 100%; height: 6px; margin: 8px 0 12px; accent-color: var(--dock-accent); }
+.desktop-details-actions { justify-content: flex-end; flex-wrap: wrap; }
+.desktop-details-actions > button { display: flex; align-items: center; gap: 5px; border-radius: 8px; padding: 6px 9px; background: var(--dock-raised); font-size: 11px; }
+.desktop-details-actions > button:last-child { background: var(--dock-invert); color: var(--dock-invert-ink); }
+.desktop-composer > button[aria-pressed=true] { color: var(--dock-error); background: var(--dock-raised); }
+.desktop-spin { animation: desktop-spin 1s linear infinite; }
+@keyframes desktop-spin { to { transform: rotate(360deg); } }
+.desktop-messages { padding: 8px 16px 12px; overflow-y: auto; flex: 1; min-height: 0; scrollbar-width: none; user-select: text; overscroll-behavior: contain; display: flex; flex-direction: column; gap: 8px; mask-image: linear-gradient(transparent, #000 20px, #000 calc(100% - 20px), transparent); }
+.desktop-message { align-self: flex-start; max-width: 85%; padding: 8px 12px; margin: 0; background: var(--dock-surface); border-radius: 22px; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 13px; line-height: 1.55; letter-spacing: -0.1px; animation: dock-msg-in 280ms var(--dock-spring) both; }
+.desktop-message.from-user { align-self: flex-end; background: var(--dock-raised); }
+@keyframes dock-msg-in { from { opacity: 0; transform: translateY(8px) scale(0.97); } }
+.desktop-message-author { display: block; font-size: 12px; font-weight: 500; color: var(--dock-muted); margin-bottom: 2px; }
+.desktop-message .market-quote-card { --foreground: var(--dock-text); --card: var(--dock-raised); --border: var(--dock-line); --tint: var(--desktop-tint); white-space: normal; margin-top: 9px; }
+.desktop-message.message-error, .desktop-error { color: var(--dock-error); }
+
+/* Maquina answers questions and permissions right here, in a card above the composer */
+.desktop-request { border: 0; background: var(--dock-surface); border-radius: 12px; padding: 10px 12px; overflow-wrap: anywhere; box-shadow: inset 3px 0 0 #ffa733; }
+.desktop-request > strong { font-size: 12px; color: #ffa733; }
+.desktop-request p { margin: 6px 0; white-space: pre-wrap; }
+.desktop-request pre { overflow: auto; max-height: 140px; font-size: 11px; }
+.desktop-request-options { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0 2px; }
+.desktop-request-options button { background: var(--dock-raised); border-radius: 999px; padding: 6px 12px; font-size: 12px; font-weight: 500; text-align: left; }
+.desktop-request-options button:last-child { background: var(--dock-invert); color: var(--dock-invert-ink); }
+.desktop-request form { display: flex; gap: 6px; margin-top: 6px; }
+.desktop-request input { flex: 1; }
+
+.desktop-overlay input, .desktop-overlay textarea { border: 1px solid var(--dock-line); background: var(--dock-surface); color: inherit; border-radius: 999px; min-width: 0; padding: 8px 12px; font: inherit; user-select: text; outline: none; }
+.desktop-overlay input:focus, .desktop-overlay textarea:focus { border-color: color-mix(in srgb, var(--dock-muted) 70%, transparent); }
+.desktop-overlay ::placeholder { color: var(--dock-muted); }
+
+/* the composer: a pill with a round, inverted send button inside its right end */
+.desktop-composer { margin: 8px 12px 12px; padding: 5px 5px 5px 14px; display: flex; align-items: flex-end; gap: 4px; min-height: 40px; border: 1px solid var(--dock-line); background: var(--dock-surface); border-radius: 20px; }
+.desktop-composer:focus-within { border-color: color-mix(in srgb, var(--dock-muted) 70%, transparent); }
+.desktop-composer textarea { resize: none; flex: 1; max-height: 120px; border: 0; background: none; border-radius: 0; padding: 5px 0; line-height: 18px; }
+.desktop-composer textarea:focus-visible { outline: none; }
+.desktop-composer > button { flex-shrink: 0; width: 28px; height: 28px; padding: 0; border-radius: 999px; color: var(--dock-muted); }
+.desktop-composer > button:last-child { background: var(--dock-invert); color: var(--dock-invert-ink); }
+.desktop-composer > button:last-child:hover { background: var(--dock-invert); opacity: .84; }
+
+.desktop-empty { color: var(--dock-muted); padding: 25px 15px; text-align: center; margin: auto 0; }
+.desktop-working { color: var(--dock-muted); font-size: 12px; padding: 2px 4px; margin: 0; display: flex; gap: 4px; align-items: center; }
+.desktop-working::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; box-shadow: 10px 0 currentColor, 20px 0 currentColor; margin-right: 22px; animation: dock-typing 1s ease-in-out infinite; }
+@keyframes dock-typing { 50% { opacity: .3; } }
+.desktop-error { padding: 0 16px 4px; margin: 0; font-size: 12px; overflow-wrap: anywhere; }
+
+/* ---------- add picker, menu, finished card ---------- */
+
+.desktop-picker { height: 360px; display: flex; flex-direction: column; }
+.desktop-picker > input { margin: 4px 12px 8px; }
+.desktop-picker-list { flex: 1; min-height: 0; overflow-y: auto; padding: 0 8px; scrollbar-width: none; }
+.desktop-picker-list > button { width: 100%; justify-content: start; border-radius: 10px; padding: 6px 8px; }
+.desktop-picker-list > button > span:nth-child(2) { flex: 1; text-align: left; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.desktop-picker > button { margin: 8px; justify-content: start; color: var(--dock-muted); }
+.desktop-menu { padding: 12px; align-self: center; }
+.desktop-menu h3 { font-size: 13px; font-weight: 600; margin: 4px 6px 10px; }
+.desktop-menu > button { width: 100%; justify-content: start; border-radius: 10px; padding: 7px 10px; }
+.desktop-menu p { color: var(--dock-muted); font-size: 12px; margin: 8px 6px; }
+
+/* a reply that just finished: a pill that drips out beside the rail */
+.desktop-finished { display: grid !important; grid-template-columns: 32px 1fr; gap: 0 10px !important; padding: 8px 16px 8px 8px !important; text-align: left; border-radius: 26px !important; width: auto !important; max-width: 320px; align-self: center; }
+.desktop-finished .desktop-face { grid-row: span 2; }
+.desktop-finished p { grid-column: 2; margin: 2px 0 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 12px; color: var(--dock-muted); }
+/* it is a button: the dock's button reset would otherwise leave the text floating on the wallpaper */
+.desktop-overlay .desktop-finished { background: var(--dock); box-shadow: 0 0 0 var(--dock-keyline-width) var(--dock-keyline), 0 8px 24px rgba(0, 0, 0, .28); }
+.desktop-finished:hover { background: var(--dock) !important; translate: -4px 0; }
+.desktop-dock[data-edge=left] .desktop-finished:hover { translate: 4px 0; }
+/* along the top edge it hangs right under the rail, centred, instead of floating down the slot */
+/* along the top edge it hangs right under the rail instead of floating down the slot, and follows the rail along the
+   edge the way the chat does: as far across the slot as the dock is across the screen */
+.desktop-dock[data-edge=top] .desktop-finished { align-self: flex-start; position: relative; left: calc(var(--dock-pos, .5) * 100%); transform: translateX(calc(var(--dock-pos, .5) * -100%)); transform-origin: top center; }
+.desktop-dock[data-edge=top] .desktop-finished:hover { translate: 0 4px; }
+
+.desktop-floating-error { position: absolute; bottom: 0; left: 0; background: var(--dock); box-shadow: 0 0 0 var(--dock-keyline-width) var(--dock-keyline); color: var(--dock-error); border-radius: 12px; padding: 6px 6px 6px 10px; max-width: 100%; display: flex; align-items: center; gap: 4px; font-size: 12px; overflow-wrap: anywhere; }
+
+/* a reply you have not read: a soft green ring breathes around the bot until you open it */
+.desktop-rail-items > button[data-activity=unread] { position: relative; }
+.dock-unread-ring { position: absolute; inset: 0; box-shadow: 0 0 0 2px #31cf76; border-radius: 999px; opacity: .7; pointer-events: none; animation: dock-unread 2.4s ease-in-out infinite; }
+@keyframes dock-unread { 50% { opacity: .9; } }
+/* tucked away with a reply waiting: the thin tab turns green and glows */
+.desktop-dock.is-hidden.has-unread .desktop-rail { background: #31cf76; animation: dock-tab-unread 2.4s ease-in-out infinite; }
+@keyframes dock-tab-unread { 50% { box-shadow: 0 0 10px 2px color-mix(in srgb, #31cf76 55%, transparent); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .desktop-panel, .desktop-panel > *, .desktop-message, .desktop-working::before { animation: none; }
+  .dock-unread-ring, .desktop-dock.is-hidden.has-unread .desktop-rail { animation: none; }
+  .desktop-overlay button { transition: none; }
+}

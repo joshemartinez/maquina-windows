@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monitor de terminales</title>
+<style>
+  /* Maquina pone estas variables según el tema activo */
+  body { margin: 0; padding: 10px; font: 12px/1.4 system-ui, sans-serif; background: var(--maquina-bg); color: var(--maquina-fg); }
+  .card { border: 1px solid var(--maquina-border); border-radius: 8px; padding: 8px 10px; margin-bottom: 8px; }
+  .row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .title { font-weight: 600; }
+  pre { margin: 6px 0 0; max-height: 72px; overflow: auto; font: 11px/1.35 ui-monospace, monospace; opacity: .75; white-space: pre-wrap; word-break: break-word; }
+  button { background: transparent; color: inherit; border: 1px solid var(--maquina-border); border-radius: 6px; padding: 2px 8px; font: inherit; cursor: pointer; }
+  button:hover { background: var(--maquina-hover); }
+  .empty { opacity: .6; padding: 24px 0; text-align: center; }
+</style>
+</head>
+<body>
+<div id="list"></div>
+<script>
+  const list = document.getElementById("list");
+  const esc = (s) => s.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+
+  async function refresh() {
+    try {
+      const terminals = await maquina.terminals.list();
+      if (!terminals.length) { list.innerHTML = '<div class="empty">No hay terminales abiertas.</div>'; return; }
+      const cards = await Promise.all(terminals.map(async (t) => {
+        const text = await maquina.terminals.read(t.id, 600);
+        const last = text.trim().split("\n").slice(-4).join("\n");
+        return `<div class="card"><div class="row"><span class="title">${esc(t.title)}</span>
+          <span><button data-id="${t.id}" data-act="enter">Enter</button> <button data-id="${t.id}" data-act="stop">Ctrl+C</button></span></div>
+          <pre>${esc(last) || "(sin salida)"}</pre></div>`;
+      }));
+      list.innerHTML = cards.join("");
+    } catch (e) {
+      list.innerHTML = '<div class="empty">' + esc(String(e.message || e)) + "</div>";
+    }
+  }
+
+  list.addEventListener("click", (ev) => {
+    const b = ev.target.closest("button[data-id]");
+    if (!b) return;
+    if (b.dataset.act === "enter") maquina.terminals.write(b.dataset.id, "", { enter: true });
+    else maquina.terminals.write(b.dataset.id, "\x03", { enter: false });
+  });
+
+  maquina.ready.then(() => { refresh(); setInterval(refresh, 2000); });
+</script>
+</body>
+</html>

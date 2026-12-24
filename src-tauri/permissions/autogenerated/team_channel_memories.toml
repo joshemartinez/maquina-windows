@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-team-channel-memories"
+description = "Enables the team_channel_memories command without any pre-configured scope."
+commands.allow = ["team_channel_memories"]
+
+[[permission]]
+identifier = "deny-team-channel-memories"
+description = "Denies the team_channel_memories command without any pre-configured scope."
+commands.deny = ["team_channel_memories"]

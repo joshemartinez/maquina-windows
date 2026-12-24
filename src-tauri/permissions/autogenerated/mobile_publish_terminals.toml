@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-mobile-publish-terminals"
+description = "Enables the mobile_publish_terminals command without any pre-configured scope."
+commands.allow = ["mobile_publish_terminals"]
+
+[[permission]]
+identifier = "deny-mobile-publish-terminals"
+description = "Denies the mobile_publish_terminals command without any pre-configured scope."
+commands.deny = ["mobile_publish_terminals"]

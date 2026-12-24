@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-uxplay-sync-window"
+description = "Enables the uxplay_sync_window command without any pre-configured scope."
+commands.allow = ["uxplay_sync_window"]
+
+[[permission]]
+identifier = "deny-uxplay-sync-window"
+description = "Denies the uxplay_sync_window command without any pre-configured scope."
+commands.deny = ["uxplay_sync_window"]

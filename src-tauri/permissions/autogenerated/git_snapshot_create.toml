@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-git-snapshot-create"
+description = "Enables the git_snapshot_create command without any pre-configured scope."
+commands.allow = ["git_snapshot_create"]
+
+[[permission]]
+identifier = "deny-git-snapshot-create"
+description = "Denies the git_snapshot_create command without any pre-configured scope."
+commands.deny = ["git_snapshot_create"]

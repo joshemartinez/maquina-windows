@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-android-apps-install"
+description = "Enables the android_apps_install command without any pre-configured scope."
+commands.allow = ["android_apps_install"]
+
+[[permission]]
+identifier = "deny-android-apps-install"
+description = "Denies the android_apps_install command without any pre-configured scope."
+commands.deny = ["android_apps_install"]

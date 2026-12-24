@@ -1,0 +1,143 @@
+/* The empty project: every way to start in it (terminal, agents, browser, notes, worktrees, tools).
+   Flat on purpose: no glows, gradients or shadows. Sized to fit without scrolling. */
+.terminal-launchpad {
+  --tl-accent: var(--tint, var(--primary));
+  --tl-soft: color-mix(in srgb, var(--tl-accent) 13%, transparent);
+  --tl-line: color-mix(in srgb, var(--foreground) 10%, transparent);
+  --tl-raise: color-mix(in srgb, var(--foreground) 3.5%, transparent);
+  --tl-hover: color-mix(in srgb, var(--foreground) 7%, transparent);
+  position: absolute; inset: 0; overflow: hidden auto;
+  display: flex; padding: 24px 28px;
+  container-type: size; container-name: launchpad;
+  scrollbar-width: none;
+}
+.terminal-launchpad::-webkit-scrollbar { display: none; }
+.tl-inner { width: min(900px, 100%); margin: auto; display: flex; flex-direction: column; gap: 18px; text-align: left; }
+.tl-inner button { font-family: inherit; color: inherit; cursor: pointer; }
+.tl-inner button:focus-visible { outline: 2px solid var(--tl-accent); outline-offset: 2px; }
+
+/* hero */
+.tl-hero { display: flex; align-items: center; gap: 13px; min-width: 0; }
+.tl-avatar {
+  flex: none; width: 42px; height: 42px; border-radius: 12px; overflow: hidden;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: 18px; font-weight: 650; color: var(--tl-accent); background: var(--tl-soft);
+}
+.tl-hero-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.tl-hero-text h2 { margin: 0; font-size: 21px; font-weight: 650; letter-spacing: -.025em; line-height: 1.15; color: var(--foreground); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tl-hero-text code { font-family: var(--font-mono, ui-monospace, monospace); font-size: 11px; color: var(--muted-foreground); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tl-guide { flex: none; display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 11px; border: 1px solid var(--tl-line); border-radius: 999px; background: transparent; font-size: 12px; color: var(--muted-foreground); transition: background .15s, color .15s; }
+.tl-guide:hover { color: var(--foreground); background: var(--tl-hover); }
+
+/* terminal: the main action */
+.tl-terminal { border: 1px solid var(--tl-line); border-radius: 14px; overflow: hidden; background: var(--tl-raise); }
+.tl-terminal-main {
+  width: 100%; display: flex; align-items: center; gap: 12px; padding: 11px 14px;
+  border: 0; background: transparent; text-align: left; transition: background .15s;
+}
+.tl-terminal-main:hover { background: var(--tl-hover); }
+.tl-terminal-glyph {
+  flex: none; width: 38px; height: 38px; border-radius: 10px; display: inline-flex; align-items: center; justify-content: center;
+  color: var(--primary-foreground, #fff); background: var(--tl-accent);
+}
+.tl-terminal-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.tl-terminal-text strong { font-size: 14px; font-weight: 620; }
+.tl-terminal-text span { font-size: 11.5px; color: var(--muted-foreground); }
+.tl-shells { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 8px 12px 9px; border-top: 1px solid var(--tl-line); }
+.tl-shells-spacer { flex: 1; }
+
+/* chips and switches */
+.tl-chip {
+  display: inline-flex; align-items: center; gap: 6px; height: 25px; padding: 0 10px;
+  border: 1px solid var(--tl-line); border-radius: 999px; background: transparent;
+  font-size: 11.5px; font-weight: 520; color: var(--foreground); white-space: nowrap;
+  transition: background .15s, border-color .15s, color .15s;
+}
+.tl-chip:hover { background: var(--tl-hover); }
+.tl-chip.is-default { border-color: color-mix(in srgb, var(--tl-accent) 50%, transparent); color: var(--tl-accent); }
+.tl-chip code { font-family: var(--font-mono, ui-monospace, monospace); font-size: 10.5px; color: var(--muted-foreground); }
+.tl-toggle { color: var(--muted-foreground); }
+.tl-toggle > i { position: relative; width: 22px; height: 13px; margin-left: 2px; border-radius: 999px; background: color-mix(in srgb, var(--foreground) 18%, transparent); transition: background .2s; }
+.tl-toggle > i::after { content: ""; position: absolute; left: 2px; top: 2px; width: 9px; height: 9px; border-radius: 50%; background: var(--background); transition: transform .2s ease; }
+.tl-toggle.is-on { color: var(--foreground); }
+.tl-toggle.is-on > i { background: var(--tl-accent); }
+.tl-toggle.is-on > i::after { transform: translateX(9px); }
+
+/* sections */
+.tl-section { display: flex; flex-direction: column; gap: 9px; min-width: 0; }
+.tl-section-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 25px; min-width: 0; }
+.tl-section-head h3 { flex: none; margin: 0; font-size: 12px; font-weight: 600; color: var(--muted-foreground); }
+
+/* agents: one line each, at most two rows */
+.tl-agents { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(200px, 100%), 1fr)); gap: 8px; }
+.tl-agent {
+  display: flex; align-items: center; gap: 9px; min-width: 0; height: 50px; padding: 0 7px 0 8px;
+  border: 1px solid var(--tl-line); border-radius: 12px; background: var(--tl-raise); transition: border-color .15s, background .15s;
+}
+.tl-agent:hover { border-color: color-mix(in srgb, var(--foreground) 18%, transparent); }
+.tl-agent-mark { flex: none; width: 32px; height: 32px; border-radius: 9px; display: inline-flex; align-items: center; justify-content: center; background: color-mix(in srgb, var(--foreground) 6%, transparent); }
+.tl-agent-name { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.tl-agent-name strong { font-size: 13px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tl-agent-name code { font-family: var(--font-mono, ui-monospace, monospace); font-size: 10.5px; color: var(--muted-foreground); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tl-agent-btn {
+  flex: none; width: 30px; height: 30px; display: inline-flex; align-items: center; justify-content: center;
+  border: 1px solid var(--tl-line); border-radius: 8px; background: transparent; color: var(--muted-foreground) !important;
+  transition: background .15s, border-color .15s, color .15s;
+}
+.tl-agent-btn:hover { background: var(--tl-soft); border-color: color-mix(in srgb, var(--tl-accent) 50%, transparent); color: var(--tl-accent) !important; }
+.tl-agent-more { justify-content: center; gap: 6px; font-size: 12px; font-weight: 560; color: var(--muted-foreground) !important; border-style: dashed; background: transparent; }
+.tl-agent-more:hover { color: var(--foreground) !important; background: var(--tl-hover); }
+.tl-agents-empty {
+  display: flex; align-items: center; justify-content: center; gap: 8px; height: 50px;
+  border: 1px dashed var(--tl-line); border-radius: 12px; background: transparent; font-size: 12px; color: var(--muted-foreground);
+}
+.tl-agents-empty.is-action:hover { color: var(--foreground); background: var(--tl-hover); }
+
+/* more ways to start: 3 × 2 */
+.tl-more { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.tl-card {
+  display: flex; align-items: center; gap: 10px; min-width: 0; height: 52px; padding: 0 11px; text-align: left;
+  border: 1px solid var(--tl-line); border-radius: 12px; background: var(--tl-raise); transition: border-color .15s, background .15s;
+}
+.tl-card:hover { border-color: color-mix(in srgb, var(--foreground) 18%, transparent); background: var(--tl-hover); }
+.tl-card-icon { flex: none; width: 32px; height: 32px; border-radius: 9px; display: inline-flex; align-items: center; justify-content: center; color: var(--tl-accent); background: var(--tl-soft); }
+.tl-card-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.tl-card-text strong { font-size: 12.5px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tl-card-text span { font-size: 11px; color: var(--muted-foreground); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tl-servers { display: flex; align-items: center; gap: 6px; min-width: 0; overflow: hidden; }
+.tl-servers-label { flex: none; display: inline-flex; align-items: center; gap: 5px; font-size: 11px; color: var(--muted-foreground); }
+
+.tl-kbd { flex: none; font-family: var(--font-mono, ui-monospace, monospace); font-size: 10px; padding: 2px 6px; border-radius: 6px; color: var(--muted-foreground); border: 1px solid var(--tl-line); }
+
+/* no project yet */
+.terminal-launchpad.is-blank .tl-inner { align-items: center; text-align: center; width: min(420px, 100%); gap: 0; }
+.tl-blank-orb { width: 64px; height: 64px; margin-bottom: 18px; border-radius: 18px; display: inline-flex; align-items: center; justify-content: center; color: var(--tl-accent); background: var(--tl-soft); }
+.tl-blank h2 { margin: 0 0 8px; font-size: 20px; font-weight: 650; letter-spacing: -.02em; }
+.tl-blank p { margin: 0 0 20px; font-size: 13px; color: var(--muted-foreground); line-height: 1.5; }
+.tl-primary { display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 16px; border: 0; border-radius: 999px; font-weight: 600; font-size: 13px; color: var(--primary-foreground, #fff) !important; background: var(--tl-accent); transition: filter .15s; }
+.tl-primary:hover { filter: brightness(1.08); }
+
+/* a quick fade in, nothing more */
+html:not([data-ui="classic"]) .terminal-launchpad .tl-inner { animation: tl-fade .25s ease backwards; }
+@keyframes tl-fade { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .terminal-launchpad .tl-inner { animation: none !important; } }
+
+/* still fits when the window is short or narrow: drop the secondary text first */
+@container launchpad (max-height: 560px) {
+  .tl-inner { gap: 12px; }
+  .tl-hero-text code, .tl-card-text span, .tl-agent-name code, .tl-servers { display: none; }
+  .tl-agent, .tl-card { height: 42px; }
+  .tl-avatar { width: 34px; height: 34px; font-size: 15px; }
+  .tl-hero-text h2 { font-size: 18px; }
+}
+@container launchpad (max-height: 430px) {
+  .tl-shells, .tl-section-head { display: none; }
+}
+@container launchpad (max-width: 640px) {
+  .tl-more { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tl-guide { font-size: 0; gap: 0; width: 28px; padding: 0; justify-content: center; }
+  .tl-servers { display: none; }
+}
+
+/* TUI style: square corners */
+:root[data-ui="tui"] :is(.tl-avatar, .tl-terminal, .tl-terminal-glyph, .tl-agent, .tl-agent-mark, .tl-card, .tl-card-icon, .tl-agents-empty, .tl-kbd, .tl-blank-orb, .tl-toggle > i, .tl-toggle > i::after) { border-radius: 0 !important; }

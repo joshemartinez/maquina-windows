@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-widget-create-example"
+description = "Enables the widget_create_example command without any pre-configured scope."
+commands.allow = ["widget_create_example"]
+
+[[permission]]
+identifier = "deny-widget-create-example"
+description = "Denies the widget_create_example command without any pre-configured scope."
+commands.deny = ["widget_create_example"]

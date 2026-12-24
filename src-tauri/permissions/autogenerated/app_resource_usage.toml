@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-app-resource-usage"
+description = "Enables the app_resource_usage command without any pre-configured scope."
+commands.allow = ["app_resource_usage"]
+
+[[permission]]
+identifier = "deny-app-resource-usage"
+description = "Denies the app_resource_usage command without any pre-configured scope."
+commands.deny = ["app_resource_usage"]

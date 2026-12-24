@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-desktop-island-vitals"
+description = "Enables the desktop_island_vitals command without any pre-configured scope."
+commands.allow = ["desktop_island_vitals"]
+
+[[permission]]
+identifier = "deny-desktop-island-vitals"
+description = "Denies the desktop_island_vitals command without any pre-configured scope."
+commands.deny = ["desktop_island_vitals"]

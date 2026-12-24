@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-voice-list-microphones"
+description = "Enables the voice_list_microphones command without any pre-configured scope."
+commands.allow = ["voice_list_microphones"]
+
+[[permission]]
+identifier = "deny-voice-list-microphones"
+description = "Denies the voice_list_microphones command without any pre-configured scope."
+commands.deny = ["voice_list_microphones"]

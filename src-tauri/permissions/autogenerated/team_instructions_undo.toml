@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-team-instructions-undo"
+description = "Enables the team_instructions_undo command without any pre-configured scope."
+commands.allow = ["team_instructions_undo"]
+
+[[permission]]
+identifier = "deny-team-instructions-undo"
+description = "Denies the team_instructions_undo command without any pre-configured scope."
+commands.deny = ["team_instructions_undo"]

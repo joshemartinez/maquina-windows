@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-team-channel-tasks"
+description = "Enables the team_channel_tasks command without any pre-configured scope."
+commands.allow = ["team_channel_tasks"]
+
+[[permission]]
+identifier = "deny-team-channel-tasks"
+description = "Denies the team_channel_tasks command without any pre-configured scope."
+commands.deny = ["team_channel_tasks"]

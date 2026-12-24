@@ -1,0 +1,111 @@
+/* Clawd moving on the dynamic island (ClawdSprite.tsx). Steps keep the pixel look: every move snaps, nothing glides. */
+
+.clawd-sprite {
+  display: block;
+  flex: none;
+  overflow: visible;
+  fill: #da7756;
+}
+
+/* drawn at a zoom of 1 whatever the screen's scale, so the GPU moves the pieces (src/lib/svgZoom.ts) */
+.clawd-sprite > svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  zoom: var(--svg-zoom, 1);
+}
+
+.clawd-sprite g,
+.clawd-sprite rect {
+  transform-box: fill-box;
+}
+
+.clawd-sprite .clawd-eye {
+  fill: var(--clawd-eye, var(--island-fill, var(--card, #000)));
+  transform-origin: center;
+  animation: clawd-blink 3.6s steps(1) infinite;
+}
+
+/* ---------- working: marching in place, bobbing, reading left and right ---------- */
+
+.clawd-sprite.is-work .clawd-legs-a { animation: clawd-step 0.5s steps(1) infinite; }
+.clawd-sprite.is-work .clawd-legs-b { animation: clawd-step 0.5s steps(1) -0.25s infinite; }
+.clawd-sprite.is-work .clawd-bob { animation: clawd-bob 0.25s steps(1) infinite; }
+.clawd-sprite.is-work .clawd-arm-l { animation: clawd-pump 0.5s steps(1) infinite; }
+.clawd-sprite.is-work .clawd-arm-r { animation: clawd-pump 0.5s steps(1) -0.25s infinite; }
+.clawd-sprite.is-work .clawd-look { animation: clawd-read 2.4s steps(1) infinite; }
+
+/* ---------- waiting for you: two hops, then a wave ---------- */
+
+.clawd-sprite.is-ask .clawd-jump { animation: clawd-hop 1.6s steps(1) infinite; }
+.clawd-sprite.is-ask .clawd-arm-r { animation: clawd-wave 1.6s steps(1) infinite; }
+.clawd-sprite.is-ask .clawd-look { transform: translate(-2px, -2px); }
+
+/* ---------- finished: a jump with both arms up and happy eyes ---------- */
+
+.clawd-sprite.is-done .clawd-jump { animation: clawd-cheer 1.4s steps(1) infinite; }
+.clawd-sprite.is-done .clawd-arm-l,
+.clawd-sprite.is-done .clawd-arm-r { animation: clawd-arms-up 1.4s steps(1) infinite; }
+.clawd-sprite.is-done .clawd-eye { animation: clawd-happy 1.4s steps(1) infinite; }
+
+@keyframes clawd-blink {
+  0%, 92%, 97% { transform: none; }
+  94% { transform: scaleY(0.15); }
+}
+
+@keyframes clawd-step {
+  0% { transform: translateY(-7px); }
+  50% { transform: none; }
+}
+
+@keyframes clawd-bob {
+  0% { transform: none; }
+  50% { transform: translateY(2px); }
+}
+
+@keyframes clawd-pump {
+  0% { transform: translateY(-3px); }
+  50% { transform: translateY(2px); }
+}
+
+@keyframes clawd-read {
+  0%, 50% { transform: none; }
+  20% { transform: translateX(-4px); }
+  35% { transform: translateX(4px); }
+  70% { transform: translateY(-2px); }
+}
+
+@keyframes clawd-hop {
+  0%, 30%, 100% { transform: none; }
+  8%, 22% { transform: translateY(-9px); }
+  15% { transform: translateY(-3px); }
+}
+
+@keyframes clawd-wave {
+  0%, 30% { transform: none; }
+  40%, 60%, 80% { transform: translate(3px, -18px); }
+  50%, 70%, 90% { transform: translate(3px, -11px); }
+}
+
+@keyframes clawd-cheer {
+  0%, 45% { transform: none; }
+  10%, 30% { transform: translateY(-6px); }
+  20% { transform: translateY(-12px); }
+}
+
+@keyframes clawd-arms-up {
+  0%, 45% { transform: none; }
+  10%, 30% { transform: translateY(-14px); }
+}
+
+@keyframes clawd-happy {
+  0%, 45% { transform: none; }
+  10%, 30% { transform: translateY(2px) scaleY(0.3); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .clawd-sprite * {
+    animation: none !important;
+  }
+}

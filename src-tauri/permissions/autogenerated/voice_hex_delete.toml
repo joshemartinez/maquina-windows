@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-voice-hex-delete"
+description = "Enables the voice_hex_delete command without any pre-configured scope."
+commands.allow = ["voice_hex_delete"]
+
+[[permission]]
+identifier = "deny-voice-hex-delete"
+description = "Denies the voice_hex_delete command without any pre-configured scope."
+commands.deny = ["voice_hex_delete"]

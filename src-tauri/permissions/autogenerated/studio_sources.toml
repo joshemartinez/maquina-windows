@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-studio-sources"
+description = "Enables the studio_sources command without any pre-configured scope."
+commands.allow = ["studio_sources"]
+
+[[permission]]
+identifier = "deny-studio-sources"
+description = "Denies the studio_sources command without any pre-configured scope."
+commands.deny = ["studio_sources"]

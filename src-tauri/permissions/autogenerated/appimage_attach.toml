@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-appimage-attach"
+description = "Enables the appimage_attach command without any pre-configured scope."
+commands.allow = ["appimage_attach"]
+
+[[permission]]
+identifier = "deny-appimage-attach"
+description = "Denies the appimage_attach command without any pre-configured scope."
+commands.deny = ["appimage_attach"]

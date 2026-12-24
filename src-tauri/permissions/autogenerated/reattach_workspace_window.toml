@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-reattach-workspace-window"
+description = "Enables the reattach_workspace_window command without any pre-configured scope."
+commands.allow = ["reattach_workspace_window"]
+
+[[permission]]
+identifier = "deny-reattach-workspace-window"
+description = "Denies the reattach_workspace_window command without any pre-configured scope."
+commands.deny = ["reattach_workspace_window"]

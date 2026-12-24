@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-ai-cli-chat"
+description = "Enables the ai_cli_chat command without any pre-configured scope."
+commands.allow = ["ai_cli_chat"]
+
+[[permission]]
+identifier = "deny-ai-cli-chat"
+description = "Denies the ai_cli_chat command without any pre-configured scope."
+commands.deny = ["ai_cli_chat"]

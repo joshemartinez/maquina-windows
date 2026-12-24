@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-team-export"
+description = "Enables the team_export command without any pre-configured scope."
+commands.allow = ["team_export"]
+
+[[permission]]
+identifier = "deny-team-export"
+description = "Denies the team_export command without any pre-configured scope."
+commands.deny = ["team_export"]

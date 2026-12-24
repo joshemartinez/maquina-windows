@@ -1,0 +1,18 @@
+/* A ring that grows out of a round mark: the look of an animated box-shadow spread. Animating the shadow itself paints
+   the page again on every frame of the screen (half a core with one bot thinking); this only scales a disc on the GPU.
+   What is under the mark is cut out, so see-through marks look the same. Sizes come from Halo.tsx. */
+.halo { position: absolute; left: 50%; top: 50%; width: var(--halo-wide); height: var(--halo-wide); margin: calc(var(--halo-wide) / -2) 0 0 calc(var(--halo-wide) / -2);
+  border-radius: 50%; pointer-events: none;
+  -webkit-mask: radial-gradient(circle closest-side, transparent calc(var(--halo-hole) - .3px), #000 calc(var(--halo-hole) + .3px));
+  mask: radial-gradient(circle closest-side, transparent calc(var(--halo-hole) - .3px), #000 calc(var(--halo-hole) + .3px)); }
+.halo::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--halo-color, var(--tint-soft)); transform: scale(var(--halo-rest)); }
+
+@keyframes halo-breathe { 0%, 100% { transform: scale(var(--halo-rest)); } 50% { transform: scale(1); } }
+@keyframes halo-ping { 0% { transform: scale(var(--halo-rest)); opacity: .5; } 70%, 100% { transform: scale(1); opacity: 0; } }
+@keyframes halo-swell { 0%, 100% { transform: scale(var(--halo-rest)); opacity: 0; } 50% { transform: scale(1); opacity: 1; } }
+
+.halo.is-breathe::before { animation: halo-breathe 1.6s ease-in-out infinite; }
+.halo.is-ping::before { animation: halo-ping 1.8s ease-out infinite; }
+.halo.is-swell::before { animation: halo-swell var(--halo-time, 1.8s) ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) { .halo { display: none; } }

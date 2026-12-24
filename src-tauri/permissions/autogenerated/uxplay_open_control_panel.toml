@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-uxplay-open-control-panel"
+description = "Enables the uxplay_open_control_panel command without any pre-configured scope."
+commands.allow = ["uxplay_open_control_panel"]
+
+[[permission]]
+identifier = "deny-uxplay-open-control-panel"
+description = "Denies the uxplay_open_control_panel command without any pre-configured scope."
+commands.deny = ["uxplay_open_control_panel"]

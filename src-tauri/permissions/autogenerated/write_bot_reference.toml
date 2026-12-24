@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-write-bot-reference"
+description = "Enables the write_bot_reference command without any pre-configured scope."
+commands.allow = ["write_bot_reference"]
+
+[[permission]]
+identifier = "deny-write-bot-reference"
+description = "Denies the write_bot_reference command without any pre-configured scope."
+commands.deny = ["write_bot_reference"]

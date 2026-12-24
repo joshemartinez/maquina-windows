@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-team-requests"
+description = "Enables the team_requests command without any pre-configured scope."
+commands.allow = ["team_requests"]
+
+[[permission]]
+identifier = "deny-team-requests"
+description = "Denies the team_requests command without any pre-configured scope."
+commands.deny = ["team_requests"]

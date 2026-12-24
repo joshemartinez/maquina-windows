@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-git-log-graph"
+description = "Enables the git_log_graph command without any pre-configured scope."
+commands.allow = ["git_log_graph"]
+
+[[permission]]
+identifier = "deny-git-log-graph"
+description = "Denies the git_log_graph command without any pre-configured scope."
+commands.deny = ["git_log_graph"]

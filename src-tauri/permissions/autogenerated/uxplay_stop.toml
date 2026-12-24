@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-uxplay-stop"
+description = "Enables the uxplay_stop command without any pre-configured scope."
+commands.allow = ["uxplay_stop"]
+
+[[permission]]
+identifier = "deny-uxplay-stop"
+description = "Denies the uxplay_stop command without any pre-configured scope."
+commands.deny = ["uxplay_stop"]

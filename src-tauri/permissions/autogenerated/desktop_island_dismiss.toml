@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-desktop-island-dismiss"
+description = "Enables the desktop_island_dismiss command without any pre-configured scope."
+commands.allow = ["desktop_island_dismiss"]
+
+[[permission]]
+identifier = "deny-desktop-island-dismiss"
+description = "Denies the desktop_island_dismiss command without any pre-configured scope."
+commands.deny = ["desktop_island_dismiss"]

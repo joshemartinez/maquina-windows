@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-git-snapshot-prune-turns"
+description = "Enables the git_snapshot_prune_turns command without any pre-configured scope."
+commands.allow = ["git_snapshot_prune_turns"]
+
+[[permission]]
+identifier = "deny-git-snapshot-prune-turns"
+description = "Denies the git_snapshot_prune_turns command without any pre-configured scope."
+commands.deny = ["git_snapshot_prune_turns"]

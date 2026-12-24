@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-note-image-save"
+description = "Enables the note_image_save command without any pre-configured scope."
+commands.allow = ["note_image_save"]
+
+[[permission]]
+identifier = "deny-note-image-save"
+description = "Denies the note_image_save command without any pre-configured scope."
+commands.deny = ["note_image_save"]

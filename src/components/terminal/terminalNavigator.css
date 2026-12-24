@@ -1,0 +1,167 @@
+.terminal-shell { display:flex; flex:1; width:100%; height:100%; min-width:0; min-height:0; --terminal-bar-h:clamp(44px,3.2vw,48px); --terminal-ui-text:clamp(13.8px,calc(12.9px + 0.12vw),15.5px); --terminal-ui-subtext:clamp(12.5px,calc(11.7px + 0.09vw),14px); }
+.terminal-navigator { --nav-bg:var(--glass-bg,var(--card)); --nav-hover:color-mix(in srgb,var(--foreground) 6%,transparent); --nav-selected:var(--tint-soft); display:flex; flex-direction:column; --nav-default-w:clamp(242px,19vw,308px); --nav-width:min(var(--nav-w,var(--nav-default-w)),50vw); position:relative; flex:0 0 var(--nav-width); width:var(--nav-width); min-width:0; min-height:0; border-right:1px solid var(--border); background:var(--nav-bg); color:var(--foreground); font-size:var(--terminal-ui-text); }
+.terminal-nav-header { display:flex; align-items:center; flex-shrink:0; height:var(--terminal-bar-h); padding:0 12px; gap:7px; }
+.terminal-navigator .terminal-nav-header { justify-content:flex-end; }
+.terminal-nav-icon { display:inline-flex; align-items:center; justify-content:center; flex:0 0 32px; width:32px; height:32px; padding:0; border-radius:8px; background:transparent; color:var(--muted-foreground); cursor:pointer; }
+.terminal-nav-icon > svg { width:17px; height:17px; }
+.terminal-nav-icon:hover, .terminal-nav-icon[aria-pressed=true] { background:var(--nav-hover); color:var(--foreground); }
+.terminal-navigator button:focus-visible, .terminal-nav-search:focus-within { outline:2px solid var(--ring); outline-offset:-2px; }
+.terminal-nav-spaces { display:flex; flex-direction:column; flex:1 1 auto; min-height:104px; padding:0 9px 12px; }
+.terminal-nav-agents { display:flex; flex-direction:column; flex:0 1 auto; min-height:104px; padding:9px; border-top:1px solid var(--border); }
+.terminal-nav-section-heading { display:flex; align-items:center; justify-content:space-between; flex-shrink:0; height:34px; padding:0 9px; color:var(--muted-foreground); font-size:var(--terminal-ui-subtext); font-weight:600; letter-spacing:.02em; }
+/* no scrollbar-width here: in WebView2 it swaps in the native Windows bar (arrows included) and drops each
+   interface style's ::-webkit-scrollbar look from index.css, classic-ui.css, test-ui.css and tui.css */
+.terminal-nav-list { min-height:0; overflow:hidden auto; }
+.terminal-nav-row { position:relative; display:flex; align-items:center; gap:10px; width:100%; min-width:0; height:40px; margin:1px 0; padding:0 9px; border-radius:8px; background:transparent; text-align:left; color:var(--foreground); font-size:var(--terminal-ui-text); font-weight:500; cursor:pointer; user-select:none; }
+.terminal-nav-row:hover { background:var(--nav-hover); }
+.terminal-nav-row[aria-current] { background:var(--nav-selected); color:var(--foreground); }
+/* reordering spaces: the held row lifts and follows the pointer, a dashed slot shows where it lands */
+.terminal-nav-space-list { position:relative; }
+.terminal-nav-space-list.is-reordering, .terminal-nav-space-list.is-reordering * { cursor:grabbing !important; }
+.terminal-nav-space-list.is-reordering > .terminal-nav-row:not([aria-current], .is-dragging):hover { background:transparent; }
+.terminal-nav-row.is-dragging { z-index:3; background:color-mix(in srgb, var(--card) 92%, var(--tint) 8%) !important; box-shadow:0 0 0 1.5px color-mix(in srgb, var(--tint) 60%, transparent), 0 10px 26px -6px rgba(0,0,0,.45), 0 2px 6px rgba(0,0,0,.2); will-change:transform; transition:box-shadow .15s, background .15s; }
+.terminal-nav-row.is-dragging.is-dropping { transition:transform .18s cubic-bezier(.2,.8,.2,1), box-shadow .18s, background .18s; box-shadow:none; }
+.terminal-nav-drop-slot { position:absolute; left:0; right:0; z-index:0; border-radius:8px; border:1.5px dashed color-mix(in srgb, var(--tint) 55%, transparent); background:color-mix(in srgb, var(--tint) 9%, transparent); pointer-events:none; transition:top .2s cubic-bezier(.2,.8,.2,1); }
+@media (prefers-reduced-motion: reduce) { .terminal-nav-drop-slot, .terminal-nav-row.is-dragging.is-dropping { transition:none; } }
+.terminal-nav-row[aria-current] :is(.terminal-nav-age, .terminal-nav-agent-icon) { color:inherit; }
+.terminal-nav-space-avatar { --space-avatar-size:29px; display:flex; align-items:center; justify-content:center; flex:0 0 var(--space-avatar-size); width:var(--space-avatar-size); height:var(--space-avatar-size); border-radius:8px; overflow:hidden; color:white; font-size:calc(var(--space-avatar-size) * 0.46); font-weight:600; line-height:1; }
+.terminal-nav-space-avatar > img { width:100%; height:100%; object-fit:cover; border-radius:0; display:block; }
+.terminal-nav-space-avatar > img[src^="data:image/svg+xml"] { object-fit:contain; }
+.terminal-nav-space-avatar > :is(svg,span) { width:76%; height:76%; flex-shrink:0; }
+.terminal-nav-space-avatar > span > svg { width:100%; height:100%; display:block; }
+.terminal-nav-row-name { flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.terminal-nav-group-label { display:flex; align-items:center; gap:7px; padding:12px 10px 5px; color:var(--muted-foreground); font-size:var(--terminal-ui-subtext); font-weight:500; }
+.terminal-nav-group-label.is-done { color:#22c55e; }
+.terminal-nav-group-label.is-working { color:var(--tint); }
+.terminal-nav-group-label.is-blocked { color:#f59e0b; }
+.terminal-nav-group-label > span { font-variant-numeric:tabular-nums; color:var(--muted-foreground); }
+.terminal-nav-agent-icon-wrap { --space-avatar-size:29px; position:relative; display:inline-flex; align-items:center; justify-content:center; flex:0 0 var(--space-avatar-size); width:var(--space-avatar-size); height:var(--space-avatar-size); }
+.terminal-nav-agent-icon { width:76%; height:76%; flex-shrink:0; color:var(--muted-foreground); }
+.terminal-nav-agent-icon > svg { width:100%; height:100%; display:block; }
+.terminal-nav-age { color:var(--muted-foreground); font-size:var(--terminal-ui-subtext); font-variant-numeric:tabular-nums; }
+.terminal-nav-agent-state { width:8px; height:8px; flex-shrink:0; margin-left:5px; border-radius:50%; }
+.terminal-nav-agent-state.is-idle { border:1.5px solid var(--muted-foreground); opacity:.65; }
+.terminal-nav-agent-state.is-done { background:#22c55e; border:0; box-shadow:0 0 8px rgba(34,197,94,.55); }
+.terminal-nav-agent-spinner { flex-shrink:0; margin-left:3px; color:var(--tint); animation:terminal-agent-spin .9s linear infinite; }
+.terminal-nav-agent-blocked { display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; height:21px; padding:0 7px; margin-left:4px; border-radius:6px; background:rgba(245,158,11,.16); color:#f59e0b; font-size:12px; font-weight:600; line-height:1; white-space:nowrap; }
+.terminal-nav-agent-blocked.is-compact { width:17px; height:17px; padding:0; border-radius:5px; font-weight:700; }
+.terminal-nav-collapsed-dot { position:absolute; right:0; bottom:0; width:8px; height:8px; border-radius:50%; border:1.5px solid var(--card); }
+.terminal-nav-collapsed-dot.is-done { background:#22c55e; }
+.terminal-nav-collapsed-dot.is-working { background:var(--tint); }
+.terminal-nav-collapsed-dot.is-blocked { background:#f59e0b; }
+@keyframes terminal-agent-spin { to { transform:rotate(360deg); } }
+/* a space's activity on its icon when the panel is folded: agent state bottom-right, a running process top-right */
+.terminal-nav-space-avatar-wrap { position:relative; display:inline-flex; flex:0 0 auto; }
+.terminal-nav-space-avatar-wrap > .terminal-nav-collapsed-dot { right:-3px; bottom:-3px; width:10px; height:10px; border-width:2px; }
+.terminal-nav-collapsed-dot.is-working { animation:terminal-nav-pulse 1.4s ease-in-out infinite; }
+/* the dot is drawn over its ring (Halo.tsx) */
+.terminal-nav-process-dot { position:relative; width:7px; height:7px; flex-shrink:0; }
+.terminal-nav-process-dot::after { content:""; position:absolute; inset:0; border-radius:50%; background:#38bdf8; }
+.terminal-nav-process-dot.is-corner { position:absolute; top:-3px; right:-3px; width:10px; height:10px; }
+.terminal-nav-process-dot.is-corner::after { border:2px solid var(--card); }
+@keyframes terminal-nav-pulse { 50% { opacity:.45; } }
+@media(prefers-reduced-motion:reduce) { .terminal-nav-collapsed-dot.is-working { animation:none; } }
+.terminal-nav-empty { padding:9px 11px; color:var(--muted-foreground); font-size:var(--terminal-ui-subtext); line-height:1.55; }
+.terminal-nav-search { display:flex; align-items:center; gap:8px; flex-shrink:0; margin:0 9px 9px; padding:0 7px 0 10px; height:37px; border:1px solid var(--border); border-radius:8px; color:var(--muted-foreground); }
+.terminal-nav-search > svg { width:16px; height:16px; flex-shrink:0; }
+.terminal-nav-search input { width:100%; min-width:0; background:transparent; color:var(--foreground); border:0; outline:0; font-size:var(--terminal-ui-text); }
+.terminal-nav-search .terminal-nav-icon { flex-basis:25px; width:25px; height:25px; }
+.terminal-nav-search .terminal-nav-icon > svg { width:15px; height:15px; }
+.terminal-nav-field { display:flex; flex-direction:column; gap:7px; margin-bottom:16px; font-size:14px; color:var(--muted-foreground); }
+.terminal-navigator.is-collapsed { flex-basis:48px; width:48px; }
+/* The width is --nav-w (dragged by the user, inline) or the default; labels fade in when a drag widens the rail. */
+/* same motion as the right panel (terminalSidebarDock.css --dock-motion): 240 ms ease-in-out for the width and the fades */
+.terminal-navigator { --nav-motion:.24s ease-in-out; overflow:hidden; transition:flex-basis var(--nav-motion), width var(--nav-motion), margin var(--nav-motion), border-width var(--nav-motion); }
+.terminal-navigator[data-resizing] { transition:none; }
+/* Hidden: the panel slides out to nothing and fades; its contents keep the panel's width while it moves
+   (.is-sliding covers the way back in), so they glide behind the edge instead of reflowing. */
+.terminal-navigator > :not(.terminal-nav-resize) { transition:opacity var(--nav-motion); }
+.terminal-navigator:is(.is-hidden, .is-sliding) > :not(.terminal-nav-resize) { min-width:var(--nav-width); }
+html:root .terminal-navigator.is-hidden { flex-basis:0; width:0; margin-inline:0; border-width:0 !important; visibility:hidden; transition:flex-basis var(--nav-motion), width var(--nav-motion), margin var(--nav-motion), border-width var(--nav-motion), visibility 0s linear .24s; }
+.terminal-navigator.is-hidden > * { opacity:0; }
+/* the right edge drags the width, down to the icon-only rail */
+.terminal-nav-resize { position:absolute; right:0; top:0; bottom:0; width:6px; cursor:col-resize; z-index:5; touch-action:none; }
+.terminal-nav-resize::after { content:""; position:absolute; right:0; top:0; bottom:0; width:2px; border-radius:2px; background:transparent; transition:background .15s; }
+.terminal-nav-resize:hover::after, .terminal-nav-resize:focus-visible::after, .terminal-navigator[data-resizing] .terminal-nav-resize::after { background:var(--tint); }
+.terminal-nav-resize:focus-visible { outline:none; }
+/* the button that brings the hidden panel back, at the start of the terminal tab bar */
+.terminal-nav-reveal { --nav-hover:color-mix(in srgb,var(--foreground) 6%,transparent); animation:terminal-nav-fade-in var(--nav-motion,.24s ease-in-out) both; }
+@media(prefers-reduced-motion:reduce) { .terminal-nav-reveal { animation:none; } }
+.terminal-navigator:not(.is-collapsed) :is(.terminal-nav-row > :not(.terminal-nav-space-avatar-wrap, .terminal-nav-agent-icon-wrap, .terminal-nav-agent-spinner, .terminal-nav-process-dot), .terminal-nav-section-heading > span, .terminal-nav-group-label, .terminal-nav-empty) { animation:terminal-nav-fade-in var(--nav-motion) both; }
+@keyframes terminal-nav-fade-in { from { opacity:0; } }
+.terminal-navigator.is-collapsed .terminal-nav-header { justify-content:flex-end; padding:0 8px; }
+/* Keep room for the 28px icon and its corner badges on both sides of the 48px rail. */
+.terminal-navigator.is-collapsed .terminal-nav-spaces { padding-inline:0; }
+.terminal-navigator.is-collapsed .terminal-nav-list { scrollbar-gutter:stable both-edges; }
+.terminal-navigator.is-collapsed .terminal-nav-list::-webkit-scrollbar { width:6px; }
+.terminal-navigator.is-collapsed .terminal-nav-list::-webkit-scrollbar-thumb { border-inline-width:1px; }
+.terminal-navigator.is-collapsed .terminal-nav-section-heading { justify-content:flex-end; padding:0 8px; }
+.terminal-navigator.is-collapsed .terminal-nav-row { justify-content:center; padding:0; height:39px; }
+.terminal-navigator.is-collapsed :is(.terminal-nav-space-avatar, .terminal-nav-agent-icon-wrap) { --space-avatar-size:28px; }
+.terminal-navigator.is-collapsed .terminal-nav-space-avatar { border-radius:8px; }
+/* The panel shell shares the Bots panel recipe in glass-ui.css. Its controls
+   use the same type, spacing, accent and focus treatments as the rest of Maquina. */
+:root:is([data-ui="modern"], [data-ui="glass"]) .terminal-nav-icon { border-radius:9px; }
+:root:is([data-ui="modern"], [data-ui="glass"]) :is(.terminal-nav-row, .terminal-nav-icon) { transition:background .2s var(--ease), color .2s var(--ease), box-shadow .2s var(--ease), padding var(--nav-motion, .24s ease-in-out); }
+:root:is([data-ui="modern"], [data-ui="glass"]) .terminal-nav-row { border-radius:9px; font-weight:550; }
+:root:is([data-ui="modern"], [data-ui="glass"]) .terminal-nav-row[aria-current] { box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--tint) 18%,transparent); }
+:root:is([data-ui="modern"], [data-ui="glass"]) .terminal-nav-agents { border-color:var(--glass-line); }
+:root:is([data-ui="modern"], [data-ui="glass"]) .terminal-nav-search { border-color:transparent; border-radius:9px; background:color-mix(in srgb,var(--foreground) 7%,transparent); }
+:root:is([data-ui="modern"], [data-ui="glass"]) .terminal-nav-search:focus-within { outline:none; box-shadow:0 0 0 3px var(--tint-soft), 0 0 0 1px var(--tint); }
+:root:is([data-ui="modern"], [data-ui="glass"]) .terminal-navigator button:focus-visible { outline-color:var(--tint); }
+:root:is([data-ui="modern"], [data-ui="glass"]) .terminal-navigator.is-collapsed .terminal-nav-header { padding:0 8px; }
+@media(prefers-reduced-motion:reduce) { .terminal-navigator, .terminal-navigator * { transition:none !important; } .terminal-navigator :is(.terminal-nav-row > :not(.terminal-nav-agent-spinner), .terminal-nav-section-heading > span, .terminal-nav-group-label, .terminal-nav-empty) { animation-name:none !important; } }
+@media(max-width:900px) { .terminal-navigator { --nav-default-w:218px; } }
+@media(max-width:640px) { .terminal-navigator { --nav-default-w:190px; } .terminal-navigator:not(.is-collapsed) .terminal-nav-row { height:39px; } .terminal-navigator:not(.is-collapsed) :is(.terminal-nav-space-avatar, .terminal-nav-agent-icon-wrap) { --space-avatar-size:28px; } .terminal-navigator:not(.is-collapsed) .terminal-nav-space-avatar { border-radius:8px; } .terminal-nav-header { padding:0 8px; gap:2px; } }
+
+/* "N te necesitan": jumps to the next agent waiting for the user */
+.terminal-nav-attention { display:inline-flex; align-items:center; gap:4px; height:23px; margin-left:auto; margin-right:4px; padding:0 8px; border-radius:999px; font-size:12.5px; font-weight:600; color:#fff; background:var(--island-amber,#f59e0b); cursor:pointer; }
+.terminal-nav-attention:hover { filter:brightness(1.08); }
+.terminal-nav-attention:focus-visible { outline:2px solid var(--ring); outline-offset:1px; }
+.terminal-navigator.is-collapsed .terminal-nav-attention { margin:0; padding:0 5px; }
+.terminal-navigator.is-collapsed .terminal-nav-spaces .terminal-nav-section-heading:has(> .terminal-nav-attention) { flex-direction:column; height:auto; gap:6px; padding:6px 0; }
+.terminal-nav-spaces .terminal-nav-section-heading > span { margin-right:auto; }
+.terminal-nav-spaces .terminal-nav-section-heading > .terminal-nav-attention { margin-left:0; }
+
+/* each project's agents hang under it, on a thin guide that starts below the project's icon */
+.terminal-nav-project-agents { position:relative; margin-left:23px; padding-left:9px; }
+.terminal-nav-project-agents::before { content:""; position:absolute; left:0; top:1px; bottom:5px; width:1.5px; border-radius:2px; background:color-mix(in srgb, var(--muted-foreground) 28%, transparent); }
+.terminal-nav-agent-row.is-nested { height:34px; gap:8px; padding:0 8px; font-size:calc(var(--terminal-ui-text, 14.5px) - 1px); }
+.terminal-nav-agent-row.is-nested .terminal-nav-agent-icon-wrap { --space-avatar-size:26px; }
+.terminal-nav-agent-row.is-nested .terminal-nav-agent-icon { width:82%; height:82%; }
+.terminal-navigator.is-collapsed .terminal-nav-project-agents { margin-left:0; padding-left:0; }
+.terminal-navigator.is-collapsed .terminal-nav-project-agents::before { left:50%; top:auto; bottom:0; width:14px; height:1.5px; transform:translateX(-50%); }
+.terminal-navigator.is-collapsed .terminal-nav-agent-row.is-nested { height:34px; }
+.terminal-nav-pin { flex-shrink:0; color:var(--muted-foreground); opacity:.8; }
+
+/* a project's agents fold away under it: the chevron turns and the group slides shut (same motion as the panels) */
+.terminal-nav-project-fold { display:grid; grid-template-rows:1fr; margin-bottom:5px; transition:grid-template-rows var(--nav-motion, .24s ease-in-out), margin var(--nav-motion, .24s ease-in-out), opacity var(--nav-motion, .24s ease-in-out); }
+.terminal-nav-project-fold > .terminal-nav-project-agents { min-height:0; overflow:hidden; }
+.terminal-nav-project-fold.is-folded { grid-template-rows:0fr; margin-bottom:0; opacity:0; }
+.terminal-nav-fold { display:inline-flex; align-items:center; gap:3px; flex-shrink:0; margin-left:auto; margin-right:-4px; padding:3px 4px; border-radius:6px; color:var(--muted-foreground); cursor:pointer; }
+.terminal-nav-row-name + .terminal-nav-fold, .terminal-nav-row > :not(.terminal-nav-row-name) + .terminal-nav-fold { margin-left:0; }
+.terminal-nav-fold:hover { background:var(--nav-hover); color:var(--foreground); }
+.terminal-nav-fold:focus-visible { outline:2px solid var(--ring); outline-offset:-1px; }
+.terminal-nav-fold > svg { transform:rotate(90deg); transition:transform var(--nav-motion, .24s ease-in-out); }
+.terminal-nav-fold.is-folded > svg { transform:none; }
+.terminal-nav-fold-count { font-size:var(--terminal-ui-subtext); font-variant-numeric:tabular-nums; font-weight:600; }
+@media(prefers-reduced-motion:reduce) { .terminal-nav-project-fold, .terminal-nav-fold > svg { transition:none; } }
+/* archive: a filing cabinet at the foot of the Proyectos panel; it unfolds the archived projects under it and
+   takes room from the list above (up to a little over half), scrolling inside when it holds many */
+.terminal-nav-archive { display:flex; flex-direction:column; flex:0 1 auto; min-height:0; max-height:55%; margin-top:auto; padding-top:5px; border-top:1px solid var(--border); }
+.terminal-nav-archive-toggle { flex-shrink:0; color:var(--muted-foreground); }
+.terminal-nav-archive-toggle:hover, .terminal-nav-archive.is-open > .terminal-nav-archive-toggle { color:var(--foreground); }
+.terminal-nav-archive-icon { position:relative; display:inline-flex; align-items:center; justify-content:center; flex:0 0 29px; width:29px; height:29px; }
+.terminal-nav-archive-chevron { flex-shrink:0; margin-right:-4px; transition:transform var(--nav-motion, .24s ease-in-out); }
+.terminal-nav-archive.is-open .terminal-nav-archive-chevron { transform:rotate(90deg); }
+.terminal-nav-archive-badge { position:absolute; top:-4px; right:-5px; min-width:15px; height:15px; padding:0 3px; border-radius:8px; background:color-mix(in srgb, var(--foreground) 16%, var(--card)); color:var(--foreground); font-size:10px; font-weight:700; line-height:15px; text-align:center; font-variant-numeric:tabular-nums; }
+.terminal-nav-archive-fold { display:grid; grid-template-rows:0fr; min-height:0; opacity:0; transition:grid-template-rows var(--nav-motion, .24s ease-in-out), opacity var(--nav-motion, .24s ease-in-out); }
+.terminal-nav-archive.is-open > .terminal-nav-archive-fold { grid-template-rows:1fr; opacity:1; }
+.terminal-nav-archive-list { min-height:0; }
+.terminal-nav-archive-list .terminal-nav-space-avatar { opacity:.75; }
+.terminal-nav-cabinet { overflow:visible; }
+.terminal-nav-cabinet-drawer { transform-box:fill-box; transform-origin:50% 100%; transition:transform var(--nav-motion, .24s ease-in-out); }
+.terminal-nav-cabinet.is-open .terminal-nav-cabinet-drawer { transform:scale(1.12); }
+.terminal-nav-cabinet-sheet { opacity:0; transition:opacity var(--nav-motion, .24s ease-in-out), transform var(--nav-motion, .24s ease-in-out); }
+.terminal-nav-cabinet.is-open .terminal-nav-cabinet-sheet { opacity:1; transform:translateY(-1.5px); }
+@media(prefers-reduced-motion:reduce) { .terminal-nav-archive-fold, .terminal-nav-archive-chevron, .terminal-nav-cabinet-drawer, .terminal-nav-cabinet-sheet { transition:none; } }

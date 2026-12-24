@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Maquina</title>
+<link rel="stylesheet" href="/xterm.css">
+<style>
+  :root { --bg:#0a0a0a; --card:#111; --edge:#262626; --fg:#e5e5e5; --dim:#737373; --ok:#34d399; --warn:#fbbf24; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:14px/1.4 system-ui,-apple-system,Segoe UI,sans-serif; padding:env(safe-area-inset-top) 12px 24px; }
+  header { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:12px 0; position:sticky; top:0; background:var(--bg); z-index:5; }
+  h1 { font-size:15px; margin:0; font-weight:600; }
+  .badge { font-size:11px; padding:2px 8px; border-radius:99px; border:1px solid var(--edge); color:var(--dim); }
+  .badge.control { color:var(--warn); border-color:#78350f; }
+  #map { position:relative; height:120px; border:1px solid var(--edge); border-radius:10px; margin-bottom:12px; overflow:hidden; background:#0d0d0d; }
+  #map div { position:absolute; border:1px solid var(--edge); border-radius:4px; background:#161616; font-size:9px; padding:2px 4px; overflow:hidden; white-space:nowrap; color:var(--dim); cursor:pointer; }
+  #map div.term { color:var(--fg); border-color:#404040; }
+  #map div.waiting { border-color:var(--warn); color:var(--warn); }
+  #grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr)); gap:12px; }
+  .card { background:var(--card); border:1px solid var(--edge); border-radius:12px; overflow:hidden; }
+  .card.waiting { border-color:var(--warn); box-shadow:0 0 0 1px var(--warn) inset; }
+  .head { display:flex; align-items:center; gap:8px; padding:8px 12px; border-bottom:1px solid var(--edge); }
+  .head b { flex:1; font-size:13px; font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .dot { width:8px; height:8px; border-radius:50%; background:#525252; }
+  .dot.busy { background:var(--ok); animation:pulse 1s infinite; } .dot.waiting { background:var(--warn); }
+  @keyframes pulse { 50% { opacity:.35; } }
+  .state { font-size:11px; color:var(--dim); }
+  .screen { background:#000; overflow:hidden; padding:6px; }
+  .screen .inner { transform-origin:0 0; }
+  .controls { display:flex; flex-wrap:wrap; gap:6px; padding:8px; border-top:1px solid var(--edge); }
+  .controls button { flex:1 1 auto; min-height:40px; min-width:64px; background:#1a1a1a; color:var(--fg); border:1px solid #333; border-radius:8px; font:inherit; font-size:13px; }
+  .controls button:active { background:#2a2a2a; }
+  .controls button.yes { border-color:#065f46; color:var(--ok); } .controls button.no { border-color:#7f1d1d; color:#f87171; }
+  .controls form { display:flex; gap:6px; flex:1 1 100%; }
+  .controls input { flex:1; min-height:40px; background:#0a0a0a; color:var(--fg); border:1px solid #333; border-radius:8px; padding:0 10px; font:inherit; font-size:16px; }
+  #msg { color:var(--dim); text-align:center; padding:48px 0; }
+</style>
+</head>
+<body>
+<header><h1 id="ws">Maquina</h1><span class="badge" id="role">…</span></header>
+<div id="map" hidden></div>
+<div id="grid"></div>
+<div id="msg">Conectando…</div>
+<script src="/xterm.js"></script>
+<script src="/addon-image.js"></script>
+<script>
+(function () {
+  var params = new URLSearchParams(location.search);
+  var T = params.get("t") || sessionStorage.getItem("mqt") || "";
+  if (T) sessionStorage.setItem("mqt", T);
+  var role = "view", cards = {}, flashing = false;
+  var $ = function (id) { return document.getElementById(id); };
+  var PROMPT = /(\[y\/n\]|\(y\/n\)|\[Y\/n\]|\(yes\/no\)|proceed\?|do you want|esc to cancel|allow this|approve|\? \(.*\)\s*$)/i;
+  var ANSI = /\x1b\[[0-9;?]*[ -\/]*[@-~]|\x1b\][^\x07\x1b]*(?:\x07|\x1b\\)|\x1b./g;
+
+  function api(path, opts) {
+    var sep = path.indexOf("?") >= 0 ? "&" : "?";
+    return fetch(path + sep + "t=" + encodeURIComponent(T), opts).then(function (r) {
+      if (r.status === 401) throw new Error("auth");
+      return r.json();
+    });
+  }
+  function send(id, data) {
+    return api("/api/input", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id: id, data: data }) });
+  }
+
+  function makeCard(t) {
+    var el = document.createElement("div");
+    el.className = "card"; el.id = "card-" + t.id;
+    el.innerHTML = '<div class="head"><span class="dot"></span><b></b><span class="state"></span></div><div class="screen"><div class="inner"></div></div>';
+    var c = { id: t.id, el: el, offset: 0, tail: "", lastChange: 0, state: "idle", scale: 1 };
+    c.term = new Terminal({ cols: 100, rows: 28, scrollback: 2000, disableStdin: true, fontSize: 12, cursorBlink: false,
+      theme: { background: "#000000" }, convertEol: false });
+    // Same image support as the app: Kitty Graphics, Sixel and iTerm2 inline images.
+    c.term.loadAddon(new ImageAddon({ kittySupport: true, sixelSupport: true, iipSupport: true, storageLimit: 64 }));
+    c.term.open(el.querySelector(".inner"));
+    if (role === "control") {
+      var ctl = document.createElement("div"); ctl.className = "controls";
+      var btn = function (label, cls, data) {
+        var b = document.createElement("button"); b.textContent = label; if (cls) b.className = cls;
+        b.onclick = function () { send(t.id, data); if (navigator.vibrate) navigator.vibrate(15); };
+        ctl.appendChild(b);
+      };
+      btn("Sí (y)", "yes", "y\r"); btn("No (n)", "no", "n\r"); btn("Enter", "", "\r"); btn("Esc", "", "\x1b"); btn("Ctrl+C", "no", "\x03");
+      var form = document.createElement("form");
+      form.innerHTML = '<input placeholder="Escribir en la terminal…" autocomplete="off" autocapitalize="off" enterkeyhint="send"><button>Enviar</button>';
+      form.onsubmit = function (e) { e.preventDefault(); var i = form.querySelector("input"); send(t.id, i.value + "\r"); i.value = ""; };
+      ctl.appendChild(form); el.appendChild(ctl);
+    }
+    return c;
+  }
+
+  function fit(c) {
+    var screen = c.el.querySelector(".screen"), inner = c.el.querySelector(".inner");
+    inner.style.transform = "none"; screen.style.height = "auto";
+    var natural = inner.scrollWidth || inner.offsetWidth;
+    var avail = screen.clientWidth - 12;
+    var k = natural > avail && natural > 0 ? avail / natural : 1;
+    inner.style.transform = "scale(" + k + ")";
+    screen.style.height = Math.ceil(inner.offsetHeight * k + 12) + "px";
+  }
+
+  function stateOf(c) {
+    var quiet = Date.now() - c.lastChange;
+    if (quiet < 2500) return "busy";
+    return PROMPT.test(c.tail.slice(-400)) ? "waiting" : "idle";
+  }
+  function paint(c) {
+    var s = stateOf(c);
+    if (s !== c.state) {
+      if (s === "waiting") { if (navigator.vibrate) navigator.vibrate([120, 60, 120]); flash(); }
+      c.state = s;
+    }
+    c.el.classList.toggle("waiting", s === "waiting");
+    c.el.querySelector(".dot").className = "dot " + s;
+    c.el.querySelector(".state").textContent = { busy: "trabajando", waiting: "espera tu respuesta", idle: "en reposo" }[s];
+    var m = document.querySelector('#map [data-id="' + c.id + '"]'); if (m) m.classList.toggle("waiting", s === "waiting");
+  }
+  function flash() {
+    if (flashing) return; flashing = true; var n = 0, orig = document.title;
+    var t = setInterval(function () { document.title = n++ % 2 ? orig : "(!) Te necesitan"; if (n > 12) { clearInterval(t); document.title = orig; flashing = false; } }, 600);
+  }
+
+  function renderMap(st) {
+    var map = $("map"); if (!st.nodes || !st.nodes.length) { map.hidden = true; return; }
+    map.hidden = false;
+    var minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+    st.nodes.forEach(function (n) { minX = Math.min(minX, n.x); minY = Math.min(minY, n.y); maxX = Math.max(maxX, n.x + n.w); maxY = Math.max(maxY, n.y + n.h); });
+    var W = map.clientWidth, H = map.clientHeight, k = Math.min(W / (maxX - minX), H / (maxY - minY));
+    map.innerHTML = "";
+    st.nodes.forEach(function (n) {
+      var d = document.createElement("div"); d.textContent = n.title; d.dataset.id = n.id;
+      d.className = n.type === "terminal" ? "term" : "";
+      d.style.left = (n.x - minX) * k + "px"; d.style.top = (n.y - minY) * k + "px"; d.style.width = n.w * k + "px"; d.style.height = n.h * k + "px";
+      d.onclick = function () { var el = $("card-" + n.id); if (el) el.scrollIntoView({ behavior: "smooth", block: "center" }); };
+      map.appendChild(d);
+    });
+    Object.keys(cards).forEach(function (id) { paint(cards[id]); });
+  }
+
+  function pump(c) {
+    if (c.busy || document.hidden) return; c.busy = true;
+    api("/api/terminal?id=" + encodeURIComponent(c.id) + "&since=" + c.offset).then(function (r) {
+      if (r.reset) c.term.reset();
+      if (r.cols && (c.term.cols !== r.cols || c.term.rows !== r.rows)) { c.term.resize(r.cols, r.rows); }
+      if (r.data) { c.term.write(r.data, function () { fit(c); }); c.lastChange = Date.now(); c.tail = (c.tail + r.data.replace(ANSI, "")).slice(-1200); }
+      c.offset = r.end; paint(c);
+    }).catch(function () {}).then(function () { c.busy = false; });
+  }
+
+  function refresh() {
+    return api("/api/state").then(function (st) {
+      role = st.role; $("ws").textContent = st.workspace || "Maquina";
+      var badge = $("role"); badge.textContent = role === "control" ? "control" : "solo lectura"; badge.className = "badge " + role;
+      $("msg").hidden = st.terminals.length > 0; if (!st.terminals.length) $("msg").textContent = "No hay terminales abiertas.";
+      var seen = {};
+      st.terminals.forEach(function (t) {
+        seen[t.id] = true;
+        var c = cards[t.id];
+        if (!c) { c = cards[t.id] = makeCard(t); $("grid").appendChild(c.el); }
+        c.el.querySelector("b").textContent = t.title || t.id;
+      });
+      Object.keys(cards).forEach(function (id) { if (!seen[id]) { cards[id].term.dispose(); cards[id].el.remove(); delete cards[id]; } });
+      renderMap(st);
+    }).catch(function (e) {
+      $("msg").hidden = false;
+      $("msg").textContent = e.message === "auth" ? "El enlace no es válido o caducó. Pide uno nuevo desde Maquina." : "Sin conexión con Maquina… reintentando.";
+    });
+  }
+
+  if (!T) { $("msg").textContent = "Abre el enlace completo que muestra Maquina (lleva ?t=…)."; return; }
+  refresh(); setInterval(refresh, 2500);
+  setInterval(function () { Object.keys(cards).forEach(function (id) { pump(cards[id]); }); }, 700);
+  window.addEventListener("resize", function () { Object.keys(cards).forEach(function (id) { fit(cards[id]); }); });
+})();
+</script>
+</body>
+</html>

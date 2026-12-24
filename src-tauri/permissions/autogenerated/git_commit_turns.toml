@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-git-commit-turns"
+description = "Enables the git_commit_turns command without any pre-configured scope."
+commands.allow = ["git_commit_turns"]
+
+[[permission]]
+identifier = "deny-git-commit-turns"
+description = "Denies the git_commit_turns command without any pre-configured scope."
+commands.deny = ["git_commit_turns"]

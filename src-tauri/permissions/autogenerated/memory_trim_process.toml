@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-memory-trim-process"
+description = "Enables the memory_trim_process command without any pre-configured scope."
+commands.allow = ["memory_trim_process"]
+
+[[permission]]
+identifier = "deny-memory-trim-process"
+description = "Denies the memory_trim_process command without any pre-configured scope."
+commands.deny = ["memory_trim_process"]

@@ -1,0 +1,13 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "studio-hud",
+  "description": "The small recording bar: it only needs to talk to the main window and read the recording status, and it writes its own errors to the log",
+  "windows": [
+    "studio-hud"
+  ],
+  "permissions": [
+    "core:event:default",
+    "allow-ui-error-log",
+    "allow-studio-status"
+  ]
+}

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-voice-list-models"
+description = "Enables the voice_list_models command without any pre-configured scope."
+commands.allow = ["voice_list_models"]
+
+[[permission]]
+identifier = "deny-voice-list-models"
+description = "Denies the voice_list_models command without any pre-configured scope."
+commands.deny = ["voice_list_models"]

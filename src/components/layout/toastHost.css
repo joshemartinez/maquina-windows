@@ -1,0 +1,28 @@
+/* App-wide notices use the same neutral surface and theme recipe as menus. */
+.terminal-agent-toasts { position:absolute; right:16px; bottom:16px; z-index:45; display:flex; flex-direction:column; gap:8px; width:min(348px, calc(100% - 32px)); pointer-events:none; }
+.terminal-agent-toasts.is-global { position:fixed; right:18px; bottom:38px; z-index:1300; width:min(348px, calc(100vw - 36px)); }
+.terminal-agent-toast { pointer-events:auto; display:flex; align-items:center; gap:4px; padding:6px; border-radius:20px; border:1px solid var(--border); background-color:var(--popover); color:var(--popover-foreground); box-shadow:var(--shadow-lg); font-family:var(--font-ui); animation:notification-in 320ms var(--ease) both; }
+.terminal-agent-toast-open { flex:1; min-width:0; display:flex; align-items:center; gap:12px; padding:6px; border-radius:12px; text-align:left; cursor:pointer; }
+.terminal-agent-toast-open:hover { background:color-mix(in srgb, var(--foreground) 4%, transparent); }
+.terminal-agent-toast-open:active { scale:.98; }
+.terminal-agent-toast-icon { position:relative; display:inline-flex; align-items:center; justify-content:center; width:30px; height:30px; flex-shrink:0; color:var(--muted-foreground); }
+.terminal-agent-toast-icon.is-done { color:var(--success); }
+.terminal-agent-toast-icon.is-blocked { color:var(--warning); }
+.terminal-agent-toast-icon.is-error { color:var(--destructive); }
+.terminal-agent-toast-icon > [data-cli-brand], .terminal-agent-toast-icon > .lucide-terminal { color:var(--foreground); }
+.terminal-agent-toast-bot-avatar { border-radius:50%; overflow:visible; }
+.terminal-agent-toast-dot { position:absolute; right:-1px; bottom:-1px; width:8px; height:8px; border-radius:50%; border:1.5px solid var(--popover); }
+.terminal-agent-toast-dot.is-done { background:var(--success); }
+.terminal-agent-toast-dot.is-blocked { background:var(--warning); }
+.terminal-agent-toast-dot.is-error { background:var(--destructive); }
+.terminal-agent-toast-dot.is-info { background:var(--tint); }
+.terminal-agent-toast-text { display:flex; flex-direction:column; gap:3px; flex:1; min-width:0; }
+.terminal-agent-toast-title { display:block; font-size:12px; font-weight:660; line-height:1.4; color:var(--popover-foreground); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.terminal-agent-toast-body { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; overflow-wrap:anywhere; font-size:11.5px; font-weight:600; line-height:1.5; color:var(--muted-foreground); }
+.terminal-agent-toast-close { display:inline-flex; align-items:center; justify-content:center; width:26px; height:26px; margin-right:3px; flex-shrink:0; border-radius:9px; color:var(--muted-foreground); background:transparent; cursor:pointer; }
+.terminal-agent-toast-close:hover { background:var(--secondary); color:var(--foreground); }
+@keyframes notification-in { from { opacity:0; transform:translateY(8px) scale(.98); } to { opacity:1; transform:translateY(0) scale(1); } }
+@media (prefers-reduced-motion: reduce) {
+  .terminal-agent-toast { animation:none; }
+  .terminal-agent-toast button { transition:none; }
+}

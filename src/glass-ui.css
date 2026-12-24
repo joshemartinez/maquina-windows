@@ -1,0 +1,363 @@
+/* ------------------------------------------------------------------ */
+/* "Vidrio" interface (Settings → Interfaz → Estilo de la interfaz).   */
+/* Builds on the Moderna layer of index.css: every surface becomes     */
+/* translucent glass with a thin edge, controls become capsules, the   */
+/* top bar floats. Scoped to :root:is([data-ui="glass"], [data-ui="modern"]).                   */
+/* ------------------------------------------------------------------ */
+
+:root[data-ui="glass"] {
+  --glass-bg: color-mix(in srgb, var(--card) 52%, transparent);
+  --glass-bg-strong: color-mix(in srgb, var(--popover) 70%, transparent);
+  --glass-edge: rgba(255, 255, 255, 0.12);
+  --glass-line: rgba(255, 255, 255, 0.09);
+  --glass-blur: blur(30px) saturate(190%);
+  --glass-drop: 0 22px 60px -24px rgba(0, 0, 0, 0.7);
+  --window: color-mix(in srgb, var(--card) 44%, transparent);
+  /* the terminal box: the theme's own terminal background when it has one, as translucent as the windows */
+  --terminal-window: color-mix(in srgb, var(--terminal-own-background, var(--card)) 44%, transparent);
+  --glass: color-mix(in srgb, var(--card) 45%, transparent);
+  --glass-strong: var(--glass-bg-strong);
+  --shadow-lg: 0 0 0 1px var(--glass-edge), 0 24px 60px -24px rgba(0, 0, 0, 0.6);
+}
+
+:root[data-ui="glass"]:not(.dark) {
+  --glass-bg: color-mix(in srgb, var(--card) 58%, transparent);
+  --glass-bg-strong: color-mix(in srgb, var(--popover) 76%, transparent);
+  --glass-edge: rgba(255, 255, 255, 0.65);
+  --glass-line: rgba(0, 0, 0, 0.08);
+  --glass-drop: 0 22px 50px -24px rgba(0, 0, 0, 0.22);
+  --window: color-mix(in srgb, var(--card) 62%, transparent);
+  --terminal-window: color-mix(in srgb, var(--terminal-own-background, var(--card)) 62%, transparent);
+  --shadow-lg: 0 0 0 1px rgba(0, 0, 0, 0.06), 0 24px 50px -26px rgba(0, 0, 0, 0.25);
+}
+
+/* Moderna shares every shape below (floating capsule bar, capsule controls, round floating cards and panels) but in
+   solid theme colours: no translucency, no blur. Only the variables, the dimmed scrim and the dock stay Vidrio's own. */
+:root[data-ui="modern"] {
+  --glass-bg: var(--card);
+  --glass-bg-strong: var(--popover);
+  --glass-edge: var(--border);
+  --glass-line: var(--border);
+  --glass-blur: none;
+  --glass-drop: var(--shadow-md);
+}
+
+/* ---------- the page under the glass ---------- */
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .app-root {
+  background: var(--background);
+}
+
+/* the shared recipe: frosted, a thin edge, a soft neutral shadow (no highlights or glows) */
+:root:is([data-ui="glass"], [data-ui="modern"]) .menu-glass,
+:root:is([data-ui="glass"], [data-ui="modern"]) .menu-panel,
+:root:is([data-ui="glass"], [data-ui="modern"]) .modal-panel,
+:root:is([data-ui="glass"], [data-ui="modern"]) .hud-glass,
+:root:is([data-ui="glass"], [data-ui="modern"]) .settings-panel {
+  background-color: var(--glass-bg-strong) !important;
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  border-color: var(--glass-edge) !important;
+  box-shadow: var(--shadow-lg);
+}
+
+/* ---------- top bar: a floating capsule ---------- */
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .app-topbar {
+  margin: 8px 8px 0;
+  height: 46px;
+  border: 1px solid var(--glass-edge);
+  border-radius: 18px;
+  overflow: hidden;
+  background-color: var(--glass-bg);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-drop);
+}
+
+/* ---------- segmented controls: capsules with a glass bubble ---------- */
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .seg {
+  padding: 3px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--foreground) 6%, transparent);
+  box-shadow: inset 0 0 0 1px var(--glass-edge);
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .seg > button,
+:root:is([data-ui="glass"], [data-ui="modern"]) .seg > [data-active] {
+  border-radius: 999px;
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .seg-thumb {
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  transition:
+    transform 0.6s var(--spring),
+    width 0.5s var(--spring),
+    opacity 0.2s;
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]):not(.dark) .seg-thumb {
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow:
+    0 0 0 0.5px rgba(0, 0, 0, 0.06),
+    0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+/* ---------- buttons: flat colour, no glow ---------- */
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .btn-tint {
+  background: transparent;
+  box-shadow: inset 0 0 0 1.5px var(--tint);
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .btn-tint:hover:not(:disabled) {
+  background: var(--tint-soft);
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .btn-tint-soft:hover:not(:disabled) {
+  box-shadow: inset 0 0 0 1.5px var(--tint);
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .btn-soft,
+:root:is([data-ui="glass"], [data-ui="modern"]) .btn-tint-soft {
+  box-shadow: inset 0 0 0 1px var(--glass-edge);
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .btn-soft {
+  background: color-mix(in srgb, var(--foreground) 7%, transparent);
+}
+
+/* a softer, deeper press */
+:root:is([data-ui="glass"], [data-ui="modern"]) button:not(:disabled):active,
+:root:is([data-ui="glass"], [data-ui="modern"]) [role="button"]:not([aria-disabled="true"]):active {
+  scale: 0.93;
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) button.w-full:not(:disabled):active,
+:root:is([data-ui="glass"], [data-ui="modern"]) button.flex-1:not(:disabled):active,
+:root:is([data-ui="glass"], [data-ui="modern"]) [role="option"]:active,
+:root:is([data-ui="glass"], [data-ui="modern"]) [role="menuitem"]:active,
+:root:is([data-ui="glass"], [data-ui="modern"]) [role="tab"]:active {
+  scale: 0.98;
+}
+
+/* ---------- board windows: floating glass cards ---------- */
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .widget-window {
+  border-radius: 20px;
+  border-color: var(--glass-edge);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-drop);
+  transition:
+    box-shadow 0.4s var(--ease),
+    border-color 0.4s var(--ease);
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .widget-window:hover {
+  border-color: color-mix(in srgb, var(--glass-edge) 60%, var(--foreground) 12%);
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .widget-window.is-active {
+  border-color: color-mix(in srgb, var(--foreground) 22%, transparent);
+  box-shadow: 0 28px 70px -26px rgba(0, 0, 0, 0.7);
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .widget-titlebar {
+  height: 2.5rem;
+  padding-left: 0.875rem;
+  border-color: var(--glass-line);
+}
+
+/* inside a window, the panels let the glass through instead of being solid bands */
+:root:is([data-ui="glass"], [data-ui="modern"]) [data-widget-glass="true"] .bg-neutral-950 {
+  background-color: color-mix(in srgb, var(--card) 22%, transparent) !important;
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) [data-widget-glass="true"] .bg-neutral-900 {
+  background-color: color-mix(in srgb, var(--foreground) 7%, transparent) !important;
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) [data-widget-glass="true"] .border-neutral-800,
+:root:is([data-ui="glass"], [data-ui="modern"]) [data-widget-glass="true"] .divide-neutral-800 > * {
+  border-color: var(--glass-line);
+}
+
+/* windows arrive out of a blur */
+@keyframes glass-pop {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.96);
+    filter: blur(10px);
+  }
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .widget-window.pop-enter {
+  animation: glass-pop 0.65s var(--spring) both;
+}
+
+/* ---------- menus, rows, tooltips, toasts ---------- */
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .menu-glass,
+:root:is([data-ui="glass"], [data-ui="modern"]) .menu-panel {
+  border-radius: 16px;
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) [role="menuitem"],
+:root:is([data-ui="glass"], [data-ui="modern"]) [role="option"] {
+  border-radius: 10px;
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) [role="menuitem"]:not(:disabled):not([aria-disabled="true"]):hover,
+:root:is([data-ui="glass"], [data-ui="modern"]) [role="menuitem"]:not(:disabled):not([aria-disabled="true"]):focus-visible,
+:root:is([data-ui="glass"], [data-ui="modern"]) .menu-row-active {
+  background: transparent !important;
+  box-shadow: inset 0 0 0 1.5px var(--tint) !important;
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) [role="menuitem"][data-danger]:not(:disabled):hover,
+:root:is([data-ui="glass"], [data-ui="modern"]) [role="menuitem"][data-danger]:not(:disabled):focus-visible {
+  box-shadow: inset 0 0 0 1.5px var(--destructive) !important;
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .app-toast {
+  border-radius: 999px;
+  padding: 10px 20px;
+  background-color: var(--glass-bg-strong);
+  color: var(--foreground);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  box-shadow: var(--shadow-lg);
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .app-toast--error {
+  background-color: color-mix(in srgb, var(--destructive) 75%, transparent);
+  color: #ffffff;
+}
+
+:root[data-ui="glass"] .app-scrim {
+  background: rgba(0, 0, 0, 0.22);
+}
+
+:root[data-ui="glass"] .scrim-enter {
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  backdrop-filter: blur(18px) saturate(160%);
+}
+
+/* ---------- the dock: clearer glass ---------- */
+
+:root[data-ui="glass"] .dock--minimal {
+  --dock-panel: color-mix(in srgb, var(--card) 42%, transparent) !important;
+  --dock-panel-edge: var(--glass-edge) !important;
+  --dock-panel-highlight: transparent !important;
+  --dock-panel-shadow: var(--glass-drop) !important;
+  --dock-menu: var(--glass-bg-strong) !important;
+}
+
+:root[data-ui="glass"] .dock {
+  -webkit-backdrop-filter: blur(34px) saturate(200%);
+  backdrop-filter: blur(34px) saturate(200%);
+}
+
+/* ---------- settings: a glass sheet with a clear sidebar ---------- */
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .settings-panel {
+  border-radius: 26px;
+  overflow: hidden;
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .settings-aside {
+  background: color-mix(in srgb, var(--foreground) 3%, transparent) !important;
+  border-color: var(--glass-edge) !important;
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .settings-card {
+  background: color-mix(in srgb, var(--card) 55%, transparent);
+  box-shadow: inset 0 0 0 1px var(--glass-edge);
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .modal-panel {
+  border-radius: 24px;
+}
+
+/* ---------- full-window views: the light shows through ---------- */
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .bots-root.bg-black,
+:root:is([data-ui="glass"], [data-ui="modern"]) .terminal-workbench {
+  background: transparent;
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .bots-aside,
+:root:is([data-ui="glass"], [data-ui="modern"]) .terminal-navigator,
+:root:is([data-ui="glass"], [data-ui="modern"]) .terminal-sidebar-dock {
+  margin: 8px 0 8px 8px;
+  border: 1px solid var(--glass-edge);
+  border-radius: 20px;
+  background-color: var(--nav-bg, var(--glass-bg)) !important;
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-drop);
+  overflow: hidden;
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .terminal-tabs-bar,
+:root:is([data-ui="glass"], [data-ui="modern"]) .terminal-statusbar {
+  background: transparent;
+  border-color: transparent;
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .terminal-content {
+  margin: 4px 10px 0;
+  border-radius: 20px;
+  border-color: var(--glass-edge);
+  --terminal-box-bg: var(--terminal-window, var(--terminal-own-background, var(--window)));
+  background-color: var(--terminal-box-bg);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-drop);
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .terminal-pane,
+:root:is([data-ui="glass"], [data-ui="modern"]) .terminal-pane [data-terminal-presentation="terminal"],
+:root:is([data-ui="glass"], [data-ui="modern"]) .terminal-pane [data-terminal-presentation="terminal"] > .overflow-hidden {
+  background: transparent;
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .terminal-tabs {
+  border-radius: 999px;
+  box-shadow: inset 0 0 0 1px var(--glass-edge);
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .terminal-tab {
+  border-radius: 999px;
+}
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .terminal-tab.is-active,
+:root:is([data-ui="glass"], [data-ui="modern"]):not(.dark) .terminal-tab.is-active,
+:root:is([data-ui="glass"], [data-ui="modern"]) .terminal-tab.is-active:hover {
+  background: transparent;
+  color: var(--foreground);
+  box-shadow: inset 0 0 0 1.5px var(--tint);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root:is([data-ui="glass"], [data-ui="modern"]) .widget-window.pop-enter {
+    animation: none;
+  }
+}
+
+/* ---------- the bot's settings panel, on the right of its chat ---------- */
+
+:root:is([data-ui="glass"], [data-ui="modern"]) .bot-settings-panel {
+  margin: 8px 8px 8px 0;
+  border: 1px solid var(--glass-edge);
+  border-radius: 20px;
+  background-color: var(--glass-bg) !important;
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-drop);
+  overflow: hidden;
+}

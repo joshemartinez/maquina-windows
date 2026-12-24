@@ -1,0 +1,4260 @@
+[
+  {
+    "id": "302ai",
+    "name": "302.AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.302.ai/v1",
+    "docsUrl": "https://doc.302.ai",
+    "keyEnv": [
+      "302AI_API_KEY"
+    ],
+    "icon": "/integrations/providers/302ai.svg",
+    "logoSource": "https://models.dev/logos/302ai.svg",
+    "models": [
+      {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "abacus",
+    "name": "Abacus",
+    "protocol": "chat-completions",
+    "baseUrl": "https://routellm.abacus.ai/v1",
+    "docsUrl": "https://abacus.ai/help/api",
+    "keyEnv": [
+      "ABACUS_API_KEY"
+    ],
+    "icon": "/integrations/providers/abacus.svg",
+    "logoSource": "https://models.dev/logos/abacus.svg",
+    "models": [
+      {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "abliteration-ai",
+    "name": "abliteration.ai",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.abliteration.ai/v1",
+    "docsUrl": "https://docs.abliteration.ai/models",
+    "keyEnv": [
+      "ABLIT_KEY"
+    ],
+    "icon": "/integrations/providers/abliteration-ai.svg",
+    "logoSource": "https://models.dev/logos/abliteration-ai.svg",
+    "models": [
+      {
+        "id": "abliterated-model",
+        "name": "Abliterated Model"
+      }
+    ]
+  },
+  {
+    "id": "above",
+    "name": "above.dev",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.above.dev/v1",
+    "docsUrl": "https://above.dev/docs",
+    "keyEnv": [
+      "ABOVE_API_KEY"
+    ],
+    "icon": "/integrations/providers/above.svg",
+    "logoSource": "https://models.dev/logos/above.svg",
+    "models": [
+      {
+        "id": "glm-5.3-flash",
+        "name": "GLM 5.3 Flash"
+      }
+    ]
+  },
+  {
+    "id": "agentrouter",
+    "name": "AgentRouter",
+    "protocol": "chat-completions",
+    "baseUrl": "https://agentrouter.org/v1",
+    "docsUrl": "https://agentrouter.org/docs/opencode.html",
+    "keyEnv": [
+      "AGENTROUTER_API_KEY"
+    ],
+    "icon": "/integrations/providers/agentrouter.svg",
+    "logoSource": "https://models.dev/logos/agentrouter.svg",
+    "models": [
+      {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "agnes",
+    "name": "Agnes AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://apihub.agnes-ai.com/v1",
+    "docsUrl": "https://agnes-ai.com/doc",
+    "keyEnv": [
+      "AGNES_API_KEY"
+    ],
+    "icon": "/integrations/providers/agnes.svg",
+    "logoSource": "https://models.dev/logos/agnes.svg",
+    "models": [
+      {
+        "id": "agnes-2.5-flash",
+        "name": "Agnes 2.5 Flash"
+      }
+    ]
+  },
+  {
+    "id": "ai-router",
+    "name": "AI-ROUTER",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.ai-router.dev/v1",
+    "docsUrl": "https://ai-router.dev/openai-compatible-api-gateway/",
+    "keyEnv": [
+      "AI_ROUTER_API_KEY"
+    ],
+    "icon": "/integrations/providers/ai-router.svg",
+    "logoSource": "https://models.dev/logos/ai-router.svg",
+    "models": [
+      {
+        "id": "gpt-5.4",
+        "name": "GPT-5.4"
+      }
+    ]
+  },
+  {
+    "id": "aimlapi",
+    "name": "AI/ML API",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.aimlapi.com/v1",
+    "docsUrl": "https://docs.aimlapi.com",
+    "keyEnv": [
+      "AIMLAPI_API_KEY"
+    ],
+    "icon": "/integrations/providers/aimlapi.svg",
+    "logoSource": "https://models.dev/logos/aimlapi.svg",
+    "models": [
+      {
+        "id": "xiaomi/mimo-v2.5",
+        "name": "MiMo V2.5"
+      }
+    ]
+  },
+  {
+    "id": "aiand",
+    "name": "ai&",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.aiand.com/v1",
+    "docsUrl": "https://docs.aiand.com/",
+    "keyEnv": [
+      "AIAND_API_KEY"
+    ],
+    "icon": "/integrations/providers/aiand.svg",
+    "logoSource": "https://models.dev/logos/aiand.svg",
+    "models": [
+      {
+        "id": "motif-technologies/motif-3",
+        "name": "Motif 3"
+      }
+    ]
+  },
+  {
+    "id": "ai21",
+    "name": "AI21 Labs",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.ai21.com/studio/v1",
+    "docsUrl": "https://docs.ai21.com/docs/jamba-foundation-models",
+    "keyEnv": [
+      "AI21_API_KEY"
+    ],
+    "icon": "/integrations/providers/ai21.svg",
+    "logoSource": "https://models.dev/logos/ai21.svg",
+    "models": [
+      {
+        "id": "jamba-mini",
+        "name": "Jamba Mini"
+      }
+    ]
+  },
+  {
+    "id": "aihubmix",
+    "name": "AIHubMix",
+    "protocol": "chat-completions",
+    "baseUrl": "https://aihubmix.com/v1",
+    "docsUrl": "https://docs.aihubmix.com",
+    "keyEnv": [
+      "AIHUBMIX_API_KEY"
+    ],
+    "icon": "/integrations/providers/aihubmix.svg",
+    "logoSource": "https://models.dev/logos/aihubmix.svg",
+    "models": [
+      {
+        "id": "xiaomi-mimo-v2.5",
+        "name": "Xiaomi MiMo-V2.5"
+      }
+    ]
+  },
+  {
+    "id": "ainetcafe",
+    "name": "ainetcafe",
+    "protocol": "chat-completions",
+    "baseUrl": "https://microquickjs.com/v1",
+    "docsUrl": "https://ainetcafe.com/k3/guides/",
+    "keyEnv": [
+      "AINETCAFE_API_KEY"
+    ],
+    "icon": "/integrations/providers/ainetcafe.svg",
+    "logoSource": "https://models.dev/logos/ainetcafe.svg",
+    "models": [
+      {
+        "id": "Kimi-K3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "aixy",
+    "name": "Aixy",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.aixy-gateway.com/v1",
+    "docsUrl": "https://docs.aixy-gateway.com/integrations/overview",
+    "keyEnv": [
+      "AIXY_API_KEY"
+    ],
+    "icon": "/integrations/providers/aixy.svg",
+    "logoSource": "https://models.dev/logos/aixy.svg",
+    "models": [
+      {
+        "id": "gemini/gemini-3.8-flash",
+        "name": "Gemini 3.8 Flash"
+      }
+    ]
+  },
+  {
+    "id": "aki-io",
+    "name": "AKI.IO",
+    "protocol": "chat-completions",
+    "baseUrl": "https://aki.io/v1",
+    "docsUrl": "https://aki.io/docs/",
+    "keyEnv": [
+      "AKI_IO_API_KEY"
+    ],
+    "icon": "/integrations/providers/aki-io.svg",
+    "logoSource": "https://models.dev/logos/aki-io.svg",
+    "models": [
+      {
+        "id": "qwen3.6-35b",
+        "name": "Qwen3.6 35B-A3B"
+      }
+    ]
+  },
+  {
+    "id": "alibaba",
+    "name": "Alibaba",
+    "protocol": "chat-completions",
+    "baseUrl": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+    "docsUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "keyEnv": [
+      "DASHSCOPE_API_KEY"
+    ],
+    "icon": "/integrations/providers/alibaba.svg",
+    "logoSource": "https://models.dev/logos/alibaba.svg",
+    "models": [
+      {
+        "id": "kimi-k3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "alibaba-cn",
+    "name": "Alibaba (China)",
+    "protocol": "chat-completions",
+    "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "docsUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
+    "keyEnv": [
+      "DASHSCOPE_API_KEY"
+    ],
+    "icon": "/integrations/providers/alibaba-cn.svg",
+    "logoSource": "https://models.dev/logos/alibaba-cn.svg",
+    "models": [
+      {
+        "id": "kimi-k3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "alibaba-coding-plan",
+    "name": "Alibaba Coding Plan",
+    "protocol": "chat-completions",
+    "baseUrl": "https://coding-intl.dashscope.aliyuncs.com/v1",
+    "docsUrl": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
+    "keyEnv": [
+      "ALIBABA_CODING_PLAN_API_KEY"
+    ],
+    "icon": "/integrations/providers/alibaba-coding-plan.svg",
+    "logoSource": "https://models.dev/logos/alibaba-coding-plan.svg",
+    "models": [
+      {
+        "id": "qwen3.7-plus",
+        "name": "Qwen3.7 Plus"
+      }
+    ]
+  },
+  {
+    "id": "alibaba-coding-plan-cn",
+    "name": "Alibaba Coding Plan (China)",
+    "protocol": "chat-completions",
+    "baseUrl": "https://coding.dashscope.aliyuncs.com/v1",
+    "docsUrl": "https://help.aliyun.com/zh/model-studio/coding-plan",
+    "keyEnv": [
+      "ALIBABA_CODING_PLAN_API_KEY"
+    ],
+    "icon": "/integrations/providers/alibaba-coding-plan-cn.svg",
+    "logoSource": "https://models.dev/logos/alibaba-coding-plan-cn.svg",
+    "models": [
+      {
+        "id": "qwen3.7-plus",
+        "name": "Qwen3.7 Plus"
+      }
+    ]
+  },
+  {
+    "id": "alibaba-token-plan",
+    "name": "Alibaba Token Plan",
+    "protocol": "chat-completions",
+    "baseUrl": "https://token-plan.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+    "docsUrl": "https://www.alibabacloud.com/help/en/model-studio/token-plan-overview",
+    "keyEnv": [
+      "ALIBABA_TOKEN_PLAN_API_KEY"
+    ],
+    "icon": "/integrations/providers/alibaba-token-plan.svg",
+    "logoSource": "https://models.dev/logos/alibaba-token-plan.svg",
+    "models": [
+      {
+        "id": "glm-5.3",
+        "name": "GLM-5.3"
+      }
+    ]
+  },
+  {
+    "id": "alibaba-token-plan-cn",
+    "name": "Alibaba Token Plan (China)",
+    "protocol": "chat-completions",
+    "baseUrl": "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+    "docsUrl": "https://www.alibabacloud.com/help/zh/model-studio/token-plan-overview",
+    "keyEnv": [
+      "ALIBABA_TOKEN_PLAN_API_KEY"
+    ],
+    "icon": "/integrations/providers/alibaba-token-plan-cn.svg",
+    "logoSource": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/alibaba.svg",
+    "models": [
+      {
+        "id": "glm-5.3",
+        "name": "GLM-5.3"
+      }
+    ]
+  },
+  {
+    "id": "amazon-bedrock",
+    "name": "Amazon Bedrock",
+    "protocol": "bedrock",
+    "baseUrl": "",
+    "docsUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
+    "keyEnv": [
+      "AWS_ACCESS_KEY_ID",
+      "AWS_SECRET_ACCESS_KEY",
+      "AWS_REGION",
+      "AWS_BEARER_TOKEN_BEDROCK"
+    ],
+    "icon": "/integrations/providers/amazon-bedrock.svg",
+    "logoSource": "https://models.dev/logos/amazon-bedrock.svg",
+    "models": [
+      {
+        "id": "anthropic.claude-opus-4-7",
+        "name": "Claude Opus 4.7"
+      }
+    ]
+  },
+  {
+    "id": "ambient",
+    "name": "Ambient",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.ambient.xyz/v1",
+    "docsUrl": "https://ambient.xyz",
+    "keyEnv": [
+      "AMBIENT_API_KEY"
+    ],
+    "icon": "/integrations/providers/ambient.svg",
+    "logoSource": "https://models.dev/logos/ambient.svg",
+    "models": [
+      {
+        "id": "ambient/large",
+        "name": "Ambient Large"
+      }
+    ]
+  },
+  {
+    "id": "amd",
+    "name": "AMD",
+    "protocol": "chat-completions",
+    "baseUrl": "https://developer.amd.com.cn/radeon/api/v1",
+    "docsUrl": "https://developer.amd.com.cn/radeon/tokenfactory",
+    "keyEnv": [
+      "AMD_API_KEY"
+    ],
+    "icon": "/integrations/providers/amd.svg",
+    "logoSource": "https://models.dev/logos/amd.svg",
+    "models": [
+      {
+        "id": "MiMo-V2.6-Flash",
+        "name": "MiMo-V2.6-Flash"
+      }
+    ]
+  },
+  {
+    "id": "anthropic",
+    "name": "Anthropic",
+    "protocol": "messages",
+    "baseUrl": "https://api.anthropic.com/v1",
+    "docsUrl": "https://docs.anthropic.com/en/docs/about-claude/models",
+    "keyEnv": [
+      "ANTHROPIC_API_KEY"
+    ],
+    "icon": "/integrations/providers/anthropic.svg",
+    "logoSource": "https://models.dev/logos/anthropic.svg",
+    "models": [
+      {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "anyapi",
+    "name": "AnyAPI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.anyapi.ai/v1",
+    "docsUrl": "https://docs.anyapi.ai",
+    "keyEnv": [
+      "ANYAPI_API_KEY"
+    ],
+    "icon": "/integrations/providers/anyapi.svg",
+    "logoSource": "https://models.dev/logos/anyapi.svg",
+    "models": [
+      {
+        "id": "perplexity/sonar-reasoning-pro",
+        "name": "Sonar Reasoning Pro"
+      }
+    ]
+  },
+  {
+    "id": "arcee",
+    "name": "Arcee",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.arcee.ai/api/v1",
+    "docsUrl": "https://docs.arcee.ai",
+    "keyEnv": [
+      "ARCEE_API_KEY"
+    ],
+    "icon": "/integrations/providers/arcee.svg",
+    "logoSource": "https://models.dev/logos/arcee.svg",
+    "models": [
+      {
+        "id": "trinity-large-thinking",
+        "name": "Trinity Large Thinking"
+      }
+    ]
+  },
+  {
+    "id": "atomic-chat",
+    "name": "Atomic Chat",
+    "protocol": "chat-completions",
+    "baseUrl": "http://127.0.0.1:1337/v1",
+    "docsUrl": "https://atomic.chat",
+    "keyEnv": [
+      "ATOMIC_CHAT_API_KEY"
+    ],
+    "icon": "/integrations/providers/atomic-chat.svg",
+    "logoSource": "https://models.dev/logos/atomic-chat.svg",
+    "models": [
+      {
+        "id": "Qwen3_5-9B-Q4_K_M",
+        "name": "Qwen 3.5 9B (Q4_K_M)"
+      }
+    ]
+  },
+  {
+    "id": "auriko",
+    "name": "Auriko",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.auriko.ai/v1",
+    "docsUrl": "https://docs.auriko.ai",
+    "keyEnv": [
+      "AURIKO_API_KEY"
+    ],
+    "icon": "/integrations/providers/auriko.svg",
+    "logoSource": "https://models.dev/logos/auriko.svg",
+    "models": [
+      {
+        "id": "gemini-3.1-pro-preview",
+        "name": "Gemini 3.1 Pro Preview"
+      }
+    ]
+  },
+  {
+    "id": "azure",
+    "name": "Azure",
+    "protocol": "azure",
+    "baseUrl": "",
+    "docsUrl": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models",
+    "keyEnv": [
+      "AZURE_RESOURCE_NAME",
+      "AZURE_API_KEY"
+    ],
+    "icon": "/integrations/providers/azure.svg",
+    "logoSource": "https://models.dev/logos/azure.svg",
+    "models": [
+      {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "azure-cognitive-services",
+    "name": "Azure Cognitive Services",
+    "protocol": "azure",
+    "baseUrl": "",
+    "docsUrl": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models",
+    "keyEnv": [
+      "AZURE_COGNITIVE_SERVICES_RESOURCE_NAME",
+      "AZURE_COGNITIVE_SERVICES_API_KEY"
+    ],
+    "icon": "/integrations/providers/azure-cognitive-services.svg",
+    "logoSource": "https://models.dev/logos/azure-cognitive-services.svg",
+    "models": [
+      {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "bailing",
+    "name": "Bailing",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.tbox.cn/api/llm/v1",
+    "docsUrl": "https://alipaytbox.yuque.com/sxs0ba/ling/intro",
+    "keyEnv": [
+      "BAILING_API_TOKEN"
+    ],
+    "icon": "/integrations/providers/bailing.svg",
+    "logoSource": "https://models.dev/logos/bailing.svg",
+    "models": [
+      {
+        "id": "Ling-1T",
+        "name": "Ling-1T"
+      }
+    ]
+  },
+  {
+    "id": "baseten",
+    "name": "Baseten",
+    "protocol": "chat-completions",
+    "baseUrl": "https://inference.baseten.co/v1",
+    "docsUrl": "https://docs.baseten.co/inference/model-apis/overview",
+    "keyEnv": [
+      "BASETEN_API_KEY"
+    ],
+    "icon": "/integrations/providers/baseten.svg",
+    "logoSource": "https://models.dev/logos/baseten.svg",
+    "models": [
+      {
+        "id": "zai-org/GLM-5.2-Fast",
+        "name": "GLM 5.2 Fast"
+      }
+    ]
+  },
+  {
+    "id": "bee",
+    "name": "Bee by HEOSSI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.bee.heossi.com/bee",
+    "docsUrl": "https://bee.heossi.com/docs/sdks",
+    "keyEnv": [
+      "BEE_API_KEY"
+    ],
+    "icon": "/integrations/providers/bee.svg",
+    "logoSource": "https://models.dev/logos/bee.svg",
+    "models": [
+      {
+        "id": "bee-brood",
+        "name": "Bee Brood 1.0"
+      }
+    ]
+  },
+  {
+    "id": "berget",
+    "name": "Berget.AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.berget.ai/v1",
+    "docsUrl": "https://api.berget.ai",
+    "keyEnv": [
+      "BERGET_API_KEY"
+    ],
+    "icon": "/integrations/providers/berget.svg",
+    "logoSource": "https://models.dev/logos/berget.svg",
+    "models": [
+      {
+        "id": "zai-org/GLM-5.2",
+        "name": "GLM-5.2"
+      }
+    ]
+  },
+  {
+    "id": "blueclaw",
+    "name": "Blue Claw",
+    "protocol": "chat-completions",
+    "baseUrl": "https://openai.blueclaw.network/v1",
+    "docsUrl": "https://blueclaw.network",
+    "keyEnv": [
+      "BLUECLAW_API_KEY"
+    ],
+    "icon": "/integrations/providers/blueclaw.svg",
+    "logoSource": "https://models.dev/logos/blueclaw.svg",
+    "models": [
+      {
+        "id": "Qwen3.8-27B",
+        "name": "Qwen3.8 27B"
+      }
+    ]
+  },
+  {
+    "id": "bothub",
+    "name": "Bothub",
+    "protocol": "chat-completions",
+    "baseUrl": "https://openai.bothub.ru/v1",
+    "docsUrl": "https://bothub.ru/models",
+    "keyEnv": [
+      "BOTHUB_API_KEY"
+    ],
+    "icon": "/integrations/providers/bothub.svg",
+    "logoSource": "https://models.dev/logos/bothub.svg",
+    "models": [
+      {
+        "id": "glm-5.3",
+        "name": "GLM-5.3"
+      }
+    ]
+  },
+  {
+    "id": "boundless",
+    "name": "Boundless",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.inference.boundless.network/v1",
+    "docsUrl": "https://inference.boundless.network/models",
+    "keyEnv": [
+      "BOUNDLESS_API_KEY"
+    ],
+    "icon": "/integrations/providers/boundless.svg",
+    "logoSource": "https://models.dev/logos/boundless.svg",
+    "models": [
+      {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "cerebras",
+    "name": "Cerebras",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.cerebras.ai/v1",
+    "docsUrl": "https://inference-docs.cerebras.ai/models/overview",
+    "keyEnv": [
+      "CEREBRAS_API_KEY"
+    ],
+    "icon": "/integrations/providers/cerebras.svg",
+    "logoSource": "https://models.dev/logos/cerebras.svg",
+    "models": [
+      {
+        "id": "qwen-3.8-27b",
+        "name": "Qwen3.8 27B"
+      }
+    ]
+  },
+  {
+    "id": "hyper",
+    "name": "Charm Hyper",
+    "protocol": "chat-completions",
+    "baseUrl": "https://hyper.charm.land/v1",
+    "docsUrl": "https://hyper.charm.land",
+    "keyEnv": [
+      "HYPER_API_KEY"
+    ],
+    "icon": "/integrations/providers/hyper.svg",
+    "logoSource": "https://models.dev/logos/hyper.svg",
+    "models": [
+      {
+        "id": "kimi-k3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "chutes",
+    "name": "Chutes",
+    "protocol": "chat-completions",
+    "baseUrl": "https://llm.chutes.ai/v1",
+    "docsUrl": "https://llm.chutes.ai/v1/models",
+    "keyEnv": [
+      "CHUTES_API_KEY"
+    ],
+    "icon": "/integrations/providers/chutes.svg",
+    "logoSource": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/chutes.svg",
+    "models": [
+      {
+        "id": "zai-org/GLM-5.2-Fast",
+        "name": "GLM 5.2 Fast"
+      }
+    ]
+  },
+  {
+    "id": "clarifai",
+    "name": "Clarifai",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.clarifai.com/v2/ext/openai/v1",
+    "docsUrl": "https://docs.clarifai.com/compute/inference/",
+    "keyEnv": [
+      "CLARIFAI_PAT"
+    ],
+    "icon": "/integrations/providers/clarifai.svg",
+    "logoSource": "https://models.dev/logos/clarifai.svg",
+    "models": [
+      {
+        "id": "clarifai/main/models/mm-poly-8b",
+        "name": "MM Poly 8B"
+      }
+    ]
+  },
+  {
+    "id": "claudinio",
+    "name": "Claudinio",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.claudin.io/v1",
+    "docsUrl": "https://claudin.io",
+    "keyEnv": [
+      "CLAUDINIO_API_KEY"
+    ],
+    "icon": "/integrations/providers/claudinio.svg",
+    "logoSource": "https://models.dev/logos/claudinio.svg",
+    "models": [
+      {
+        "id": "claudinio",
+        "name": "Claudinio"
+      }
+    ]
+  },
+  {
+    "id": "cline-pass",
+    "name": "ClinePass",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.cline.bot/api/v1",
+    "docsUrl": "https://docs.cline.bot/getting-started/clinepass",
+    "keyEnv": [
+      "CLINE_API_KEY"
+    ],
+    "icon": "/integrations/providers/cline-pass.svg",
+    "logoSource": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/cline.svg",
+    "models": [
+      {
+        "id": "cline-pass/kimi-k3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "cloudferro-sherlock",
+    "name": "CloudFerro Sherlock",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api-sherlock.cloudferro.com/openai/v1/",
+    "docsUrl": "https://docs.sherlock.cloudferro.com/",
+    "keyEnv": [
+      "CLOUDFERRO_SHERLOCK_API_KEY"
+    ],
+    "icon": "/integrations/providers/cloudferro-sherlock.svg",
+    "logoSource": "https://models.dev/logos/cloudferro-sherlock.svg",
+    "models": [
+      {
+        "id": "speakleash/Bielik-11B-v3.0-Instruct",
+        "name": "Bielik 11B v3.0 Instruct"
+      }
+    ]
+  },
+  {
+    "id": "cloudflare-ai-gateway",
+    "name": "Cloudflare AI Gateway",
+    "protocol": "compatible-endpoint",
+    "baseUrl": "",
+    "docsUrl": "https://developers.cloudflare.com/ai-gateway/",
+    "keyEnv": [
+      "CLOUDFLARE_API_TOKEN",
+      "CLOUDFLARE_ACCOUNT_ID",
+      "CLOUDFLARE_GATEWAY_ID"
+    ],
+    "icon": "/integrations/providers/cloudflare-ai-gateway.svg",
+    "logoSource": "https://models.dev/logos/cloudflare-ai-gateway.svg",
+    "models": [
+      {
+        "id": "unbiased/pareto",
+        "name": "Pareto"
+      }
+    ]
+  },
+  {
+    "id": "cloudflare-workers-ai",
+    "name": "Cloudflare Workers AI",
+    "protocol": "chat-completions",
+    "baseUrl": "",
+    "docsUrl": "https://developers.cloudflare.com/workers-ai/models/",
+    "keyEnv": [
+      "CLOUDFLARE_ACCOUNT_ID",
+      "CLOUDFLARE_API_KEY"
+    ],
+    "icon": "/integrations/providers/cloudflare-workers-ai.svg",
+    "logoSource": "https://models.dev/logos/cloudflare-workers-ai.svg",
+    "models": [
+      {
+        "id": "@cf/zai-org/glm-5.3",
+        "name": "Glm 5.3"
+      }
+    ]
+  },
+  {
+    "id": "cohere",
+    "name": "Cohere",
+    "protocol": "cohere",
+    "baseUrl": "https://api.cohere.com/v2",
+    "docsUrl": "https://docs.cohere.com/docs/models",
+    "keyEnv": [
+      "COHERE_API_KEY"
+    ],
+    "icon": "/integrations/providers/cohere.svg",
+    "logoSource": "https://models.dev/logos/cohere.svg",
+    "models": [
+      {
+        "id": "command-a-plus-05-2026",
+        "name": "Command A Plus"
+      }
+    ]
+  },
+  {
+    "id": "commandcode",
+    "name": "CommandCode",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.commandcode.ai/provider/v1",
+    "docsUrl": "https://commandcode.ai/docs/provider",
+    "keyEnv": [
+      "CMD_API_KEY"
+    ],
+    "icon": "/integrations/providers/commandcode.svg",
+    "logoSource": "https://models.dev/logos/commandcode.svg",
+    "models": [
+      {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "coralbricks",
+    "name": "CoralBricks",
+    "protocol": "chat-completions",
+    "baseUrl": "https://inference.coralbricks.ai/v1",
+    "docsUrl": "https://www.coralbricks.ai/docs",
+    "keyEnv": [
+      "CORAL_API_KEY"
+    ],
+    "icon": "/integrations/providers/coralbricks.svg",
+    "logoSource": "https://models.dev/logos/coralbricks.svg",
+    "models": [
+      {
+        "id": "deepseek-v4.1-flash-fast",
+        "name": "DeepSeek V4.1 Flash"
+      }
+    ]
+  },
+  {
+    "id": "wandb",
+    "name": "CoreWeave",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.inference.wandb.ai/v1",
+    "docsUrl": "https://docs.wandb.ai/inference",
+    "keyEnv": [
+      "WANDB_API_KEY"
+    ],
+    "icon": "/integrations/providers/wandb.svg",
+    "logoSource": "https://models.dev/logos/wandb.svg",
+    "models": [
+      {
+        "id": "meta-llama/Llama-3.1-8B-Instruct",
+        "name": "Llama 3.1 8B"
+      }
+    ]
+  },
+  {
+    "id": "cortecs",
+    "name": "Cortecs",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.cortecs.ai/v1",
+    "docsUrl": "https://api.cortecs.ai/v1/models",
+    "keyEnv": [
+      "CORTECS_API_KEY"
+    ],
+    "icon": "/integrations/providers/cortecs.svg",
+    "logoSource": "https://cortecs.ai/",
+    "models": [
+      {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "crossmodel",
+    "name": "CrossModel",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.crossmodel.ai/v1",
+    "docsUrl": "https://www.crossmodel.ai/docs",
+    "keyEnv": [
+      "CROSSMODEL_API_KEY"
+    ],
+    "icon": "/integrations/providers/crossmodel.svg",
+    "logoSource": "https://models.dev/logos/crossmodel.svg",
+    "models": [
+      {
+        "id": "xiaomi/mimo-v2.6-pro",
+        "name": "MiMo-V2.6-Pro"
+      }
+    ]
+  },
+  {
+    "id": "crusoe",
+    "name": "Crusoe",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.inference.crusoecloud.com/v1",
+    "docsUrl": "https://docs.crusoecloud.com/managed-inference/overview",
+    "keyEnv": [
+      "CRUSOE_API_KEY"
+    ],
+    "icon": "/integrations/providers/crusoe.svg",
+    "logoSource": "https://models.dev/logos/crusoe.svg",
+    "models": [
+      {
+        "id": "meta-llama/Llama-3.3-70B-Instruct",
+        "name": "Llama-3.3-70B-Instruct"
+      }
+    ]
+  },
+  {
+    "id": "drun",
+    "name": "D.Run (China)",
+    "protocol": "chat-completions",
+    "baseUrl": "https://chat.d.run/v1",
+    "docsUrl": "https://www.d.run",
+    "keyEnv": [
+      "DRUN_API_KEY"
+    ],
+    "icon": "/integrations/providers/drun.svg",
+    "logoSource": "https://models.dev/logos/drun.svg",
+    "models": [
+      {
+        "id": "public/minimax-m25",
+        "name": "MiniMax M2.5"
+      }
+    ]
+  },
+  {
+    "id": "daoxe",
+    "name": "DaoXE",
+    "protocol": "chat-completions",
+    "baseUrl": "https://daoxe.com/v1",
+    "docsUrl": "https://daoxe.com/pricing",
+    "keyEnv": [
+      "DAOXE_API_KEY"
+    ],
+    "icon": "/integrations/providers/daoxe.svg",
+    "logoSource": "https://models.dev/logos/daoxe.svg",
+    "models": [
+      {
+        "id": "gpt-5.4",
+        "name": "GPT-5.4"
+      }
+    ]
+  },
+  {
+    "id": "databricks",
+    "name": "Databricks",
+    "protocol": "chat-completions",
+    "baseUrl": "",
+    "docsUrl": "https://docs.databricks.com/aws/en/machine-learning/foundation-models/",
+    "keyEnv": [
+      "DATABRICKS_HOST",
+      "DATABRICKS_TOKEN"
+    ],
+    "icon": "/integrations/providers/databricks.svg",
+    "logoSource": "https://models.dev/logos/databricks.svg",
+    "models": [
+      {
+        "id": "databricks-kimi-k2-7-code",
+        "name": "Kimi K2.7 Code"
+      }
+    ]
+  },
+  {
+    "id": "deepinfra",
+    "name": "Deep Infra",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.deepinfra.com/v1/openai",
+    "docsUrl": "https://deepinfra.com/models",
+    "keyEnv": [
+      "DEEPINFRA_API_KEY"
+    ],
+    "icon": "/integrations/providers/deepinfra.svg",
+    "logoSource": "https://models.dev/logos/deepinfra.svg",
+    "models": [
+      {
+        "id": "stepfun-ai/Step-3.7-Flash",
+        "name": "Step 3.7 Flash"
+      }
+    ]
+  },
+  {
+    "id": "deepseek",
+    "name": "DeepSeek",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.deepseek.com",
+    "docsUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+    "keyEnv": [
+      "DEEPSEEK_API_KEY"
+    ],
+    "icon": "/integrations/providers/deepseek.svg",
+    "logoSource": "https://raw.githubusercontent.com/deepseek-ai/deepseek-harness/master/apps/web/public/favicon.svg",
+    "models": [
+      {
+        "id": "deepseek-v4-pro",
+        "name": "DeepSeek V4 Pro"
+      }
+    ]
+  },
+  {
+    "id": "llmgateway",
+    "name": "DevPass (LLM Gateway)",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.llmgateway.io/v1",
+    "docsUrl": "https://llmgateway.io/docs",
+    "keyEnv": [
+      "LLMGATEWAY_API_KEY"
+    ],
+    "icon": "/integrations/providers/llmgateway.svg",
+    "logoSource": "https://models.dev/logos/llmgateway.svg",
+    "models": [
+      {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "digitalocean",
+    "name": "DigitalOcean",
+    "protocol": "chat-completions",
+    "baseUrl": "https://inference.do-ai.run/v1",
+    "docsUrl": "https://docs.digitalocean.com/products/gradient-ai-platform/details/models/",
+    "keyEnv": [
+      "DIGITALOCEAN_ACCESS_TOKEN"
+    ],
+    "icon": "/integrations/providers/digitalocean.svg",
+    "logoSource": "https://models.dev/logos/digitalocean.svg",
+    "models": [
+      {
+        "id": "kimi-k3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "dinference",
+    "name": "DInference",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.dinference.com/v1",
+    "docsUrl": "https://dinference.com",
+    "keyEnv": [
+      "DINFERENCE_API_KEY"
+    ],
+    "icon": "/integrations/providers/dinference.svg",
+    "logoSource": "https://models.dev/logos/dinference.svg",
+    "models": [
+      {
+        "id": "glm-4.7",
+        "name": "GLM-4.7"
+      }
+    ]
+  },
+  {
+    "id": "ebcloud",
+    "name": "EBCloud",
+    "protocol": "chat-completions",
+    "baseUrl": "https://maas-api.ebcloud.com/v1",
+    "docsUrl": "https://docs.ebtech.com/ai/model-api.html",
+    "keyEnv": [
+      "EBCLOUD_API_KEY"
+    ],
+    "icon": "/integrations/providers/ebcloud.svg",
+    "logoSource": "https://models.dev/logos/ebcloud.svg",
+    "models": [
+      {
+        "id": "Kimi-K2.6",
+        "name": "Kimi K2.6"
+      }
+    ]
+  },
+  {
+    "id": "echo",
+    "name": "Echo",
+    "protocol": "chat-completions",
+    "baseUrl": "https://echo.tracerml.ai/v1",
+    "docsUrl": "https://echo.tracerml.ai/docs/api",
+    "keyEnv": [
+      "ECHO_API_KEY"
+    ],
+    "icon": "/integrations/providers/echo.svg",
+    "logoSource": "https://models.dev/logos/echo.svg",
+    "models": [
+      {
+        "id": "echo",
+        "name": "Echo"
+      }
+    ]
+  },
+  {
+    "id": "edenai",
+    "name": "Eden AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.edenai.run/v3",
+    "docsUrl": "https://docs.edenai.co",
+    "keyEnv": [
+      "EDENAI_API_KEY"
+    ],
+    "icon": "/integrations/providers/edenai.svg",
+    "logoSource": "https://models.dev/logos/edenai.svg",
+    "models": [
+      {
+        "id": "deepseek-v4-flash-vision-exp",
+        "name": "DeepSeek V4 Flash Vision Exp"
+      }
+    ]
+  },
+  {
+    "id": "empiriolabs",
+    "name": "EmpirioLabs AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.empiriolabs.ai/v1",
+    "docsUrl": "https://docs.empiriolabs.ai",
+    "keyEnv": [
+      "EMPIRIOLABS_API_KEY"
+    ],
+    "icon": "/integrations/providers/empiriolabs.svg",
+    "logoSource": "https://models.dev/logos/empiriolabs.svg",
+    "models": [
+      {
+        "id": "kimi-k3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "engy",
+    "name": "engy",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.engy.ai/v1",
+    "docsUrl": "https://engy.ai/pricing",
+    "keyEnv": [
+      "ENGY_API_KEY"
+    ],
+    "icon": "/integrations/providers/engy.svg",
+    "logoSource": "https://models.dev/logos/engy.svg",
+    "models": [
+      {
+        "id": "kimi-k3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "evroc",
+    "name": "evroc",
+    "protocol": "chat-completions",
+    "baseUrl": "https://models.think.evroc.com/v1",
+    "docsUrl": "https://docs.evroc.com/products/think/overview.html",
+    "keyEnv": [
+      "EVROC_API_KEY"
+    ],
+    "icon": "/integrations/providers/evroc.svg",
+    "logoSource": "https://models.dev/logos/evroc.svg",
+    "models": [
+      {
+        "id": "zai-org/GLM-5.2",
+        "name": "GLM-5.2"
+      }
+    ]
+  },
+  {
+    "id": "fastrouter",
+    "name": "FastRouter",
+    "protocol": "chat-completions",
+    "baseUrl": "https://go.fastrouter.ai/api/v1",
+    "docsUrl": "https://fastrouter.ai/models",
+    "keyEnv": [
+      "FASTROUTER_API_KEY"
+    ],
+    "icon": "/integrations/providers/fastrouter.svg",
+    "logoSource": "https://models.dev/logos/fastrouter.svg",
+    "models": [
+      {
+        "id": "x-ai/grok-4",
+        "name": "Grok 4"
+      }
+    ]
+  },
+  {
+    "id": "fireworks-ai",
+    "name": "Fireworks AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.fireworks.ai/inference/v1/",
+    "docsUrl": "https://fireworks.ai/docs/",
+    "keyEnv": [
+      "FIREWORKS_API_KEY"
+    ],
+    "icon": "/integrations/providers/fireworks-ai.svg",
+    "logoSource": "https://models.dev/logos/fireworks-ai.svg",
+    "models": [
+      {
+        "id": "accounts/fireworks/models/kimi-k3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "freemodel",
+    "name": "FreeModel",
+    "protocol": "messages",
+    "baseUrl": "https://cc.freemodel.dev/v1",
+    "docsUrl": "https://freemodel.dev",
+    "keyEnv": [
+      "FREEMODEL_API_KEY"
+    ],
+    "icon": "/integrations/providers/freemodel.svg",
+    "logoSource": "https://models.dev/logos/freemodel.svg",
+    "models": [
+      {
+        "id": "gpt-5.4",
+        "name": "GPT-5.4"
+      }
+    ]
+  },
+  {
+    "id": "friendli",
+    "name": "Friendli",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.friendli.ai/serverless/v1",
+    "docsUrl": "https://friendli.ai/docs/guides/serverless_endpoints/introduction",
+    "keyEnv": [
+      "FRIENDLI_TOKEN"
+    ],
+    "icon": "/integrations/providers/friendli.svg",
+    "logoSource": "https://models.dev/logos/friendli.svg",
+    "models": [
+      {
+        "id": "zai-org/GLM-5.2",
+        "name": "GLM-5.2"
+      }
+    ]
+  },
+  {
+    "id": "frogbot",
+    "name": "FrogBot",
+    "protocol": "chat-completions",
+    "baseUrl": "https://app.frogbot.ai/api/v1",
+    "docsUrl": "https://docs.frogbot.ai",
+    "keyEnv": [
+      "FROGBOT_API_KEY"
+    ],
+    "icon": "/integrations/providers/frogbot.svg",
+    "logoSource": "https://models.dev/logos/frogbot.svg",
+    "models": [
+      {
+        "id": "gpt-5-4-nano",
+        "name": "GPT-5.4 Nano"
+      }
+    ]
+  },
+  {
+    "id": "github-copilot",
+    "name": "GitHub Copilot",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.githubcopilot.com",
+    "docsUrl": "https://docs.github.com/en/copilot",
+    "keyEnv": [
+      "GITHUB_TOKEN"
+    ],
+    "icon": "/integrations/providers/github-copilot.svg",
+    "logoSource": "https://models.dev/logos/github-copilot.svg",
+    "models": [
+      {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "gitlab",
+    "name": "GitLab Duo",
+    "protocol": "compatible-endpoint",
+    "baseUrl": "",
+    "docsUrl": "https://docs.gitlab.com/user/duo_agent_platform/",
+    "keyEnv": [
+      "GITLAB_TOKEN"
+    ],
+    "icon": "/integrations/providers/gitlab.svg",
+    "logoSource": "https://models.dev/logos/gitlab.svg",
+    "models": [
+      {
+        "id": "duo-chat-gpt-5-2-codex",
+        "name": "Agentic Chat (GPT-5.2 Codex)"
+      }
+    ]
+  },
+  {
+    "id": "gmicloud",
+    "name": "GMI Cloud",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.gmi-serving.com/v1",
+    "docsUrl": "https://docs.gmicloud.ai/inference-engine/api-reference/llm-api-reference",
+    "keyEnv": [
+      "GMICLOUD_API_KEY"
+    ],
+    "icon": "/integrations/providers/gmicloud.svg",
+    "logoSource": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/gmicloud.svg",
+    "models": [
+      {
+        "id": "zai-org/GLM-5.2-FP8",
+        "name": "GLM-5.2"
+      }
+    ]
+  },
+  {
+    "id": "gemini",
+    "name": "Google Gemini",
+    "protocol": "generate-content",
+    "baseUrl": "https://generativelanguage.googleapis.com/v1beta",
+    "docsUrl": "https://ai.google.dev/gemini-api/docs/models",
+    "keyEnv": [
+      "GOOGLE_API_KEY",
+      "GOOGLE_GENERATIVE_AI_API_KEY",
+      "GEMINI_API_KEY"
+    ],
+    "icon": "/integrations/providers/gemini.svg",
+    "logoSource": "https://models.dev/logos/google.svg",
+    "models": [
+      {
+        "id": "lyria-3-pro-preview",
+        "name": "Lyria 3 Pro Preview"
+      }
+    ]
+  },
+  {
+    "id": "greenpt",
+    "name": "GreenPT",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.greenpt.ai/v1",
+    "docsUrl": "https://docs.greenpt.ai",
+    "keyEnv": [
+      "GREENPT_API_KEY"
+    ],
+    "icon": "/integrations/providers/greenpt.svg",
+    "logoSource": "https://models.dev/logos/greenpt.svg",
+    "models": [
+      {
+        "id": "gemma4",
+        "name": "gemma4"
+      }
+    ]
+  },
+  {
+    "id": "groq",
+    "name": "Groq",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.groq.com/openai/v1",
+    "docsUrl": "https://console.groq.com/docs/models",
+    "keyEnv": [
+      "GROQ_API_KEY"
+    ],
+    "icon": "/integrations/providers/groq.svg",
+    "logoSource": "https://models.dev/logos/groq.svg",
+    "models": [
+      {
+        "id": "llama-3.3-70b-versatile",
+        "name": "Llama 3.3 70B"
+      }
+    ]
+  },
+  {
+    "id": "helicone",
+    "name": "Helicone",
+    "protocol": "chat-completions",
+    "baseUrl": "https://ai-gateway.helicone.ai/v1",
+    "docsUrl": "https://helicone.ai/models",
+    "keyEnv": [
+      "HELICONE_API_KEY"
+    ],
+    "icon": "/integrations/providers/helicone.svg",
+    "logoSource": "https://models.dev/logos/helicone.svg",
+    "models": [
+      {
+        "id": "kimi-k2-thinking",
+        "name": "Kimi K2 Thinking"
+      }
+    ]
+  },
+  {
+    "id": "hetzner",
+    "name": "Hetzner",
+    "protocol": "chat-completions",
+    "baseUrl": "https://inference.hetzner.com/api/v1",
+    "docsUrl": "https://experiments.hetzner.com/docs/inference",
+    "keyEnv": [
+      "HETZNER_API_KEY"
+    ],
+    "icon": "/integrations/providers/hetzner.svg",
+    "logoSource": "https://models.dev/logos/hetzner.svg",
+    "models": [
+      {
+        "id": "Qwen3.8-27B",
+        "name": "Qwen3.8-27B"
+      }
+    ]
+  },
+  {
+    "id": "hopper",
+    "name": "Hopper",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.withhopper.com/v1",
+    "docsUrl": "https://withhopper.com/agents/deepseek-v4.1-flash-1017",
+    "keyEnv": [
+      "HOPPER_API_KEY"
+    ],
+    "icon": "/integrations/providers/hopper.svg",
+    "logoSource": "https://models.dev/logos/hopper.svg",
+    "models": [
+      {
+        "id": "deepseek-v4.1-flash-1017-abliterated",
+        "name": "DeepSeek V4.1 Flash 1017 Abliterated"
+      }
+    ]
+  },
+  {
+    "id": "hpc-ai",
+    "name": "HPC-AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.hpc-ai.com/inference/v1",
+    "docsUrl": "https://www.hpc-ai.com/doc/docs/quickstart/",
+    "keyEnv": [
+      "HPC_AI_API_KEY"
+    ],
+    "icon": "/integrations/providers/hpc-ai.svg",
+    "logoSource": "https://models.dev/logos/hpc-ai.svg",
+    "models": [
+      {
+        "id": "zai-org/glm-5.2",
+        "name": "GLM-5.2"
+      }
+    ]
+  },
+  {
+    "id": "huggingface",
+    "name": "Hugging Face",
+    "protocol": "chat-completions",
+    "baseUrl": "https://router.huggingface.co/v1",
+    "docsUrl": "https://huggingface.co/docs/inference-providers",
+    "keyEnv": [
+      "HF_TOKEN"
+    ],
+    "icon": "/integrations/providers/huggingface.svg",
+    "logoSource": "https://models.dev/logos/huggingface.svg",
+    "models": [
+      {
+        "id": "stepfun-ai/Step-3.7-Flash",
+        "name": "Step 3.7 Flash"
+      }
+    ]
+  },
+  {
+    "id": "impossibl",
+    "name": "Impossibl",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.impossibl.com/v1",
+    "docsUrl": "https://impossibl.com/docs/models",
+    "keyEnv": [
+      "IMPOSSIBL_API_KEY"
+    ],
+    "icon": "/integrations/providers/impossibl.svg",
+    "logoSource": "https://models.dev/logos/impossibl.svg",
+    "models": [
+      {
+        "id": "xiaomi/mimo-v2.5",
+        "name": "MiMo-V2.5"
+      }
+    ]
+  },
+  {
+    "id": "inception",
+    "name": "Inception",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.inceptionlabs.ai/v1/",
+    "docsUrl": "https://docs.inceptionlabs.ai/get-started/models",
+    "keyEnv": [
+      "INCEPTION_API_KEY"
+    ],
+    "icon": "/integrations/providers/inception.svg",
+    "logoSource": "https://models.dev/logos/inception.svg",
+    "models": [
+      {
+        "id": "mercury-edit-2",
+        "name": "Mercury Edit 2"
+      }
+    ]
+  },
+  {
+    "id": "inceptron",
+    "name": "Inceptron",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.inceptron.io/v1",
+    "docsUrl": "https://docs.inceptron.io",
+    "keyEnv": [
+      "INCEPTRON_API_KEY"
+    ],
+    "icon": "/integrations/providers/inceptron.svg",
+    "logoSource": "https://models.dev/logos/inceptron.svg",
+    "models": [
+      {
+        "id": "zai-org/GLM-5.2",
+        "name": "GLM 5.2"
+      }
+    ]
+  },
+  {
+    "id": "inco",
+    "name": "Inco",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.inco.ai/v1",
+    "docsUrl": "https://platform.inco.ai/docs",
+    "keyEnv": [
+      "INCO_API_KEY"
+    ],
+    "icon": "/integrations/providers/inco.svg",
+    "logoSource": "https://models.dev/logos/inco.svg",
+    "models": [
+      {
+        "id": "glm-5.3",
+        "name": "GLM-5.3"
+      }
+    ]
+  },
+  {
+    "id": "infer",
+    "name": "Infer by Flow7",
+    "protocol": "chat-completions",
+    "baseUrl": "https://infer.flow7.org/v1",
+    "docsUrl": "https://infer.flow7.org/opencode",
+    "keyEnv": [
+      "INFER_API_KEY"
+    ],
+    "icon": "/integrations/providers/infer.svg",
+    "logoSource": "https://models.dev/logos/infer.svg",
+    "models": [
+      {
+        "id": "infer/gpt-6-astra:official",
+        "name": "GPT-6 Astra (Official API)"
+      }
+    ]
+  },
+  {
+    "id": "inference",
+    "name": "Inference",
+    "protocol": "chat-completions",
+    "baseUrl": "https://inference.net/v1",
+    "docsUrl": "https://inference.net/models",
+    "keyEnv": [
+      "INFERENCE_API_KEY"
+    ],
+    "icon": "/integrations/providers/inference.svg",
+    "logoSource": "https://models.dev/logos/inference.svg",
+    "models": [
+      {
+        "id": "qwen/qwen3-embedding-4b",
+        "name": "Qwen 3 Embedding 4B"
+      }
+    ]
+  },
+  {
+    "id": "inferx",
+    "name": "InferX",
+    "protocol": "chat-completions",
+    "baseUrl": "https://model.inferx.net/endpoints/v1",
+    "docsUrl": "https://model.inferx.net/endpoints",
+    "keyEnv": [
+      "INFERX_API_KEY"
+    ],
+    "icon": "/integrations/providers/inferx.svg",
+    "logoSource": "https://models.dev/logos/inferx.svg",
+    "models": [
+      {
+        "id": "Qwen3-Embedding-8B",
+        "name": "Qwen3-Embedding-8B"
+      }
+    ]
+  },
+  {
+    "id": "infomaniak",
+    "name": "Infomaniak",
+    "protocol": "chat-completions",
+    "baseUrl": "",
+    "docsUrl": "https://www.infomaniak.com/en/hosting/ai-services/open-source-models",
+    "keyEnv": [
+      "INFOMANIAK_API_KEY",
+      "INFOMANIAK_PRODUCT_ID"
+    ],
+    "icon": "/integrations/providers/infomaniak.svg",
+    "logoSource": "https://models.dev/logos/infomaniak.svg",
+    "models": [
+      {
+        "id": "bge_multilingual_gemma2",
+        "name": "BGE Multilingual Gemma2"
+      }
+    ]
+  },
+  {
+    "id": "io-net",
+    "name": "IO.NET",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.intelligence.io.solutions/api/v1",
+    "docsUrl": "https://io.net/docs/guides/intelligence/io-intelligence",
+    "keyEnv": [
+      "IOINTELLIGENCE_API_KEY"
+    ],
+    "icon": "/integrations/providers/io-net.svg",
+    "logoSource": "https://models.dev/logos/io-net.svg",
+    "models": [
+      {
+        "id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
+        "name": "Llama 4 Maverick 17B 128E Instruct"
+      }
+    ]
+  },
+  {
+    "id": "iteracompute",
+    "name": "IteraCompute",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.iteracompute.com/v1",
+    "docsUrl": "https://iteracompute.com/docs.html",
+    "keyEnv": [
+      "ITERACOMPUTE_API_KEY"
+    ],
+    "icon": "/integrations/providers/iteracompute.svg",
+    "logoSource": "https://models.dev/logos/iteracompute.svg",
+    "models": [
+      {
+        "id": "qwen/qwen3.8-2.4t-a95b",
+        "name": "Qwen3.8 2.4T A95B"
+      }
+    ]
+  },
+  {
+    "id": "jalapeno",
+    "name": "Jalapeno Cloud",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.jalapeno-cloud.ai/v1",
+    "docsUrl": "https://www.jalapeno-cloud.ai/docs/",
+    "keyEnv": [
+      "JALAPENO_API_KEY"
+    ],
+    "icon": "/integrations/providers/jalapeno.svg",
+    "logoSource": "https://models.dev/logos/jalapeno.svg",
+    "models": [
+      {
+        "id": "Qwen3-VL-235B-A22B-Instruct",
+        "name": "Qwen3 VL 235B A22B Instruct"
+      }
+    ]
+  },
+  {
+    "id": "jiekou",
+    "name": "Jiekou.AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.jiekou.ai/openai",
+    "docsUrl": "https://docs.jiekou.ai/docs/support/quickstart?utm_source=github_models.dev",
+    "keyEnv": [
+      "JIEKOU_API_KEY"
+    ],
+    "icon": "/integrations/providers/jiekou.svg",
+    "logoSource": "https://models.dev/logos/jiekou.svg",
+    "models": [
+      {
+        "id": "gpt-5.2-pro",
+        "name": "gpt-5.2-pro"
+      }
+    ]
+  },
+  {
+    "id": "kenari",
+    "name": "Kenari",
+    "protocol": "chat-completions",
+    "baseUrl": "https://kenari.id/v1",
+    "docsUrl": "https://kenari.id/docs",
+    "keyEnv": [
+      "KENARI_API_KEY"
+    ],
+    "icon": "/integrations/providers/kenari.svg",
+    "logoSource": "https://models.dev/logos/kenari.svg",
+    "models": [
+      {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "kilo",
+    "name": "Kilo Gateway",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.kilo.ai/api/gateway",
+    "docsUrl": "https://kilo.ai",
+    "keyEnv": [
+      "KILO_API_KEY"
+    ],
+    "icon": "/integrations/providers/kilo.svg",
+    "logoSource": "https://models.dev/logos/kilo.svg",
+    "models": [
+      {
+        "id": "xiaomi/mimo-v2.5",
+        "name": "MiMo-V2.5"
+      }
+    ]
+  },
+  {
+    "id": "kimi-code-plan-global",
+    "name": "Kimi For Coding (kimi.ai)",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.kimi.ai/coding/v1",
+    "docsUrl": "https://www.kimi.ai/code/docs/en/kimi-code/models.html",
+    "keyEnv": [
+      "KIMI_API_KEY"
+    ],
+    "icon": "/integrations/providers/kimi-code-plan-global.svg",
+    "logoSource": "https://models.dev/logos/kimi-code-plan-global.svg",
+    "models": [
+      {
+        "id": "k3.1-pro",
+        "name": "Kimi K3.1 Pro"
+      }
+    ]
+  },
+  {
+    "id": "kimi-code-plan-cn",
+    "name": "Kimi For Coding (kimi.com)",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.kimi.com/coding/v1",
+    "docsUrl": "https://www.kimi.com/code/docs/en/kimi-code/models.html",
+    "keyEnv": [
+      "KIMI_API_KEY"
+    ],
+    "icon": "/integrations/providers/kimi-code-plan-cn.svg",
+    "logoSource": "https://models.dev/logos/kimi-code-plan-cn.svg",
+    "models": [
+      {
+        "id": "k3.1-pro",
+        "name": "Kimi K3.1 Pro"
+      }
+    ]
+  },
+  {
+    "id": "klokintegration",
+    "name": "klokintegration.se",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api-gw.klok.ipaas.se/proxy/kloker-key/v1",
+    "docsUrl": "https://klokintegration.se/docs/ai-api",
+    "keyEnv": [
+      "KLOKINTEGRATION_API_KEY"
+    ],
+    "icon": "/integrations/providers/klokintegration.svg",
+    "logoSource": "https://models.dev/logos/klokintegration.svg",
+    "models": [
+      {
+        "id": "Kloker-Integration-Architect",
+        "name": "Kloker Integration Architect"
+      }
+    ]
+  },
+  {
+    "id": "kosmik",
+    "name": "Kosmik Compute",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.koscompute.com/v1",
+    "docsUrl": "https://api.koscompute.com/docs/",
+    "keyEnv": [
+      "KOSMIK_API_KEY"
+    ],
+    "icon": "/integrations/providers/kosmik.svg",
+    "logoSource": "https://models.dev/logos/kosmik.svg",
+    "models": [
+      {
+        "id": "qwen/qwen3.8-27b",
+        "name": "Qwen3.8 27B"
+      }
+    ]
+  },
+  {
+    "id": "kuae-cloud-coding-plan",
+    "name": "KUAE Cloud Coding Plan",
+    "protocol": "chat-completions",
+    "baseUrl": "https://coding-plan-endpoint.kuaecloud.net/v1",
+    "docsUrl": "https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/coding_plan/",
+    "keyEnv": [
+      "KUAE_API_KEY"
+    ],
+    "icon": "/integrations/providers/kuae-cloud-coding-plan.svg",
+    "logoSource": "https://models.dev/logos/kuae-cloud-coding-plan.svg",
+    "models": [
+      {
+        "id": "GLM-4.7",
+        "name": "GLM-4.7"
+      }
+    ]
+  },
+  {
+    "id": "lilac",
+    "name": "Lilac",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.getlilac.com/v1",
+    "docsUrl": "https://docs.getlilac.com/inference/models",
+    "keyEnv": [
+      "LILAC_API_KEY"
+    ],
+    "icon": "/integrations/providers/lilac.svg",
+    "logoSource": "https://models.dev/logos/lilac.svg",
+    "models": [
+      {
+        "id": "zai-org/glm-5.2",
+        "name": "GLM 5.2"
+      }
+    ]
+  },
+  {
+    "id": "liquid",
+    "name": "Liquid Inference",
+    "protocol": "chat-completions",
+    "baseUrl": "https://router.inference.ai.exchange/v1",
+    "docsUrl": "https://inference.ai.exchange/docs",
+    "keyEnv": [
+      "LIQUID_API_KEY"
+    ],
+    "icon": "/integrations/providers/liquid.svg",
+    "logoSource": "https://models.dev/logos/liquid.svg",
+    "models": [
+      {
+        "id": "liquid.auto",
+        "name": "Liquid Auto"
+      }
+    ]
+  },
+  {
+    "id": "llmgateway-providers",
+    "name": "LLM Gateway",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.llmgateway.io/v1",
+    "docsUrl": "https://llmgateway.io/docs",
+    "keyEnv": [
+      "LLMGATEWAY_API_KEY"
+    ],
+    "icon": "/integrations/providers/llmgateway-providers.svg",
+    "logoSource": "https://models.dev/logos/llmgateway-providers.svg",
+    "models": [
+      {
+        "id": "azure/gpt-5.4",
+        "name": "GPT-5.4 (Azure)"
+      }
+    ]
+  },
+  {
+    "id": "llmtech",
+    "name": "LLM Tech",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.llmtech.eu/v1",
+    "docsUrl": "https://llmtech.eu/models/qwen3.8-27b",
+    "keyEnv": [
+      "LLMTECH_API_KEY"
+    ],
+    "icon": "/integrations/providers/llmtech.svg",
+    "logoSource": "https://models.dev/logos/llmtech.svg",
+    "models": [
+      {
+        "id": "nvidia/Qwen3.8-27B-NVFP4",
+        "name": "Qwen3.8 27B"
+      }
+    ]
+  },
+  {
+    "id": "llmtr",
+    "name": "LLMTR",
+    "protocol": "chat-completions",
+    "baseUrl": "https://llmtr.com/v1",
+    "docsUrl": "https://llmtr.com/docs",
+    "keyEnv": [
+      "LLMTR_API_KEY"
+    ],
+    "icon": "/integrations/providers/llmtr.svg",
+    "logoSource": "https://models.dev/logos/llmtr.svg",
+    "models": [
+      {
+        "id": "trendyol-asure-12b",
+        "name": "Trendyol Asure 12B"
+      }
+    ]
+  },
+  {
+    "id": "lmstudio",
+    "name": "LM Studio (local)",
+    "protocol": "chat-completions",
+    "baseUrl": "http://localhost:1234/v1",
+    "docsUrl": "https://lmstudio.ai/models",
+    "keyEnv": [],
+    "icon": "/integrations/providers/lmstudio.svg",
+    "logoSource": "https://models.dev/logos/lmstudio.svg",
+    "models": [
+      {
+        "id": "qwen/qwen3-coder-30b",
+        "name": "Qwen3 Coder 30B"
+      }
+    ]
+  },
+  {
+    "id": "longcat",
+    "name": "LongCat",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.longcat.chat/openai",
+    "docsUrl": "https://longcat.chat/platform/docs/",
+    "keyEnv": [
+      "LONGCAT_API_KEY"
+    ],
+    "icon": "/integrations/providers/longcat.svg",
+    "logoSource": "https://models.dev/logos/longcat.svg",
+    "models": [
+      {
+        "id": "LongCat-2.5-Preview",
+        "name": "LongCat-2.5-Preview"
+      }
+    ]
+  },
+  {
+    "id": "lowrouter",
+    "name": "LowRouter",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.lowrouter.ai/v1",
+    "docsUrl": "https://lowrouter.ai/docs/models/available",
+    "keyEnv": [
+      "LOWROUTER_API_KEY"
+    ],
+    "icon": "/integrations/providers/lowrouter.svg",
+    "logoSource": "https://models.dev/logos/lowrouter.svg",
+    "models": [
+      {
+        "id": "auto/mistralai/mistral-medium-3.5",
+        "name": "Mistral Medium 3.5"
+      }
+    ]
+  },
+  {
+    "id": "lucidquery",
+    "name": "LucidQuery",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.lucidquery.com/v1",
+    "docsUrl": "https://lucidquery.com/docs",
+    "keyEnv": [
+      "LUCIDQUERY_API_KEY"
+    ],
+    "icon": "/integrations/providers/lucidquery.svg",
+    "logoSource": "https://models.dev/logos/lucidquery.svg",
+    "models": [
+      {
+        "id": "lucidquery-agi-01-frontier",
+        "name": "AGI-01 Frontier"
+      }
+    ]
+  },
+  {
+    "id": "lynkr",
+    "name": "Lynkr",
+    "protocol": "chat-completions",
+    "baseUrl": "http://127.0.0.1:8081/v1",
+    "docsUrl": "https://github.com/Fast-Editor/Lynkr",
+    "keyEnv": [
+      "LYNKR_API_KEY"
+    ],
+    "icon": "/integrations/providers/lynkr.svg",
+    "logoSource": "https://models.dev/logos/lynkr.svg",
+    "models": [
+      {
+        "id": "lynkr-auto",
+        "name": "Lynkr Auto (complexity routing)"
+      }
+    ]
+  },
+  {
+    "id": "meganova",
+    "name": "Meganova",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.meganova.ai/v1",
+    "docsUrl": "https://docs.meganova.ai",
+    "keyEnv": [
+      "MEGANOVA_API_KEY"
+    ],
+    "icon": "/integrations/providers/meganova.svg",
+    "logoSource": "https://models.dev/logos/meganova.svg",
+    "models": [
+      {
+        "id": "meta-llama/Llama-3.3-70B-Instruct",
+        "name": "Llama 3.3 70B Instruct"
+      }
+    ]
+  },
+  {
+    "id": "melious",
+    "name": "Melious",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.melious.ai/v1",
+    "docsUrl": "https://melious.ai/docs/reference/models",
+    "keyEnv": [
+      "MELIOUS_API_KEY"
+    ],
+    "icon": "/integrations/providers/melious.svg",
+    "logoSource": "https://models.dev/logos/melious.svg",
+    "models": [
+      {
+        "id": "kimi-k3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "merge-gateway",
+    "name": "Merge Gateway",
+    "protocol": "compatible-endpoint",
+    "baseUrl": "",
+    "docsUrl": "https://docs.merge.dev/merge-gateway",
+    "keyEnv": [
+      "MERGE_GATEWAY_API_KEY"
+    ],
+    "icon": "/integrations/providers/merge-gateway.svg",
+    "logoSource": "https://models.dev/logos/merge-gateway.svg",
+    "models": [
+      {
+        "id": "writer/palmyra-x5",
+        "name": "Palmyra X5"
+      }
+    ]
+  },
+  {
+    "id": "meta",
+    "name": "Meta",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.meta.ai/v1",
+    "docsUrl": "https://dev.meta.ai/docs",
+    "keyEnv": [
+      "META_MODEL_API_KEY"
+    ],
+    "icon": "/integrations/providers/meta.svg",
+    "logoSource": "https://models.dev/logos/meta.svg",
+    "models": [
+      {
+        "id": "muse-spark-1.2",
+        "name": "Muse Spark 1.2"
+      }
+    ]
+  },
+  {
+    "id": "minimax-cn",
+    "name": "MiniMax (minimax.cn)",
+    "protocol": "messages",
+    "baseUrl": "https://api.minimax.cn/anthropic/v1",
+    "docsUrl": "https://platform.minimaxi.com/docs/guides/quickstart",
+    "keyEnv": [
+      "MINIMAX_API_KEY"
+    ],
+    "icon": "/integrations/providers/minimax-cn.svg",
+    "logoSource": "https://models.dev/logos/minimax-cn.svg",
+    "models": [
+      {
+        "id": "MiniMax-M2.7",
+        "name": "MiniMax-M2.7"
+      }
+    ]
+  },
+  {
+    "id": "minimax",
+    "name": "MiniMax (minimax.io)",
+    "protocol": "messages",
+    "baseUrl": "https://api.minimax.io/anthropic/v1",
+    "docsUrl": "https://platform.minimax.io/docs/guides/quickstart",
+    "keyEnv": [
+      "MINIMAX_API_KEY"
+    ],
+    "icon": "/integrations/providers/minimax.svg",
+    "logoSource": "https://models.dev/logos/minimax.svg",
+    "models": [
+      {
+        "id": "MiniMax-M2.7",
+        "name": "MiniMax-M2.7"
+      }
+    ]
+  },
+  {
+    "id": "minimax-cn-coding-plan",
+    "name": "MiniMax Token Plan (minimax.cn)",
+    "protocol": "messages",
+    "baseUrl": "https://api.minimax.cn/anthropic/v1",
+    "docsUrl": "https://platform.minimaxi.com/docs/token-plan/intro",
+    "keyEnv": [
+      "MINIMAX_API_KEY"
+    ],
+    "icon": "/integrations/providers/minimax-cn-coding-plan.svg",
+    "logoSource": "https://models.dev/logos/minimax-cn-coding-plan.svg",
+    "models": [
+      {
+        "id": "MiniMax-M2.7",
+        "name": "MiniMax-M2.7"
+      }
+    ]
+  },
+  {
+    "id": "minimax-coding-plan",
+    "name": "MiniMax Token Plan (minimax.io)",
+    "protocol": "messages",
+    "baseUrl": "https://api.minimax.io/anthropic/v1",
+    "docsUrl": "https://platform.minimax.io/docs/token-plan/intro",
+    "keyEnv": [
+      "MINIMAX_API_KEY"
+    ],
+    "icon": "/integrations/providers/minimax-coding-plan.svg",
+    "logoSource": "https://models.dev/logos/minimax-coding-plan.svg",
+    "models": [
+      {
+        "id": "MiniMax-M2.7",
+        "name": "MiniMax-M2.7"
+      }
+    ]
+  },
+  {
+    "id": "mistral",
+    "name": "Mistral",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.mistral.ai/v1",
+    "docsUrl": "https://docs.mistral.ai/getting-started/models/",
+    "keyEnv": [
+      "MISTRAL_API_KEY"
+    ],
+    "icon": "/integrations/providers/mistral.svg",
+    "logoSource": "https://models.dev/logos/mistral.svg",
+    "models": [
+      {
+        "id": "voxtral-mini-latest",
+        "name": "Voxtral Mini (latest)"
+      }
+    ]
+  },
+  {
+    "id": "mixlayer",
+    "name": "Mixlayer",
+    "protocol": "chat-completions",
+    "baseUrl": "https://models.mixlayer.ai/v1",
+    "docsUrl": "https://docs.mixlayer.com",
+    "keyEnv": [
+      "MIXLAYER_API_KEY"
+    ],
+    "icon": "/integrations/providers/mixlayer.svg",
+    "logoSource": "https://models.dev/logos/mixlayer.svg",
+    "models": [
+      {
+        "id": "qwen/qwen3.5-35b-a3b",
+        "name": "Qwen3.5 35B A3B"
+      }
+    ]
+  },
+  {
+    "id": "moark",
+    "name": "Moark",
+    "protocol": "chat-completions",
+    "baseUrl": "https://moark.com/v1",
+    "docsUrl": "https://moark.com/docs/openapi/v1#tag/%E6%96%87%E6%9C%AC%E7%94%9F%E6%88%90",
+    "keyEnv": [
+      "MOARK_API_KEY"
+    ],
+    "icon": "/integrations/providers/moark.svg",
+    "logoSource": "https://models.dev/logos/moark.svg",
+    "models": [
+      {
+        "id": "kimi-k3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "modal",
+    "name": "Modal",
+    "protocol": "chat-completions",
+    "baseUrl": "https://inference.us-west.modal.direct/v1",
+    "docsUrl": "https://modal.com/docs/guide/endpoints",
+    "keyEnv": [
+      "MODAL_PROXY_TOKEN"
+    ],
+    "icon": "/integrations/providers/modal.svg",
+    "logoSource": "https://models.dev/logos/modal.svg",
+    "models": [
+      {
+        "id": "zai-org/GLM-5.3-Flash",
+        "name": "GLM 5.3 Flash"
+      }
+    ]
+  },
+  {
+    "id": "model-oracle-ai",
+    "name": "Model Oracle AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.modeloracle.com/api/v1",
+    "docsUrl": "https://modeloracle.com/setup/",
+    "keyEnv": [
+      "MODEL_ORACLE_API_KEY"
+    ],
+    "icon": "/integrations/providers/model-oracle-ai.svg",
+    "logoSource": "https://models.dev/logos/model-oracle-ai.svg",
+    "models": [
+      {
+        "id": "gpt-5.4",
+        "name": "GPT-5.4"
+      }
+    ]
+  },
+  {
+    "id": "modelis",
+    "name": "Modelis",
+    "protocol": "chat-completions",
+    "baseUrl": "https://modelishub.com/v1",
+    "docsUrl": "https://modelishub.com/pricing",
+    "keyEnv": [
+      "MODELIS_API_KEY"
+    ],
+    "icon": "/integrations/providers/modelis.svg",
+    "logoSource": "https://models.dev/logos/modelis.svg",
+    "models": [
+      {
+        "id": "claude-sonnet-4-6",
+        "name": "Claude Sonnet 4.6"
+      }
+    ]
+  },
+  {
+    "id": "modelscope",
+    "name": "ModelScope",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api-inference.modelscope.cn/v1",
+    "docsUrl": "https://modelscope.cn/docs/model-service/API-Inference/intro",
+    "keyEnv": [
+      "MODELSCOPE_API_KEY"
+    ],
+    "icon": "/integrations/providers/modelscope.svg",
+    "logoSource": "https://models.dev/logos/modelscope.svg",
+    "models": [
+      {
+        "id": "ZhipuAI/GLM-4.6",
+        "name": "GLM-4.6"
+      }
+    ]
+  },
+  {
+    "id": "modular",
+    "name": "Modular",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.modular.com/v1",
+    "docsUrl": "https://docs.modular.com/models",
+    "keyEnv": [
+      "MODULAR_API_KEY"
+    ],
+    "icon": "/integrations/providers/modular.svg",
+    "logoSource": "https://models.dev/logos/modular.svg",
+    "models": [
+      {
+        "id": "minimax/minimax-m3",
+        "name": "MiniMax-M3"
+      }
+    ]
+  },
+  {
+    "id": "moonshotai",
+    "name": "Moonshot AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.moonshot.ai/v1",
+    "docsUrl": "https://platform.moonshot.ai/docs/api/chat",
+    "keyEnv": [
+      "MOONSHOT_API_KEY"
+    ],
+    "icon": "/integrations/providers/moonshotai.svg",
+    "logoSource": "https://models.dev/logos/moonshotai.svg",
+    "models": [
+      {
+        "id": "kimi-k3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "moonshotai-cn",
+    "name": "Moonshot AI (China)",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.moonshot.cn/v1",
+    "docsUrl": "https://platform.moonshot.cn/docs/api/chat",
+    "keyEnv": [
+      "MOONSHOT_API_KEY"
+    ],
+    "icon": "/integrations/providers/moonshotai-cn.svg",
+    "logoSource": "https://models.dev/logos/moonshotai-cn.svg",
+    "models": [
+      {
+        "id": "kimi-k3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "morph",
+    "name": "Morph",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.morphllm.com/v1",
+    "docsUrl": "https://docs.morphllm.com/api-reference/introduction",
+    "keyEnv": [
+      "MORPH_API_KEY"
+    ],
+    "icon": "/integrations/providers/morph.svg",
+    "logoSource": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/morph.svg",
+    "models": [
+      {
+        "id": "morph-kimik3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "munito",
+    "name": "Munito AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.munito.ai/inference/v1",
+    "docsUrl": "https://docs.munito.ai/models",
+    "keyEnv": [
+      "MUNITO_API_KEY"
+    ],
+    "icon": "/integrations/providers/munito.svg",
+    "logoSource": "https://models.dev/logos/munito.svg",
+    "models": [
+      {
+        "id": "zai-org/glm-5.3-flash",
+        "name": "GLM-5.3-Flash"
+      }
+    ]
+  },
+  {
+    "id": "munito-eu",
+    "name": "Munito AI (EU)",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.eu.munito.ai/inference/v1",
+    "docsUrl": "https://docs.munito.ai/regions",
+    "keyEnv": [
+      "MUNITO_API_KEY"
+    ],
+    "icon": "/integrations/providers/munito-eu.svg",
+    "logoSource": "https://models.dev/logos/munito-eu.svg",
+    "models": [
+      {
+        "id": "zai-org/glm-5.3-flash",
+        "name": "GLM-5.3-Flash"
+      }
+    ]
+  },
+  {
+    "id": "nan",
+    "name": "NaN",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.nan.builders/v1",
+    "docsUrl": "https://nan.builders/docs/models",
+    "keyEnv": [
+      "NAN_API_KEY"
+    ],
+    "icon": "/integrations/providers/nan.svg",
+    "logoSource": "https://models.dev/logos/nan.svg",
+    "models": [
+      {
+        "id": "gemma4",
+        "name": "Gemma 4 26B A4B IT"
+      }
+    ]
+  },
+  {
+    "id": "nano-gpt",
+    "name": "NanoGPT",
+    "protocol": "chat-completions",
+    "baseUrl": "https://nano-gpt.com/api/v1",
+    "docsUrl": "https://docs.nano-gpt.com",
+    "keyEnv": [
+      "NANO_GPT_API_KEY"
+    ],
+    "icon": "/integrations/providers/nano-gpt.svg",
+    "logoSource": "https://models.dev/logos/nano-gpt.svg",
+    "models": [
+      {
+        "id": "gemini-2.5-flash-lite-preview-06-17",
+        "name": "Gemini 2.5 Flash Lite Preview"
+      }
+    ]
+  },
+  {
+    "id": "nearai",
+    "name": "NEAR AI Cloud",
+    "protocol": "chat-completions",
+    "baseUrl": "https://cloud-api.near.ai/v1",
+    "docsUrl": "https://docs.near.ai/",
+    "keyEnv": [
+      "NEARAI_API_KEY"
+    ],
+    "icon": "/integrations/providers/nearai.svg",
+    "logoSource": "https://models.dev/logos/nearai.svg",
+    "models": [
+      {
+        "id": "x-ai/grok-4.7",
+        "name": "Grok 4.7"
+      }
+    ]
+  },
+  {
+    "id": "nebius",
+    "name": "Nebius Token Factory",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.tokenfactory.nebius.com/v1",
+    "docsUrl": "https://docs.tokenfactory.nebius.com/",
+    "keyEnv": [
+      "NEBIUS_API_KEY"
+    ],
+    "icon": "/integrations/providers/nebius.svg",
+    "logoSource": "https://models.dev/logos/nebius.svg",
+    "models": [
+      {
+        "id": "zai-org/GLM-5.2",
+        "name": "GLM-5.2"
+      }
+    ]
+  },
+  {
+    "id": "neon",
+    "name": "Neon",
+    "protocol": "chat-completions",
+    "baseUrl": "",
+    "docsUrl": "https://neon.com/docs",
+    "keyEnv": [
+      "NEON_AI_GATEWAY_BASE_URL",
+      "NEON_AI_GATEWAY_TOKEN"
+    ],
+    "icon": "/integrations/providers/neon.svg",
+    "logoSource": "https://models.dev/logos/neon.svg",
+    "models": [
+      {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "neosmith",
+    "name": "NeoSmith",
+    "protocol": "chat-completions",
+    "baseUrl": "https://router.neosmith.ai/v1",
+    "docsUrl": "https://neosmith.ai/docs",
+    "keyEnv": [
+      "NEOSMITH_API_KEY"
+    ],
+    "icon": "/integrations/providers/neosmith.svg",
+    "logoSource": "https://models.dev/logos/neosmith.svg",
+    "models": [
+      {
+        "id": "neosmith.neolite",
+        "name": "NeoSmith NeoLite"
+      }
+    ]
+  },
+  {
+    "id": "neuralwatt",
+    "name": "Neuralwatt",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.neuralwatt.com/v1",
+    "docsUrl": "https://portal.neuralwatt.com/docs",
+    "keyEnv": [
+      "NEURALWATT_API_KEY"
+    ],
+    "icon": "/integrations/providers/neuralwatt.svg",
+    "logoSource": "https://models.dev/logos/neuralwatt.svg",
+    "models": [
+      {
+        "id": "kimi-k3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "nova",
+    "name": "Nova",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.nova.amazon.com/v1",
+    "docsUrl": "https://nova.amazon.com/dev/documentation",
+    "keyEnv": [
+      "NOVA_API_KEY"
+    ],
+    "icon": "/integrations/providers/nova.svg",
+    "logoSource": "https://models.dev/logos/nova.svg",
+    "models": [
+      {
+        "id": "nova-2-lite-v1",
+        "name": "Nova 2 Lite"
+      }
+    ]
+  },
+  {
+    "id": "novita-ai",
+    "name": "Novita AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.novita.ai/openai",
+    "docsUrl": "https://novita.ai/docs/guides/introduction",
+    "keyEnv": [
+      "NOVITA_API_KEY"
+    ],
+    "icon": "/integrations/providers/novita-ai.svg",
+    "logoSource": "https://models.dev/logos/novita-ai.svg",
+    "models": [
+      {
+        "id": "meta-llama/llama-3.3-70b-instruct",
+        "name": "Llama-3.3-70B-Instruct"
+      }
+    ]
+  },
+  {
+    "id": "nvidia",
+    "name": "Nvidia",
+    "protocol": "chat-completions",
+    "baseUrl": "https://integrate.api.nvidia.com/v1",
+    "docsUrl": "https://docs.api.nvidia.com/nim/",
+    "keyEnv": [
+      "NVIDIA_API_KEY"
+    ],
+    "icon": "/integrations/providers/nvidia.svg",
+    "logoSource": "https://models.dev/logos/nvidia.svg",
+    "models": [
+      {
+        "id": "stepfun-ai/step-5-preview",
+        "name": "Step 5 Preview"
+      }
+    ]
+  },
+  {
+    "id": "oci",
+    "name": "OCI Generative AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://inference.generativeai.us-chicago-1.oci.oraclecloud.com/openai/v1",
+    "docsUrl": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/pretrained-models.htm",
+    "keyEnv": [
+      "OCI_GENAI_API_KEY"
+    ],
+    "icon": "/integrations/providers/oci.svg",
+    "logoSource": "https://models.dev/logos/oci.svg",
+    "models": [
+      {
+        "id": "meta.llama-3.3-70b-instruct",
+        "name": "Llama-3.3-70B-Instruct"
+      }
+    ]
+  },
+  {
+    "id": "ofox",
+    "name": "Ofox",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.ofox.ai/v1",
+    "docsUrl": "https://ofox.ai/docs",
+    "keyEnv": [
+      "OFOX_API_KEY"
+    ],
+    "icon": "/integrations/providers/ofox.svg",
+    "logoSource": "https://models.dev/logos/ofox.svg",
+    "models": [
+      {
+        "id": "x-ai/grok-4.7",
+        "name": "Grok 4.7"
+      }
+    ]
+  },
+  {
+    "id": "ollama",
+    "name": "Ollama (local)",
+    "protocol": "chat-completions",
+    "baseUrl": "http://localhost:11434/v1",
+    "docsUrl": "https://docs.ollama.com/api/openai-compatibility",
+    "keyEnv": [],
+    "icon": "/integrations/providers/ollama.svg",
+    "logoSource": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/ollama.svg",
+    "models": []
+  },
+  {
+    "id": "ollama-cloud",
+    "name": "Ollama Cloud",
+    "protocol": "chat-completions",
+    "baseUrl": "https://ollama.com/v1",
+    "docsUrl": "https://docs.ollama.com/cloud",
+    "keyEnv": [
+      "OLLAMA_API_KEY"
+    ],
+    "icon": "/integrations/providers/ollama-cloud.svg",
+    "logoSource": "https://models.dev/logos/ollama-cloud.svg",
+    "models": [
+      {
+        "id": "kimi-k3",
+        "name": "kimi-k3"
+      }
+    ]
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.openai.com/v1",
+    "docsUrl": "https://platform.openai.com/docs/models",
+    "keyEnv": [
+      "OPENAI_API_KEY"
+    ],
+    "icon": "/integrations/providers/openai.svg",
+    "logoSource": "https://models.dev/logos/openai.svg",
+    "models": [
+      {
+        "id": "gpt-5.2-pro",
+        "name": "GPT-5.2 Pro"
+      }
+    ]
+  },
+  {
+    "id": "opencode",
+    "name": "OpenCode",
+    "protocol": "opencode",
+    "baseUrl": "https://opencode.ai/inference/openai/v1",
+    "docsUrl": "https://opencode.ai/v2/docs/console/models/",
+    "keyEnv": [
+      "OPENCODE_API_KEY"
+    ],
+    "icon": "/integrations/providers/opencode.svg",
+    "logoSource": "https://models.dev/logos/opencode.svg",
+    "models": [
+      {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "opencode-go",
+    "name": "OpenCode Go",
+    "protocol": "chat-completions",
+    "baseUrl": "https://opencode.ai/inference/go/openai/v1",
+    "docsUrl": "https://opencode.ai/v2/docs/console/go/",
+    "keyEnv": [
+      "OPENCODE_API_KEY"
+    ],
+    "icon": "/integrations/providers/opencode-go.svg",
+    "logoSource": "https://models.dev/logos/opencode-go.svg",
+    "models": [
+      {
+        "id": "kimi-k3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "openreason",
+    "name": "OpenReason",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.openreason.app/v1",
+    "docsUrl": "https://openreason.app/docs",
+    "keyEnv": [
+      "OPENREASON_API_KEY"
+    ],
+    "icon": "/integrations/providers/openreason.svg",
+    "logoSource": "https://models.dev/logos/openreason.svg",
+    "models": [
+      {
+        "id": "deepseek-ai/deepseek-v4-flash-0731",
+        "name": "DeepSeek V4 Flash 0731"
+      }
+    ]
+  },
+  {
+    "id": "openrouter",
+    "name": "OpenRouter",
+    "protocol": "chat-completions",
+    "baseUrl": "https://openrouter.ai/api/v1",
+    "docsUrl": "https://openrouter.ai/models",
+    "keyEnv": [
+      "OPENROUTER_API_KEY"
+    ],
+    "icon": "/integrations/providers/openrouter.svg",
+    "logoSource": "https://models.dev/logos/openrouter.svg",
+    "models": [
+      {
+        "id": "xiaomi/mimo-v2.5",
+        "name": "MiMo-V2.5"
+      }
+    ]
+  },
+  {
+    "id": "opper",
+    "name": "Opper",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.opper.ai/v3/compat",
+    "docsUrl": "https://opper.ai/models",
+    "keyEnv": [
+      "OPPER_API_KEY"
+    ],
+    "icon": "/integrations/providers/opper.svg",
+    "logoSource": "https://models.dev/logos/opper.svg",
+    "models": [
+      {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "orcarouter",
+    "name": "OrcaRouter",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.orcarouter.ai/v1",
+    "docsUrl": "https://docs.orcarouter.ai",
+    "keyEnv": [
+      "ORCAROUTER_API_KEY"
+    ],
+    "icon": "/integrations/providers/orcarouter.svg",
+    "logoSource": "https://models.dev/logos/orcarouter.svg",
+    "models": [
+      {
+        "id": "grok/grok-4.6",
+        "name": "Grok 4.6"
+      }
+    ]
+  },
+  {
+    "id": "ovhcloud",
+    "name": "OVHcloud AI Endpoints",
+    "protocol": "chat-completions",
+    "baseUrl": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+    "docsUrl": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog//",
+    "keyEnv": [
+      "OVHCLOUD_API_KEY"
+    ],
+    "icon": "/integrations/providers/ovhcloud.svg",
+    "logoSource": "https://models.dev/logos/ovhcloud.svg",
+    "models": [
+      {
+        "id": "qwen2.5-vl-72b-instruct",
+        "name": "Qwen2.5-VL-72B-Instruct"
+      }
+    ]
+  },
+  {
+    "id": "pareto",
+    "name": "Pareto Inference",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.paretoinference.com/v1",
+    "docsUrl": "https://docs.paretoinference.com/",
+    "keyEnv": [
+      "PARETO_API_KEY"
+    ],
+    "icon": "/integrations/providers/pareto.svg",
+    "logoSource": "https://models.dev/logos/pareto.svg",
+    "models": [
+      {
+        "id": "z-ai/glm-5.3-flash",
+        "name": "GLM-5.3-Flash"
+      }
+    ]
+  },
+  {
+    "id": "pendra",
+    "name": "Pendra",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.pendra.ai/api/v1",
+    "docsUrl": "https://pendra.ai/docs/integrations/opencode",
+    "keyEnv": [
+      "PENDRA_API_KEY"
+    ],
+    "icon": "/integrations/providers/pendra.svg",
+    "logoSource": "https://models.dev/logos/pendra.svg",
+    "models": [
+      {
+        "id": "gpt-oss:120b",
+        "name": "GPT OSS 120B"
+      }
+    ]
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.perplexity.ai",
+    "docsUrl": "https://docs.perplexity.ai",
+    "keyEnv": [
+      "PERPLEXITY_API_KEY"
+    ],
+    "icon": "/integrations/providers/perplexity.svg",
+    "logoSource": "https://models.dev/logos/perplexity.svg",
+    "models": [
+      {
+        "id": "sonar-reasoning-pro",
+        "name": "Sonar Reasoning Pro"
+      }
+    ]
+  },
+  {
+    "id": "perplexity-agent",
+    "name": "Perplexity Agent",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.perplexity.ai/v1",
+    "docsUrl": "https://docs.perplexity.ai/docs/agent-api/models",
+    "keyEnv": [
+      "PERPLEXITY_API_KEY"
+    ],
+    "icon": "/integrations/providers/perplexity-agent.svg",
+    "logoSource": "https://models.dev/logos/perplexity-agent.svg",
+    "models": [
+      {
+        "id": "perplexity/kimi-k3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "pioneer",
+    "name": "Pioneer",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.fastino.ai/v1",
+    "docsUrl": "https://agent.pioneer.ai/llms.txt",
+    "keyEnv": [
+      "PIONEER_API_KEY"
+    ],
+    "icon": "/integrations/providers/pioneer.svg",
+    "logoSource": "https://models.dev/logos/pioneer.svg",
+    "models": [
+      {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "poe",
+    "name": "Poe",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.poe.com/v1",
+    "docsUrl": "https://creator.poe.com/docs/external-applications/openai-compatible-api",
+    "keyEnv": [
+      "POE_API_KEY"
+    ],
+    "icon": "/integrations/providers/poe.svg",
+    "logoSource": "https://models.dev/logos/poe.svg",
+    "models": [
+      {
+        "id": "trytako/tako",
+        "name": "Tako"
+      }
+    ]
+  },
+  {
+    "id": "poolside",
+    "name": "Poolside",
+    "protocol": "chat-completions",
+    "baseUrl": "https://inference.poolside.ai/v1",
+    "docsUrl": "https://platform.poolside.ai",
+    "keyEnv": [
+      "POOLSIDE_API_KEY"
+    ],
+    "icon": "/integrations/providers/poolside.svg",
+    "logoSource": "https://models.dev/logos/poolside.svg",
+    "models": [
+      {
+        "id": "poolside/laguna-s-2.1",
+        "name": "Laguna S 2.1"
+      }
+    ]
+  },
+  {
+    "id": "prime",
+    "name": "Prime Inference",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.pinference.ai/api/v1",
+    "docsUrl": "https://docs.primeintellect.ai/inference/overview",
+    "keyEnv": [
+      "PRIME_API_KEY"
+    ],
+    "icon": "/integrations/providers/prime.svg",
+    "logoSource": "https://models.dev/logos/prime.svg",
+    "models": [
+      {
+        "id": "x-ai/grok-4.7",
+        "name": "Grok 4.7"
+      }
+    ]
+  },
+  {
+    "id": "privatemode-ai",
+    "name": "Privatemode AI",
+    "protocol": "chat-completions",
+    "baseUrl": "http://localhost:8080/v1",
+    "docsUrl": "https://docs.privatemode.ai/api/overview",
+    "keyEnv": [
+      "PRIVATEMODE_API_KEY"
+    ],
+    "icon": "/integrations/providers/privatemode-ai.svg",
+    "logoSource": "https://models.dev/logos/privatemode-ai.svg",
+    "models": [
+      {
+        "id": "glm-5.3",
+        "name": "GLM-5.3"
+      }
+    ]
+  },
+  {
+    "id": "qihang-ai",
+    "name": "QiHang",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.qhaigc.net/v1",
+    "docsUrl": "https://www.qhaigc.net/docs",
+    "keyEnv": [
+      "QIHANG_API_KEY"
+    ],
+    "icon": "/integrations/providers/qihang-ai.svg",
+    "logoSource": "https://models.dev/logos/qihang-ai.svg",
+    "models": [
+      {
+        "id": "gpt-5.2-codex",
+        "name": "GPT-5.2 Codex"
+      }
+    ]
+  },
+  {
+    "id": "qiniu-ai",
+    "name": "Qiniu",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.qnaigc.com/v1",
+    "docsUrl": "https://developer.qiniu.com/aitokenapi",
+    "keyEnv": [
+      "QINIU_API_KEY"
+    ],
+    "icon": "/integrations/providers/qiniu-ai.svg",
+    "logoSource": "https://models.dev/logos/qiniu-ai.svg",
+    "models": [
+      {
+        "id": "doubao-seed-2.0-lite",
+        "name": "Doubao Seed 2.0 Lite"
+      }
+    ]
+  },
+  {
+    "id": "qvac",
+    "name": "QVAC",
+    "protocol": "compatible-endpoint",
+    "baseUrl": "",
+    "docsUrl": "https://www.npmjs.com/package/@qvac/ai-sdk-provider",
+    "keyEnv": [
+      "QVAC_API_KEY"
+    ],
+    "icon": "/integrations/providers/qvac.svg",
+    "logoSource": "https://models.dev/logos/qvac.svg",
+    "models": [
+      {
+        "id": "qwen3.6-35b-a3b",
+        "name": "Qwen3.6 35B-A3B"
+      }
+    ]
+  },
+  {
+    "id": "reflection",
+    "name": "Reflection",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.reflection.ai/openai/v1",
+    "docsUrl": "https://developers.reflection.ai/models",
+    "keyEnv": [
+      "REFLECTION_API_KEY"
+    ],
+    "icon": "/integrations/providers/reflection.svg",
+    "logoSource": "https://models.dev/logos/reflection.svg",
+    "models": [
+      {
+        "id": "Beam-1.0-501B-A23B",
+        "name": "Beam 1.0 501B A23B"
+      }
+    ]
+  },
+  {
+    "id": "regolo-ai",
+    "name": "Regolo AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.regolo.ai/v1",
+    "docsUrl": "https://docs.regolo.ai/",
+    "keyEnv": [
+      "REGOLO_API_KEY"
+    ],
+    "icon": "/integrations/providers/regolo-ai.svg",
+    "logoSource": "https://models.dev/logos/regolo-ai.svg",
+    "models": [
+      {
+        "id": "qwen3-embedding-8b",
+        "name": "Qwen3-Embedding-8B"
+      }
+    ]
+  },
+  {
+    "id": "requesty",
+    "name": "Requesty",
+    "protocol": "chat-completions",
+    "baseUrl": "https://router.requesty.ai/v1",
+    "docsUrl": "https://requesty.ai/solution/llm-routing/models",
+    "keyEnv": [
+      "REQUESTY_API_KEY"
+    ],
+    "icon": "/integrations/providers/requesty.svg",
+    "logoSource": "https://docs.requesty.ai/logo/light.svg",
+    "models": [
+      {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "routing-run",
+    "name": "routing.run",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.routing.run/v1",
+    "docsUrl": "https://docs.routing.run/api-reference/models",
+    "keyEnv": [
+      "ROUTING_RUN_API_KEY"
+    ],
+    "icon": "/integrations/providers/routing-run.svg",
+    "logoSource": "https://models.dev/logos/routing-run.svg",
+    "models": [
+      {
+        "id": "kimi-k2.7-code",
+        "name": "Kimi K2.7 Code"
+      }
+    ]
+  },
+  {
+    "id": "runinfra",
+    "name": "RunInfra",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.runinfra.ai/v1",
+    "docsUrl": "https://runinfra.ai/docs",
+    "keyEnv": [
+      "RUNINFRA_GATEWAY_KEY"
+    ],
+    "icon": "/integrations/providers/runinfra.svg",
+    "logoSource": "https://models.dev/logos/runinfra.svg",
+    "models": [
+      {
+        "id": "Inferact/Qwen3.8-2.4T-A95B-NVFP4",
+        "name": "Qwen3.8 2.4T A95B (NVFP4)"
+      }
+    ]
+  },
+  {
+    "id": "sakana",
+    "name": "Sakana AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.sakana.ai/v1",
+    "docsUrl": "https://console.sakana.ai/models",
+    "keyEnv": [
+      "SAKANA_API_KEY"
+    ],
+    "icon": "/integrations/providers/sakana.svg",
+    "logoSource": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/sakana.svg",
+    "models": [
+      {
+        "id": "sakana-namazu",
+        "name": "Sakana Namazu"
+      }
+    ]
+  },
+  {
+    "id": "salad-cloud",
+    "name": "SaladCloud AI Gateway",
+    "protocol": "compatible-endpoint",
+    "baseUrl": "",
+    "docsUrl": "https://docs.salad.com/ai-gateway/explanation/overview",
+    "keyEnv": [
+      "SALAD_CLOUD_API_KEY"
+    ],
+    "icon": "/integrations/providers/salad-cloud.svg",
+    "logoSource": "https://models.dev/logos/salad-cloud.svg",
+    "models": [
+      {
+        "id": "qwen3.6-35b-a3b",
+        "name": "Qwen3.6 35B-A3B"
+      }
+    ]
+  },
+  {
+    "id": "sambanova",
+    "name": "SambaNova",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.sambanova.ai/v1",
+    "docsUrl": "https://docs.sambanova.ai/cloud/docs/get-started/supported-models",
+    "keyEnv": [
+      "SAMBANOVA_API_KEY"
+    ],
+    "icon": "/integrations/providers/sambanova.svg",
+    "logoSource": "https://models.dev/logos/sambanova.svg",
+    "models": [
+      {
+        "id": "gemma-4-31B-it",
+        "name": "Gemma 4 31B IT"
+      }
+    ]
+  },
+  {
+    "id": "sap-ai-core",
+    "name": "SAP AI Core",
+    "protocol": "compatible-endpoint",
+    "baseUrl": "",
+    "docsUrl": "https://help.sap.com/docs/sap-ai-core",
+    "keyEnv": [
+      "AICORE_SERVICE_KEY"
+    ],
+    "icon": "/integrations/providers/sap-ai-core.svg",
+    "logoSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/sap.svg",
+    "models": [
+      {
+        "id": "gpt-5.4",
+        "name": "gpt-5.4"
+      }
+    ]
+  },
+  {
+    "id": "sarvam",
+    "name": "Sarvam AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.sarvam.ai/v1",
+    "docsUrl": "https://docs.sarvam.ai/api-reference-docs/getting-started/models",
+    "keyEnv": [
+      "SARVAM_API_KEY"
+    ],
+    "icon": "/integrations/providers/sarvam.svg",
+    "logoSource": "https://www.sarvam.ai/favicon.svg",
+    "models": [
+      {
+        "id": "sarvam-30b",
+        "name": "Sarvam-30B"
+      }
+    ]
+  },
+  {
+    "id": "scaleway",
+    "name": "Scaleway",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.scaleway.ai/v1",
+    "docsUrl": "https://www.scaleway.com/en/docs/generative-apis/",
+    "keyEnv": [
+      "SCALEWAY_API_KEY"
+    ],
+    "icon": "/integrations/providers/scaleway.svg",
+    "logoSource": "https://models.dev/logos/scaleway.svg",
+    "models": [
+      {
+        "id": "glm-5.3",
+        "name": "GLM-5.3"
+      }
+    ]
+  },
+  {
+    "id": "scnet-token-plan",
+    "name": "SCNet Token Plan",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.scnet.cn/api/llm/v1",
+    "docsUrl": "https://www.scnet.cn/ac/openapi/doc/2.0/moduleapi/plans/token-plan.html",
+    "keyEnv": [
+      "SCNET_API_KEY"
+    ],
+    "icon": "/integrations/providers/scnet-token-plan.svg",
+    "logoSource": "https://models.dev/logos/scnet-token-plan.svg",
+    "models": [
+      {
+        "id": "MiniMax-M2.7",
+        "name": "MiniMax-M2.7"
+      }
+    ]
+  },
+  {
+    "id": "scx-ai",
+    "name": "SCX.ai",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.scx.ai/v1",
+    "docsUrl": "https://platform.scx.ai/docs",
+    "keyEnv": [
+      "SCX_API_KEY"
+    ],
+    "icon": "/integrations/providers/scx-ai.svg",
+    "logoSource": "https://models.dev/logos/scx-ai.svg",
+    "models": [
+      {
+        "id": "MiniMax-M2.7",
+        "name": "MiniMax-M2.7"
+      }
+    ]
+  },
+  {
+    "id": "sensenova",
+    "name": "SenseNova (China)",
+    "protocol": "chat-completions",
+    "baseUrl": "https://token.sensenova.cn/v1",
+    "docsUrl": "https://platform.sensenova.cn/docs",
+    "keyEnv": [
+      "SENSENOVA_API_KEY"
+    ],
+    "icon": "/integrations/providers/sensenova.svg",
+    "logoSource": "https://models.dev/logos/sensenova.svg",
+    "models": [
+      {
+        "id": "kimi-k3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "siliconflow",
+    "name": "SiliconFlow",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.siliconflow.com/v1",
+    "docsUrl": "https://cloud.siliconflow.com/models",
+    "keyEnv": [
+      "SILICONFLOW_API_KEY"
+    ],
+    "icon": "/integrations/providers/siliconflow.svg",
+    "logoSource": "https://models.dev/logos/siliconflow.svg",
+    "models": [
+      {
+        "id": "stepfun-ai/Step-3.5-Flash",
+        "name": "stepfun-ai/Step-3.5-Flash"
+      }
+    ]
+  },
+  {
+    "id": "siliconflow-cn",
+    "name": "SiliconFlow (China)",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.siliconflow.cn/v1",
+    "docsUrl": "https://cloud.siliconflow.com/models",
+    "keyEnv": [
+      "SILICONFLOW_CN_API_KEY"
+    ],
+    "icon": "/integrations/providers/siliconflow-cn.svg",
+    "logoSource": "https://models.dev/logos/siliconflow-cn.svg",
+    "models": [
+      {
+        "id": "PaddlePaddle/PaddleOCR-VL-1.5",
+        "name": "PaddlePaddle/PaddleOCR-VL-1.5"
+      }
+    ]
+  },
+  {
+    "id": "snowflake-cortex",
+    "name": "Snowflake Cortex",
+    "protocol": "chat-completions",
+    "baseUrl": "",
+    "docsUrl": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-rest-api",
+    "keyEnv": [
+      "SNOWFLAKE_ACCOUNT",
+      "SNOWFLAKE_CORTEX_PAT"
+    ],
+    "icon": "/integrations/providers/snowflake-cortex.svg",
+    "logoSource": "https://models.dev/logos/snowflake-cortex.svg",
+    "models": [
+      {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "stackit",
+    "name": "STACKIT",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.openai-compat.model-serving.eu01.onstackit.cloud/v1",
+    "docsUrl": "https://docs.stackit.cloud/products/data-and-ai/ai-model-serving/basics/available-shared-models",
+    "keyEnv": [
+      "STACKIT_API_KEY"
+    ],
+    "icon": "/integrations/providers/stackit.svg",
+    "logoSource": "https://models.dev/logos/stackit.svg",
+    "models": [
+      {
+        "id": "cortecs/Llama-3.3-70B-Instruct-FP8-Dynamic",
+        "name": "Llama 3.3 70B"
+      }
+    ]
+  },
+  {
+    "id": "standardcompute",
+    "name": "Standard Compute",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.stdcmpt.com/v1",
+    "docsUrl": "https://docs.standardcompute.com/models",
+    "keyEnv": [
+      "STANDARDCOMPUTE_API_KEY"
+    ],
+    "icon": "/integrations/providers/standardcompute.svg",
+    "logoSource": "https://models.dev/logos/standardcompute.svg",
+    "models": [
+      {
+        "id": "standardcompute",
+        "name": "Standard Compute"
+      }
+    ]
+  },
+  {
+    "id": "stepfun",
+    "name": "StepFun (China)",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.stepfun.com/v1",
+    "docsUrl": "https://platform.stepfun.com/docs/zh/overview/concept",
+    "keyEnv": [
+      "STEPFUN_API_KEY"
+    ],
+    "icon": "/integrations/providers/stepfun.svg",
+    "logoSource": "https://models.dev/logos/stepfun.svg",
+    "models": [
+      {
+        "id": "stepaudio-2.5-asr",
+        "name": "StepAudio 2.5 ASR"
+      }
+    ]
+  },
+  {
+    "id": "stepfun-ai",
+    "name": "StepFun (Global)",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.stepfun.ai/v1",
+    "docsUrl": "https://platform.stepfun.ai/docs/en/overview/concept",
+    "keyEnv": [
+      "STEPFUN_API_KEY"
+    ],
+    "icon": "/integrations/providers/stepfun-ai.svg",
+    "logoSource": "https://models.dev/logos/stepfun-ai.svg",
+    "models": [
+      {
+        "id": "stepaudio-2.5-asr",
+        "name": "StepAudio 2.5 ASR"
+      }
+    ]
+  },
+  {
+    "id": "stepfun-step-plan",
+    "name": "StepFun Step Plan (China)",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.stepfun.com/step_plan/v1",
+    "docsUrl": "https://platform.stepfun.com/docs/zh/step-plan/integrations/reasoning-api",
+    "keyEnv": [
+      "STEPFUN_API_KEY"
+    ],
+    "icon": "/integrations/providers/stepfun-step-plan.svg",
+    "logoSource": "https://models.dev/logos/stepfun-step-plan.svg",
+    "models": [
+      {
+        "id": "step-router-v1",
+        "name": "Step Router v1"
+      }
+    ]
+  },
+  {
+    "id": "stepfun-ai-step-plan",
+    "name": "StepFun Step Plan (Global)",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.stepfun.ai/step_plan/v1",
+    "docsUrl": "https://platform.stepfun.ai/docs/en/step-plan/integrations/reasoning-api",
+    "keyEnv": [
+      "STEPFUN_API_KEY"
+    ],
+    "icon": "/integrations/providers/stepfun-ai-step-plan.svg",
+    "logoSource": "https://models.dev/logos/stepfun-ai-step-plan.svg",
+    "models": [
+      {
+        "id": "step-5-preview",
+        "name": "Step 5 Preview"
+      }
+    ]
+  },
+  {
+    "id": "subconscious",
+    "name": "Subconscious",
+    "protocol": "messages",
+    "baseUrl": "https://api.subconscious.dev/v1",
+    "docsUrl": "https://docs.subconscious.dev",
+    "keyEnv": [
+      "SUBCONSCIOUS_API_KEY"
+    ],
+    "icon": "/integrations/providers/subconscious.svg",
+    "logoSource": "https://models.dev/logos/subconscious.svg",
+    "models": [
+      {
+        "id": "subconscious/glm-5.3-marathon",
+        "name": "GLM-5.3 Marathon"
+      }
+    ]
+  },
+  {
+    "id": "submodel",
+    "name": "submodel",
+    "protocol": "chat-completions",
+    "baseUrl": "https://llm.submodel.ai/v1",
+    "docsUrl": "https://submodel.gitbook.io",
+    "keyEnv": [
+      "SUBMODEL_INSTAGEN_ACCESS_KEY"
+    ],
+    "icon": "/integrations/providers/submodel.svg",
+    "logoSource": "https://models.dev/logos/submodel.svg",
+    "models": [
+      {
+        "id": "zai-org/GLM-4.5-Air",
+        "name": "GLM 4.5 Air"
+      }
+    ]
+  },
+  {
+    "id": "synthetic",
+    "name": "Synthetic",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.synthetic.new/openai/v1",
+    "docsUrl": "https://synthetic.new/pricing",
+    "keyEnv": [
+      "SYNTHETIC_API_KEY"
+    ],
+    "icon": "/integrations/providers/synthetic.svg",
+    "logoSource": "https://synthetic.new/favicon.svg",
+    "models": [
+      {
+        "id": "hf:moonshotai/Kimi-K2.7-Code",
+        "name": "Kimi K2.7 Code"
+      }
+    ]
+  },
+  {
+    "id": "tempr",
+    "name": "Tempr Gateway",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.temprhq.io/v1",
+    "docsUrl": "https://temprhq.io/docs/gateway-reference.html",
+    "keyEnv": [
+      "TEMPR_API_KEY"
+    ],
+    "icon": "/integrations/providers/tempr.svg",
+    "logoSource": "https://models.dev/logos/tempr.svg",
+    "models": [
+      {
+        "id": "xai/grok-4.7",
+        "name": "Grok 4.7"
+      }
+    ]
+  },
+  {
+    "id": "tencent-coding-plan",
+    "name": "Tencent Coding Plan (China)",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.lkeap.cloud.tencent.com/coding/v3",
+    "docsUrl": "https://cloud.tencent.com/document/product/1772/128947",
+    "keyEnv": [
+      "TENCENT_CODING_PLAN_API_KEY"
+    ],
+    "icon": "/integrations/providers/tencent-coding-plan.svg",
+    "logoSource": "https://models.dev/logos/tencent-coding-plan.svg",
+    "models": [
+      {
+        "id": "hunyuan-t1",
+        "name": "Hunyuan-T1"
+      }
+    ]
+  },
+  {
+    "id": "tencent-token-plan",
+    "name": "Tencent Token Plan",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.lkeap.cloud.tencent.com/plan/v3",
+    "docsUrl": "https://cloud.tencent.com/document/product/1823/130060",
+    "keyEnv": [
+      "TENCENT_TOKEN_PLAN_API_KEY"
+    ],
+    "icon": "/integrations/providers/tencent-token-plan.svg",
+    "logoSource": "https://models.dev/logos/tencent-token-plan.svg",
+    "models": [
+      {
+        "id": "hy4",
+        "name": "Hy4"
+      }
+    ]
+  },
+  {
+    "id": "tencent-tokenhub",
+    "name": "Tencent TokenHub",
+    "protocol": "chat-completions",
+    "baseUrl": "https://tokenhub.tencentmaas.com/v1",
+    "docsUrl": "https://cloud.tencent.com/document/product/1823/130050",
+    "keyEnv": [
+      "TENCENT_TOKENHUB_API_KEY"
+    ],
+    "icon": "/integrations/providers/tencent-tokenhub.svg",
+    "logoSource": "https://models.dev/logos/tencent-tokenhub.svg",
+    "models": [
+      {
+        "id": "hy4",
+        "name": "Hy4"
+      }
+    ]
+  },
+  {
+    "id": "tensorx",
+    "name": "TensorX",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.tensorx.ai/v1",
+    "docsUrl": "https://docs.tensorx.ai/",
+    "keyEnv": [
+      "TENSORX_API_KEY"
+    ],
+    "icon": "/integrations/providers/tensorx.svg",
+    "logoSource": "https://models.dev/logos/tensorx.svg",
+    "models": [
+      {
+        "id": "qwen/qwen3.8-2.4t-a95b",
+        "name": "Qwen3.8 2.4T A95B"
+      }
+    ]
+  },
+  {
+    "id": "the-grid-ai",
+    "name": "The Grid AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.thegrid.ai/v1",
+    "docsUrl": "https://thegrid.ai/docs",
+    "keyEnv": [
+      "THEGRID_API_KEY"
+    ],
+    "icon": "/integrations/providers/the-grid-ai.svg",
+    "logoSource": "https://models.dev/logos/the-grid-ai.svg",
+    "models": [
+      {
+        "id": "minimax-latest",
+        "name": "MiniMax Latest"
+      }
+    ]
+  },
+  {
+    "id": "thinkingmachines",
+    "name": "Thinking Machines",
+    "protocol": "messages",
+    "baseUrl": "https://tinker.thinkingmachines.dev/services/tinker-prod/anthropic/api/v1",
+    "docsUrl": "https://tinker-docs.thinkingmachines.ai/tinker/compatible-apis/anthropic/",
+    "keyEnv": [
+      "TINKER_API_KEY"
+    ],
+    "icon": "/integrations/providers/thinkingmachines.svg",
+    "logoSource": "https://models.dev/logos/thinkingmachines.svg",
+    "models": [
+      {
+        "id": "zai-org/GLM-5.3:peft:262144",
+        "name": "GLM-5.3"
+      }
+    ]
+  },
+  {
+    "id": "tinfoil",
+    "name": "Tinfoil",
+    "protocol": "chat-completions",
+    "baseUrl": "https://inference.tinfoil.sh/v1",
+    "docsUrl": "https://docs.tinfoil.sh",
+    "keyEnv": [
+      "TINFOIL_API_KEY"
+    ],
+    "icon": "/integrations/providers/tinfoil.svg",
+    "logoSource": "https://models.dev/logos/tinfoil.svg",
+    "models": [
+      {
+        "id": "kimi-k3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "togetherai",
+    "name": "Together AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.together.xyz/v1",
+    "docsUrl": "https://docs.together.ai/docs/serverless-models",
+    "keyEnv": [
+      "TOGETHER_API_KEY"
+    ],
+    "icon": "/integrations/providers/togetherai.svg",
+    "logoSource": "https://models.dev/logos/togetherai.svg",
+    "models": [
+      {
+        "id": "essentialai/Rnj-1-Instruct",
+        "name": "Rnj-1 Instruct"
+      }
+    ]
+  },
+  {
+    "id": "tokengo",
+    "name": "TokenGo",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.tokengo.com/v1",
+    "docsUrl": "https://www.tokengo.com/docs",
+    "keyEnv": [
+      "TOKENGO_API_KEY"
+    ],
+    "icon": "/integrations/providers/tokengo.svg",
+    "logoSource": "https://models.dev/logos/tokengo.svg",
+    "models": [
+      {
+        "id": "qwen/qwen3.5-397b-a17b",
+        "name": "Qwen3.5 397B-A17B"
+      }
+    ]
+  },
+  {
+    "id": "tokenrouter",
+    "name": "TokenRouter",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.tokenrouter.com/v1",
+    "docsUrl": "https://www.tokenrouter.com/docs/tokenrouter-feature-guide/",
+    "keyEnv": [
+      "TOKENROUTER_API_KEY"
+    ],
+    "icon": "/integrations/providers/tokenrouter.svg",
+    "logoSource": "https://models.dev/logos/tokenrouter.svg",
+    "models": [
+      {
+        "id": "z-ai/glm-5.3-free",
+        "name": "GLM-5.3 (free)"
+      }
+    ]
+  },
+  {
+    "id": "trustedrouter",
+    "name": "TrustedRouter",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.trustedrouter.com/v1",
+    "docsUrl": "https://trustedrouter.com/docs",
+    "keyEnv": [
+      "TRUSTEDROUTER_API_KEY"
+    ],
+    "icon": "/integrations/providers/trustedrouter.svg",
+    "logoSource": "https://models.dev/logos/trustedrouter.svg",
+    "models": [
+      {
+        "id": "trustedrouter/e2e",
+        "name": "End-to-End Encrypted"
+      }
+    ]
+  },
+  {
+    "id": "umans-ai",
+    "name": "Umans AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.code.umans.ai/v1",
+    "docsUrl": "https://app.umans.ai/offers/code/docs/orgs",
+    "keyEnv": [
+      "UMANS_AI_API_KEY"
+    ],
+    "icon": "/integrations/providers/umans-ai.svg",
+    "logoSource": "https://models.dev/logos/umans-ai.svg",
+    "models": [
+      {
+        "id": "umans-glm-5.3-flash",
+        "name": "GLM 5.3 Flash"
+      }
+    ]
+  },
+  {
+    "id": "umans-ai-coding-plan",
+    "name": "Umans AI Coding Plan",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.code.umans.ai/v1",
+    "docsUrl": "https://app.umans.ai/offers/code/docs",
+    "keyEnv": [
+      "UMANS_AI_CODING_PLAN_API_KEY"
+    ],
+    "icon": "/integrations/providers/umans-ai-coding-plan.svg",
+    "logoSource": "https://models.dev/logos/umans-ai-coding-plan.svg",
+    "models": [
+      {
+        "id": "umans-glm-5.3-flash",
+        "name": "GLM 5.3 Flash"
+      }
+    ]
+  },
+  {
+    "id": "unorouter",
+    "name": "UnoRouter",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.unorouter.com/v1",
+    "docsUrl": "https://unorouter.com/models",
+    "keyEnv": [
+      "UNOROUTER_API_KEY"
+    ],
+    "icon": "/integrations/providers/unorouter.svg",
+    "logoSource": "https://models.dev/logos/unorouter.svg",
+    "models": [
+      {
+        "id": "gpt-5.4",
+        "name": "GPT-5.4"
+      }
+    ]
+  },
+  {
+    "id": "upstage",
+    "name": "Upstage",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.upstage.ai/v1/solar",
+    "docsUrl": "https://developers.upstage.ai/docs/apis/chat",
+    "keyEnv": [
+      "UPSTAGE_API_KEY"
+    ],
+    "icon": "/integrations/providers/upstage.svg",
+    "logoSource": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/upstage.svg",
+    "models": [
+      {
+        "id": "solar-mini4",
+        "name": "Solar Mini 4"
+      }
+    ]
+  },
+  {
+    "id": "vancine",
+    "name": "Vancine",
+    "protocol": "chat-completions",
+    "baseUrl": "https://vancine.com/v1",
+    "docsUrl": "https://vancine.com/docs",
+    "keyEnv": [
+      "VANCINE_API_KEY"
+    ],
+    "icon": "/integrations/providers/vancine.svg",
+    "logoSource": "https://models.dev/logos/vancine.svg",
+    "models": [
+      {
+        "id": "kimi-k3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "venice",
+    "name": "Venice AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.venice.ai/api/v1",
+    "docsUrl": "https://docs.venice.ai",
+    "keyEnv": [
+      "VENICE_API_KEY"
+    ],
+    "icon": "/integrations/providers/venice.svg",
+    "logoSource": "https://models.dev/logos/venice.svg",
+    "models": [
+      {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel AI Gateway",
+    "protocol": "chat-completions",
+    "baseUrl": "https://ai-gateway.vercel.sh/v1",
+    "docsUrl": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
+    "keyEnv": [
+      "AI_GATEWAY_API_KEY"
+    ],
+    "icon": "/integrations/providers/vercel.svg",
+    "logoSource": "https://models.dev/logos/vercel.svg",
+    "models": [
+      {
+        "id": "xiaomi/mimo-v2.6-pro",
+        "name": "MiMo V2.6 Pro"
+      }
+    ]
+  },
+  {
+    "id": "google-vertex",
+    "name": "Vertex",
+    "protocol": "vertex",
+    "baseUrl": "",
+    "docsUrl": "https://cloud.google.com/vertex-ai/generative-ai/docs/models",
+    "keyEnv": [
+      "GOOGLE_VERTEX_PROJECT",
+      "GOOGLE_VERTEX_LOCATION",
+      "GOOGLE_APPLICATION_CREDENTIALS"
+    ],
+    "icon": "/integrations/providers/google-vertex.svg",
+    "logoSource": "https://models.dev/logos/google-vertex.svg",
+    "models": [
+      {
+        "id": "claude-opus-5@default",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "google-vertex-anthropic",
+    "name": "Vertex (Anthropic)",
+    "protocol": "compatible-endpoint",
+    "baseUrl": "",
+    "docsUrl": "https://cloud.google.com/vertex-ai/generative-ai/docs/partner-models/claude",
+    "keyEnv": [
+      "GOOGLE_VERTEX_PROJECT",
+      "GOOGLE_VERTEX_LOCATION",
+      "GOOGLE_APPLICATION_CREDENTIALS"
+    ],
+    "icon": "/integrations/providers/google-vertex-anthropic.svg",
+    "logoSource": "https://models.dev/logos/google-vertex-anthropic.svg",
+    "models": [
+      {
+        "id": "claude-opus-5@default",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "vispark",
+    "name": "Vispark",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.lab.vispark.in/v1",
+    "docsUrl": "https://lab.vispark.in/#vision",
+    "keyEnv": [
+      "VISPARK_LAB_API_KEY"
+    ],
+    "icon": "/integrations/providers/vispark.svg",
+    "logoSource": "https://models.dev/logos/vispark.svg",
+    "models": [
+      {
+        "id": "vispark/vision-medium",
+        "name": "Vision Medium"
+      }
+    ]
+  },
+  {
+    "id": "vivgrid",
+    "name": "Vivgrid",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.vivgrid.com/v1",
+    "docsUrl": "https://docs.vivgrid.com/models",
+    "keyEnv": [
+      "VIVGRID_API_KEY"
+    ],
+    "icon": "/integrations/providers/vivgrid.svg",
+    "logoSource": "https://models.dev/logos/vivgrid.svg",
+    "models": [
+      {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5"
+      }
+    ]
+  },
+  {
+    "id": "volcengine",
+    "name": "Volcengine Ark",
+    "protocol": "chat-completions",
+    "baseUrl": "https://ark.cn-beijing.volces.com/api/v3",
+    "docsUrl": "https://www.volcengine.com/docs/82379/1330310",
+    "keyEnv": [
+      "ARK_API_KEY"
+    ],
+    "icon": "/integrations/providers/volcengine.svg",
+    "logoSource": "https://models.dev/logos/volcengine.svg",
+    "models": [
+      {
+        "id": "glm-5-3-flash-260828",
+        "name": "GLM-5.3-Flash"
+      }
+    ]
+  },
+  {
+    "id": "volcengine-coding-plan",
+    "name": "Volcengine Ark Coding Plan",
+    "protocol": "chat-completions",
+    "baseUrl": "https://ark.cn-beijing.volces.com/api/coding/v3",
+    "docsUrl": "https://www.volcengine.com/docs/82379/1928261",
+    "keyEnv": [
+      "ARK_CODING_PLAN_API_KEY"
+    ],
+    "icon": "/integrations/providers/volcengine-coding-plan.svg",
+    "logoSource": "https://models.dev/logos/volcengine-coding-plan.svg",
+    "models": [
+      {
+        "id": "kimi-k3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "vultr",
+    "name": "Vultr",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.vultrinference.com/v1",
+    "docsUrl": "https://api.vultrinference.com/",
+    "keyEnv": [
+      "VULTR_API_KEY"
+    ],
+    "icon": "/integrations/providers/vultr.svg",
+    "logoSource": "https://models.dev/logos/vultr.svg",
+    "models": [
+      {
+        "id": "glm-5.3",
+        "name": "GLM-5.3"
+      }
+    ]
+  },
+  {
+    "id": "wafer.ai",
+    "name": "Wafer",
+    "protocol": "chat-completions",
+    "baseUrl": "https://pass.wafer.ai/v1",
+    "docsUrl": "https://docs.wafer.ai/wafer-pass",
+    "keyEnv": [
+      "WAFER_API_KEY"
+    ],
+    "icon": "/integrations/providers/wafer.ai.svg",
+    "logoSource": "https://models.dev/logos/wafer.ai.svg",
+    "models": [
+      {
+        "id": "glm5.2-fast",
+        "name": "GLM5.2-Fast"
+      }
+    ]
+  },
+  {
+    "id": "wallaby",
+    "name": "Wallaby",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.wallabytoken.com/v1",
+    "docsUrl": "https://wallabytoken.com/docs",
+    "keyEnv": [
+      "WALLABY_API_KEY"
+    ],
+    "icon": "/integrations/providers/wallaby.svg",
+    "logoSource": "https://models.dev/logos/wallaby.svg",
+    "models": [
+      {
+        "id": "moonshotai/kimi-k3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "wally",
+    "name": "Wally",
+    "protocol": "chat-completions",
+    "baseUrl": "https://inference.runanywhere.ai/v1",
+    "docsUrl": "https://docs.runanywhere.ai/wally-cloud/api",
+    "keyEnv": [
+      "WALLY_API_KEY"
+    ],
+    "icon": "/integrations/providers/wally.svg",
+    "logoSource": "https://models.dev/logos/wally.svg",
+    "models": [
+      {
+        "id": "kimi-k3",
+        "name": "Kimi K3"
+      }
+    ]
+  },
+  {
+    "id": "watsonx",
+    "name": "watsonx.ai",
+    "protocol": "compatible-endpoint",
+    "baseUrl": "",
+    "docsUrl": "https://www.ibm.com/docs/en/watsonx/saas?topic=solutions-supported-foundation-models",
+    "keyEnv": [
+      "WATSONX_AI_APIKEY",
+      "WATSONX_AI_PROJECT_ID"
+    ],
+    "icon": "/integrations/providers/watsonx.svg",
+    "logoSource": "https://models.dev/logos/watsonx.svg",
+    "models": [
+      {
+        "id": "meta-llama/llama-3-3-70b-instruct",
+        "name": "Llama-3.3-70B-Instruct"
+      }
+    ]
+  },
+  {
+    "id": "xai",
+    "name": "xAI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.x.ai/v1",
+    "docsUrl": "https://docs.x.ai/docs/models",
+    "keyEnv": [
+      "XAI_API_KEY"
+    ],
+    "icon": "/integrations/providers/xai.svg",
+    "logoSource": "https://models.dev/logos/xai.svg",
+    "models": [
+      {
+        "id": "grok-4.7",
+        "name": "Grok 4.7"
+      }
+    ]
+  },
+  {
+    "id": "xiaomi",
+    "name": "Xiaomi",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.xiaomimimo.com/v1",
+    "docsUrl": "https://platform.xiaomimimo.com/#/docs",
+    "keyEnv": [
+      "XIAOMI_API_KEY"
+    ],
+    "icon": "/integrations/providers/xiaomi.svg",
+    "logoSource": "https://models.dev/logos/xiaomi.svg",
+    "models": [
+      {
+        "id": "mimo-v2.5",
+        "name": "MiMo-V2.5"
+      }
+    ]
+  },
+  {
+    "id": "xiaomi-token-plan-cn",
+    "name": "Xiaomi Token Plan (China)",
+    "protocol": "chat-completions",
+    "baseUrl": "https://token-plan-cn.xiaomimimo.com/v1",
+    "docsUrl": "https://platform.xiaomimimo.com/#/docs",
+    "keyEnv": [
+      "XIAOMI_API_KEY"
+    ],
+    "icon": "/integrations/providers/xiaomi-token-plan-cn.svg",
+    "logoSource": "https://models.dev/logos/xiaomi-token-plan-cn.svg",
+    "models": [
+      {
+        "id": "mimo-v2.5",
+        "name": "MiMo-V2.5"
+      }
+    ]
+  },
+  {
+    "id": "xiaomi-token-plan-ams",
+    "name": "Xiaomi Token Plan (Europe)",
+    "protocol": "chat-completions",
+    "baseUrl": "https://token-plan-ams.xiaomimimo.com/v1",
+    "docsUrl": "https://platform.xiaomimimo.com/#/docs",
+    "keyEnv": [
+      "XIAOMI_API_KEY"
+    ],
+    "icon": "/integrations/providers/xiaomi-token-plan-ams.svg",
+    "logoSource": "https://models.dev/logos/xiaomi-token-plan-ams.svg",
+    "models": [
+      {
+        "id": "mimo-v2.6-pro",
+        "name": "MiMo-V2.6-Pro"
+      }
+    ]
+  },
+  {
+    "id": "xiaomi-token-plan-sgp",
+    "name": "Xiaomi Token Plan (Singapore)",
+    "protocol": "chat-completions",
+    "baseUrl": "https://token-plan-sgp.xiaomimimo.com/v1",
+    "docsUrl": "https://platform.xiaomimimo.com/#/docs",
+    "keyEnv": [
+      "XIAOMI_API_KEY"
+    ],
+    "icon": "/integrations/providers/xiaomi-token-plan-sgp.svg",
+    "logoSource": "https://models.dev/logos/xiaomi-token-plan-sgp.svg",
+    "models": [
+      {
+        "id": "mimo-v2.6-pro",
+        "name": "MiMo-V2.6-Pro"
+      }
+    ]
+  },
+  {
+    "id": "xpersona",
+    "name": "Xpersona",
+    "protocol": "chat-completions",
+    "baseUrl": "https://www.xpersona.co/v1",
+    "docsUrl": "https://www.xpersona.co/docs",
+    "keyEnv": [
+      "XPERSONA_API_KEY"
+    ],
+    "icon": "/integrations/providers/xpersona.svg",
+    "logoSource": "https://models.dev/logos/xpersona.svg",
+    "models": [
+      {
+        "id": "gpt-5.4",
+        "name": "GPT-5.4"
+      }
+    ]
+  },
+  {
+    "id": "zai",
+    "name": "Z.AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.z.ai/api/paas/v4",
+    "docsUrl": "https://docs.z.ai/guides/overview/pricing",
+    "keyEnv": [
+      "ZHIPU_API_KEY"
+    ],
+    "icon": "/integrations/providers/zai.svg",
+    "logoSource": "https://models.dev/logos/zai.svg",
+    "models": [
+      {
+        "id": "glm-5.3-flashx",
+        "name": "GLM-5.3-FlashX"
+      }
+    ]
+  },
+  {
+    "id": "zai-coding-plan",
+    "name": "Z.AI Coding Plan",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.z.ai/api/coding/paas/v4",
+    "docsUrl": "https://docs.z.ai/devpack/overview",
+    "keyEnv": [
+      "ZHIPU_API_KEY"
+    ],
+    "icon": "/integrations/providers/zai-coding-plan.svg",
+    "logoSource": "https://models.dev/logos/zai-coding-plan.svg",
+    "models": [
+      {
+        "id": "glm-5.3",
+        "name": "GLM-5.3"
+      }
+    ]
+  },
+  {
+    "id": "zeldoc",
+    "name": "Zeldoc",
+    "protocol": "chat-completions",
+    "baseUrl": "https://api.zeldoc.ai/v1",
+    "docsUrl": "https://docs.zeldoc.ai",
+    "keyEnv": [
+      "ZELDOC_API_KEY"
+    ],
+    "icon": "/integrations/providers/zeldoc.svg",
+    "logoSource": "https://models.dev/logos/zeldoc.svg",
+    "models": [
+      {
+        "id": "zdev",
+        "name": "ZDev"
+      }
+    ]
+  },
+  {
+    "id": "zenifra",
+    "name": "Zenifra",
+    "protocol": "chat-completions",
+    "baseUrl": "https://ai.zenifra.com/v1",
+    "docsUrl": "https://docs.zenifra.com",
+    "keyEnv": [
+      "ZENIFRA_AI_KEY"
+    ],
+    "icon": "/integrations/providers/zenifra.svg",
+    "logoSource": "https://models.dev/logos/zenifra.svg",
+    "models": [
+      {
+        "id": "alibaba/qwen3.6-35b-a3b",
+        "name": "Qwen3.6 35B-A3B"
+      }
+    ]
+  },
+  {
+    "id": "zenmux",
+    "name": "ZenMux",
+    "protocol": "chat-completions",
+    "baseUrl": "https://zenmux.ai/api/v1",
+    "docsUrl": "https://docs.zenmux.ai",
+    "keyEnv": [
+      "ZENMUX_API_KEY"
+    ],
+    "icon": "/integrations/providers/zenmux.svg",
+    "logoSource": "https://models.dev/logos/zenmux.svg",
+    "models": [
+      {
+        "id": "xiaomi/mimo-v2.5",
+        "name": "MiMo-V2.5"
+      }
+    ]
+  },
+  {
+    "id": "zhipuai",
+    "name": "Zhipu AI",
+    "protocol": "chat-completions",
+    "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
+    "docsUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+    "keyEnv": [
+      "ZHIPU_API_KEY"
+    ],
+    "icon": "/integrations/providers/zhipuai.svg",
+    "logoSource": "https://models.dev/logos/zhipuai.svg",
+    "models": [
+      {
+        "id": "glm-5.3-flashx",
+        "name": "GLM-5.3-FlashX"
+      }
+    ]
+  },
+  {
+    "id": "zhipuai-coding-plan",
+    "name": "Zhipu AI Coding Plan",
+    "protocol": "chat-completions",
+    "baseUrl": "https://open.bigmodel.cn/api/coding/paas/v4",
+    "docsUrl": "https://docs.bigmodel.cn/cn/coding-plan/overview",
+    "keyEnv": [
+      "ZHIPU_API_KEY"
+    ],
+    "icon": "/integrations/providers/zhipuai-coding-plan.svg",
+    "logoSource": "https://models.dev/logos/zhipuai-coding-plan.svg",
+    "models": [
+      {
+        "id": "glm-5.3",
+        "name": "GLM-5.3"
+      }
+    ]
+  }
+]

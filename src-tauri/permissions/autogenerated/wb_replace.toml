@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-wb-replace"
+description = "Enables the wb_replace command without any pre-configured scope."
+commands.allow = ["wb_replace"]
+
+[[permission]]
+identifier = "deny-wb-replace"
+description = "Denies the wb_replace command without any pre-configured scope."
+commands.deny = ["wb_replace"]

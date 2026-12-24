@@ -1,0 +1,25 @@
+.terminal-sidebar-dock { --nav-bg:var(--glass-bg,var(--card)); --nav-hover:color-mix(in srgb,var(--foreground) 6%,transparent); --dock-motion:.24s ease-in-out; position:relative; display:flex; flex-direction:column; flex:0 0 auto; width:max(48px,min(var(--wb-width),80%,calc(100vw - 280px))); min-width:0; min-height:0; border-left:1px solid var(--border); background:var(--nav-bg); color:var(--foreground); font-size:var(--terminal-ui-text,14.5px); transition:width var(--dock-motion), margin var(--dock-motion), border-width var(--dock-motion); }
+.terminal-sidebar-dock.is-wide { width:max(48px,var(--wb-width)); }
+.terminal-sidebar-dock[data-resizing] { transition:none; }
+.terminal-sidebar-resize { position:absolute; left:-4px; top:0; bottom:0; width:8px; cursor:col-resize; z-index:5; touch-action:none; }
+.terminal-sidebar-resize::after { content:""; position:absolute; left:3px; top:0; bottom:0; width:2px; border-radius:2px; background:transparent; transition:background .15s; }
+.terminal-sidebar-resize:hover::after, .terminal-sidebar-resize:focus-visible::after { background:var(--tint); }
+.terminal-sidebar-resize:focus-visible { outline:none; }
+/* Hidden: the panel slides out to nothing and fades, like the left panel; its button comes back at the end of the
+   tab bar. Its contents keep the open width while it moves, so they glide behind the edge instead of reflowing. */
+.terminal-sidebar-dock > :not(.terminal-sidebar-resize) { transition:opacity var(--dock-motion); }
+.terminal-sidebar-dock:is(.is-collapsed, .is-sliding) { overflow:hidden; }
+.terminal-sidebar-dock:is(.is-collapsed, .is-sliding) > :not(.terminal-sidebar-resize) { min-width:var(--dock-final, var(--wb-width)); }
+html:root .terminal-sidebar-dock.is-collapsed { width:0; margin-inline:0; border-width:0 !important; visibility:hidden; transition:width var(--dock-motion), margin var(--dock-motion), border-width var(--dock-motion), visibility 0s linear .24s; }
+.terminal-sidebar-dock.is-collapsed > * { opacity:0; }
+/* the button that brings it back, at the end of the terminal tab bar */
+.terminal-sidebar-reveal { margin-left:2px; }
+.terminal-sidebar-heading { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-size:var(--terminal-ui-text,13px); font-weight:600; }
+.terminal-sidebar-content { display:flex; flex:1; min-height:0; min-width:0; overflow:clip; }
+:root .terminal-sidebar-dock .terminal-sidebar { flex:1; width:100%; max-width:none; min-width:0; border:0; background:transparent; }
+.terminal-sidebar-dock button:focus-visible { outline:2px solid var(--ring); outline-offset:-2px; }
+:root:is([data-ui="modern"], [data-ui="glass"]) .terminal-shell > .terminal-sidebar-dock { margin:8px 8px 8px 0; }
+:root:is([data-ui="modern"], [data-ui="glass"]) .terminal-shell > .terminal-sidebar-dock.is-collapsed { margin-right:0; }
+:root:is([data-ui="modern"], [data-ui="glass"]) .terminal-sidebar-dock button:focus-visible { outline-color:var(--tint); }
+@media(prefers-reduced-motion:reduce) { .terminal-sidebar-dock :is(button,input) { transition:none !important; } }
+@media(prefers-reduced-motion:reduce) { .terminal-sidebar-dock, .terminal-sidebar-dock > * { transition:none !important; } }

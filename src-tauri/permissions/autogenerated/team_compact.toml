@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-team-compact"
+description = "Enables the team_compact command without any pre-configured scope."
+commands.allow = ["team_compact"]
+
+[[permission]]
+identifier = "deny-team-compact"
+description = "Denies the team_compact command without any pre-configured scope."
+commands.deny = ["team_compact"]

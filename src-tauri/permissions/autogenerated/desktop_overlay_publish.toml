@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-desktop-overlay-publish"
+description = "Enables the desktop_overlay_publish command without any pre-configured scope."
+commands.allow = ["desktop_overlay_publish"]
+
+[[permission]]
+identifier = "deny-desktop-overlay-publish"
+description = "Denies the desktop_overlay_publish command without any pre-configured scope."
+commands.deny = ["desktop_overlay_publish"]

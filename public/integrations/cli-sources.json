@@ -1,0 +1,613 @@
+{
+  "verified": "2026-11-08",
+  "tools": [
+    {
+      "id": "claude",
+      "docsUrl": "https://code.claude.com/docs/en/setup",
+      "methods": [
+        {
+          "manager": "npm",
+          "package": "@anthropic-ai/claude-code",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/claude.svg"
+    },
+    {
+      "id": "codex",
+      "docsUrl": "https://github.com/openai/codex",
+      "methods": [
+        {
+          "manager": "npm",
+          "package": "@openai/codex",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/codex.svg"
+    },
+    {
+      "id": "deepseek-harness",
+      "docsUrl": "https://github.com/deepseek-ai/deepseek-harness",
+      "methods": [
+        {
+          "manager": "npm",
+          "package": "@deepseek-ai/dsh",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/deepseek-harness.svg"
+    },
+    {
+      "id": "gemini",
+      "docsUrl": "https://github.com/google-gemini/gemini-cli",
+      "methods": [
+        {
+          "manager": "npm",
+          "package": "@google/gemini-cli",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/gemini.svg"
+    },
+    {
+      "id": "opencode",
+      "docsUrl": "https://opencode.ai/docs/",
+      "methods": [
+        {
+          "manager": "npm",
+          "package": "@opencode/cli",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/opencode.svg"
+    },
+    {
+      "id": "pi",
+      "docsUrl": "https://github.com/earendil-works/pi",
+      "methods": [
+        {
+          "manager": "npm",
+          "package": "@earendil-works/pi-coding-agent",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/pi.svg",
+      "packageAliases": [
+        "@mariozechner/pi-coding-agent"
+      ]
+    },
+    {
+      "id": "qwen",
+      "docsUrl": "https://github.com/QwenLM/qwen-code",
+      "methods": [
+        {
+          "manager": "npm",
+          "package": "@qwen-code/qwen-code",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/qwen.svg"
+    },
+    {
+      "id": "copilot",
+      "docsUrl": "https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli",
+      "methods": [
+        {
+          "manager": "npm",
+          "package": "@github/copilot",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/githubcopilot.svg"
+    },
+    {
+      "id": "continue",
+      "docsUrl": "https://docs.continue.dev/guides/cli",
+      "methods": [
+        {
+          "manager": "npm",
+          "package": "@continuedev/cli",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/continue.svg"
+    },
+    {
+      "id": "cline",
+      "docsUrl": "https://docs.cline.bot/cline-cli/overview",
+      "methods": [
+        {
+          "manager": "npm",
+          "package": "cline",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/cline.svg"
+    },
+    {
+      "id": "kilo",
+      "docsUrl": "https://kilo.ai/docs/cli",
+      "methods": [
+        {
+          "manager": "npm",
+          "package": "@kilocode/cli",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/kilo.svg"
+    },
+    {
+      "id": "amp",
+      "docsUrl": "https://ampcode.com/manual",
+      "methods": [
+        {
+          "manager": "npm",
+          "package": "@sourcegraph/amp",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/amp.svg"
+    },
+    {
+      "id": "crush",
+      "docsUrl": "https://github.com/charmbracelet/crush",
+      "methods": [
+        {
+          "manager": "npm",
+          "package": "@charmland/crush",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/crush.svg"
+    },
+    {
+      "id": "openclaw",
+      "docsUrl": "https://docs.openclaw.ai/install",
+      "methods": [
+        {
+          "manager": "npm",
+          "package": "openclaw",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/openclaw.svg"
+    },
+    {
+      "id": "mistral",
+      "docsUrl": "https://github.com/mistralai/mistral-vibe",
+      "methods": [
+        {
+          "manager": "uv",
+          "package": "mistral-vibe",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "python": "3.12"
+        },
+        {
+          "manager": "pipx",
+          "package": "mistral-vibe",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/mistral.svg"
+    },
+    {
+      "id": "aider",
+      "docsUrl": "https://aider.chat/docs/install/uv.html",
+      "methods": [
+        {
+          "manager": "uv",
+          "package": "aider-chat",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "python": "3.12"
+        },
+        {
+          "manager": "pipx",
+          "package": "aider-chat",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/aider.svg"
+    },
+    {
+      "id": "openhands",
+      "docsUrl": "https://docs.openhands.dev/openhands/usage/cli/installation",
+      "methods": [
+        {
+          "manager": "uv",
+          "package": "openhands",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "python": "3.12"
+        },
+        {
+          "manager": "pipx",
+          "package": "openhands",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/openhands.svg"
+    },
+    {
+      "id": "kimi",
+      "docsUrl": "https://github.com/MoonshotAI/kimi-cli",
+      "methods": [
+        {
+          "manager": "uv",
+          "package": "kimi-cli",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "python": "3.12"
+        },
+        {
+          "manager": "pipx",
+          "package": "kimi-cli",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/kimi.svg"
+    },
+    {
+      "id": "hermes",
+      "docsUrl": "https://hermes-agent.nousresearch.com/docs/getting-started/installation",
+      "methods": [
+        {
+          "manager": "uv",
+          "package": "hermes-agent",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "python": "3.12"
+        },
+        {
+          "manager": "pipx",
+          "package": "hermes-agent",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/hermes.svg"
+    },
+    {
+      "id": "nanobot",
+      "docsUrl": "https://github.com/HKUDS/nanobot",
+      "methods": [
+        {
+          "manager": "uv",
+          "package": "nanobot-ai",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "python": "3.12"
+        },
+        {
+          "manager": "pipx",
+          "package": "nanobot-ai",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/nanobot.svg"
+    },
+    {
+      "id": "interpreter",
+      "docsUrl": "https://docs.openinterpreter.com/getting-started",
+      "methods": [
+        {
+          "manager": "uv",
+          "package": "open-interpreter",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "python": "3.12"
+        },
+        {
+          "manager": "pipx",
+          "package": "open-interpreter",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/interpreter.svg"
+    },
+    {
+      "id": "ollama",
+      "docsUrl": "https://ollama.com/download",
+      "methods": [
+        {
+          "manager": "winget",
+          "package": "Ollama.Ollama",
+          "platforms": [
+            "windows"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/ollama.svg"
+    },
+    {
+      "id": "lmstudio",
+      "docsUrl": "https://lmstudio.ai/docs/cli",
+      "methods": [
+        {
+          "manager": "winget",
+          "package": "ElementLabs.LMStudio",
+          "platforms": [
+            "windows"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/lmstudio.svg"
+    },
+    {
+      "id": "gh",
+      "docsUrl": "https://cli.github.com/",
+      "methods": [
+        {
+          "manager": "winget",
+          "package": "GitHub.cli",
+          "platforms": [
+            "windows"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/github.svg"
+    },
+    {
+      "id": "goose",
+      "docsUrl": "https://block.github.io/goose/docs/getting-started/installation",
+      "methods": [
+        {
+          "manager": "brew",
+          "package": "block-goose-cli",
+          "platforms": [
+            "macos",
+            "linux"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/goose.svg"
+    },
+    {
+      "id": "cursor",
+      "docsUrl": "https://cursor.com/docs/cli/installation",
+      "methods": [],
+      "icon": "/integrations/clis/cursor.svg"
+    },
+    {
+      "id": "kiro",
+      "docsUrl": "https://kiro.dev/docs/cli/",
+      "methods": [],
+      "icon": "/integrations/clis/kiro.svg"
+    },
+    {
+      "id": "antigravity",
+      "docsUrl": "https://antigravity.google/",
+      "methods": [
+        {
+          "manager": "winget",
+          "package": "Google.Antigravity",
+          "platforms": [
+            "windows"
+          ]
+        }
+      ],
+      "icon": "/integrations/clis/antigravity.svg"
+    }
+  ],
+  "svgSources": [
+    {
+      "id": "cline",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/cline.svg"
+    },
+    {
+      "id": "githubcopilot",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/githubcopilot.svg"
+    },
+    {
+      "id": "cursor",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/cursor.svg"
+    },
+    {
+      "id": "goose",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/goose.svg"
+    },
+    {
+      "id": "openclaw",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/openclaw.svg"
+    },
+    {
+      "id": "qwen",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/qwen.svg"
+    },
+    {
+      "id": "kimi",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/kimi.svg"
+    },
+    {
+      "id": "openhands",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/openhands.svg"
+    },
+    {
+      "id": "amp",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/amp.svg"
+    },
+    {
+      "id": "ollama",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/ollama.svg"
+    },
+    {
+      "id": "lmstudio",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/lmstudio.svg"
+    },
+    {
+      "id": "continue",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/continuedev/continue/HEAD/extensions/intellij/src/main/resources/icons/continue.svg"
+    },
+    {
+      "id": "aider",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/Aider-AI/aider/HEAD/aider/website/assets/logo.svg"
+    },
+    {
+      "id": "kilo",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/Kilo-Org/kilocode/HEAD/packages/kilo-docs/public/favicon/favicon.svg"
+    },
+    {
+      "id": "hermes",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/HEAD/assets/icon-master.svg"
+    },
+    {
+      "id": "interpreter",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/OpenInterpreter/open-interpreter/HEAD/logo/dark.svg"
+    },
+    {
+      "id": "nanobot",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/HKUDS/nanobot/HEAD/webui/public/brand/nanobot_mark.svg"
+    },
+    {
+      "id": "kiro",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/kiro.svg"
+    },
+    {
+      "id": "devin",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/devin.svg"
+    },
+    {
+      "id": "antigravity",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/antigravity.svg"
+    },
+    {
+      "id": "crush",
+      "url": "https://charm.land/",
+      "note": "Official publisher wordmark from page header"
+    },
+    {
+      "id": "gh",
+      "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/github.svg"
+    },
+    {
+      "id": "deepseek-harness",
+      "url": "https://raw.githubusercontent.com/deepseek-ai/deepseek-harness/master/apps/web/public/favicon.svg",
+      "note": "Official DeepSeek Harness Web UI favicon"
+    }
+  ]
+}

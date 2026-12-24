@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-tts-local-status"
+description = "Enables the tts_local_status command without any pre-configured scope."
+commands.allow = ["tts_local_status"]
+
+[[permission]]
+identifier = "deny-tts-local-status"
+description = "Denies the tts_local_status command without any pre-configured scope."
+commands.deny = ["tts_local_status"]

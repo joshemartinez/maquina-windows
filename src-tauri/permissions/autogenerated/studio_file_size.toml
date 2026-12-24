@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-studio-file-size"
+description = "Enables the studio_file_size command without any pre-configured scope."
+commands.allow = ["studio_file_size"]
+
+[[permission]]
+identifier = "deny-studio-file-size"
+description = "Denies the studio_file_size command without any pre-configured scope."
+commands.deny = ["studio_file_size"]

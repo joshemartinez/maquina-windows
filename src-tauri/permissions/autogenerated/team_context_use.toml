@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-team-context-use"
+description = "Enables the team_context_use command without any pre-configured scope."
+commands.allow = ["team_context_use"]
+
+[[permission]]
+identifier = "deny-team-context-use"
+description = "Denies the team_context_use command without any pre-configured scope."
+commands.deny = ["team_context_use"]

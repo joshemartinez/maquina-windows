@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-spellcheck-add-word"
+description = "Enables the spellcheck_add_word command without any pre-configured scope."
+commands.allow = ["spellcheck_add_word"]
+
+[[permission]]
+identifier = "deny-spellcheck-add-word"
+description = "Denies the spellcheck_add_word command without any pre-configured scope."
+commands.deny = ["spellcheck_add_word"]

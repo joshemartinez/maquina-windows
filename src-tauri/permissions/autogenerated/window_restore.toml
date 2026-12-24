@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-window-restore"
+description = "Enables the window_restore command without any pre-configured scope."
+commands.allow = ["window_restore"]
+
+[[permission]]
+identifier = "deny-window-restore"
+description = "Denies the window_restore command without any pre-configured scope."
+commands.deny = ["window_restore"]

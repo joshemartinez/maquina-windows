@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-mobile-cancel-invite"
+description = "Enables the mobile_cancel_invite command without any pre-configured scope."
+commands.allow = ["mobile_cancel_invite"]
+
+[[permission]]
+identifier = "deny-mobile-cancel-invite"
+description = "Denies the mobile_cancel_invite command without any pre-configured scope."
+commands.deny = ["mobile_cancel_invite"]

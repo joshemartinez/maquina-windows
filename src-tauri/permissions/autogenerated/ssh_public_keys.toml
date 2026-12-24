@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-ssh-public-keys"
+description = "Enables the ssh_public_keys command without any pre-configured scope."
+commands.allow = ["ssh_public_keys"]
+
+[[permission]]
+identifier = "deny-ssh-public-keys"
+description = "Denies the ssh_public_keys command without any pre-configured scope."
+commands.deny = ["ssh_public_keys"]

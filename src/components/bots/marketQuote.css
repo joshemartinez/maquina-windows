@@ -1,0 +1,26 @@
+.market-quote-card,.market-quote-card * { box-sizing:border-box; }
+.market-quote-card { width:100%;max-width:440px;min-width:0;overflow:hidden;border:1px solid var(--border);border-radius:14px;background:var(--card);color:var(--foreground);font-size:12px;padding:18px;--quote-mute:color-mix(in srgb,var(--foreground) 62%,transparent);--quote-trend:var(--quote-mute); }
+.market-quote-up { --quote-trend:#16865c; } .market-quote-down { --quote-trend:#ce4444; }
+.dark .market-quote-up { --quote-trend:#52c99a; } .dark .market-quote-down { --quote-trend:#f17d7d; }
+.market-quote-header { display:flex;align-items:center;gap:10px; }
+.market-quote-icon { display:flex;align-items:center;justify-content:center;width:40px;height:40px;flex-shrink:0;border:1px solid var(--border);border-radius:10px;background:var(--background); }
+.market-quote-icon img { width:27px;height:27px;object-fit:contain; }
+.dark .market-quote-brand img { filter:invert(1); }
+.market-quote-identity { min-width:0;flex:1; }.market-quote-identity h3 { margin:0;font-size:14px;font-weight:620;line-height:1.35;overflow-wrap:anywhere; }
+.market-quote-identity p { display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 0;font-size:10px;color:var(--quote-mute); }.market-quote-identity b { font-weight:500; }
+.market-quote-refresh { display:flex;align-items:center;justify-content:center;width:30px;height:30px;flex-shrink:0;border:1px solid var(--border);border-radius:8px;background:transparent;color:var(--quote-mute);cursor:pointer; }
+.market-quote-refresh:hover { background:var(--muted);color:var(--foreground); }.market-quote-refresh:disabled { opacity:.5;cursor:wait; }
+.market-quote-price { display:flex;flex-wrap:wrap;align-items:baseline;gap:7px;margin-top:22px; }.market-quote-price strong { font-size:32px;font-weight:600;letter-spacing:-.045em;line-height:1.15;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;min-width:0; }
+.market-quote-price>span,.market-quote-price>small { font-size:11px;color:var(--quote-mute); }
+.market-quote-change { display:flex;align-items:center;gap:4px;flex-wrap:wrap;margin-top:7px;color:var(--quote-trend);font-size:12px;font-variant-numeric:tabular-nums; }
+.market-quote-change b { font-weight:600; }.market-quote-change small { margin-left:3px;color:var(--quote-mute);font-size:10px; }
+.market-quote-chart { margin:18px 0 14px;color:var(--quote-trend); }.market-quote-chart svg { width:100%;height:88px;display:block;overflow:visible; }.market-quote-chart p,.market-quote-no-series { margin:5px 0 0;text-align:right;font-size:9px;color:var(--quote-mute); }.market-quote-no-series { padding:20px 0; }
+.market-quote-stats { display:flex;flex-wrap:wrap;gap:12px 22px;margin:0;padding:12px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border); }
+.market-quote-stats>div { flex:1;min-width:70px; }.market-quote-stats dt { color:var(--quote-mute);font-size:10px;margin-bottom:5px; }.market-quote-stats dd { margin:0;font-size:12px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere; }
+.market-quote-observation { display:flex;justify-content:space-between;gap:10px;margin-top:12px;font-size:9px;color:var(--quote-mute);overflow-wrap:anywhere; }.market-quote-state { color:var(--foreground); }
+.market-quote-footer { display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:10px;margin-top:14px;font-size:10px; }.market-quote-footer>div { display:flex;flex-direction:column;gap:4px; }.market-quote-footer>div>span { color:var(--quote-mute);font-size:9px; }
+.market-quote-footer button { display:flex;align-items:center;gap:4px;color:var(--quote-mute);background:transparent;border:0;padding:4px 0;cursor:pointer;font-size:10px; }.market-quote-footer button:hover { color:var(--foreground); }
+.market-quote-footer button:focus-visible,.market-quote-refresh:focus-visible { outline:2px solid var(--tint);outline-offset:3px; }
+.market-quote-delay,.market-quote-instrument-note { margin:10px 0 0;color:var(--quote-mute);font-size:9px;line-height:1.5; }.market-quote-instrument-note { margin-top:4px; }
+.market-quote-error { margin:10px 0 0;color:var(--destructive,#ce4444);font-size:11px;line-height:1.5; }
+@media(max-width:380px) { .market-quote-card { padding:14px; }.market-quote-price strong { font-size:28px; } }

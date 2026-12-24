@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-team-react"
+description = "Enables the team_react command without any pre-configured scope."
+commands.allow = ["team_react"]
+
+[[permission]]
+identifier = "deny-team-react"
+description = "Denies the team_react command without any pre-configured scope."
+commands.deny = ["team_react"]

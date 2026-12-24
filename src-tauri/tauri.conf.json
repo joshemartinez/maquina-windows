@@ -1,0 +1,62 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Maquina",
+  "version": "0.1.0",
+  "identifier": "dev.maquina.workspace",
+  "build": {
+    "beforeDevCommand": "pnpm dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "pnpm build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "withGlobalTauri": false,
+    "windows": [
+      {
+        "title": "Maquina — Spatial Terminal & AI Workspace",
+        "width": 1540,
+        "height": 940,
+        "minWidth": 960,
+        "minHeight": 640,
+        "resizable": true,
+        "fullscreen": false,
+        "decorations": false,
+        "backgroundColor": "#000000"
+      }
+    ],
+    "security": {
+      "assetProtocol": { "enable": true, "scope": ["$VIDEO/Maquina/**"] },
+      "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: mqnote: http://mqnote.localhost asset: http://asset.localhost http: https:; media-src 'self' blob: data: asset: http://asset.localhost http: https:; worker-src 'self' blob:; frame-src http://mqwidget.localhost mqwidget:; object-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' ipc: http://ipc.localhost",
+      "devCsp": "default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: mqnote: http://mqnote.localhost asset: http://asset.localhost http: https:; media-src 'self' blob: data: asset: http://asset.localhost http: https:; worker-src 'self' blob:; frame-src http://mqwidget.localhost mqwidget:; object-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; connect-src 'self' ipc: http://ipc.localhost ws://localhost:1420 ws://localhost:1421 http://localhost:1420"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "publisher": "Maquina",
+    "category": "DeveloperTool",
+    "shortDescription": "Espacio de trabajo espacial: terminales, agentes de IA, Git y navegador en un pizarrón",
+    "longDescription": "Maquina reúne terminales, agentes de IA, Git, un navegador, notas y diagramas en un pizarrón infinito, con dictado por voz y un asistente que maneja el panel.",
+    "windows": {
+      "nsis": {
+        "installerIcon": "icons/icon.ico",
+        "uninstallerIcon": "icons/icon.ico",
+        "sidebarImage": "installer/sidebar.bmp",
+        "headerImage": "installer/header.bmp",
+        "uninstallerHeaderImage": "installer/header.bmp",
+        "installerHooks": "installer/hooks.nsh",
+        "installMode": "currentUser",
+        "languages": ["Spanish", "English", "SimpChinese"],
+        "displayLanguageSelector": false,
+        "startMenuFolder": "Maquina"
+      }
+    }
+  }
+}

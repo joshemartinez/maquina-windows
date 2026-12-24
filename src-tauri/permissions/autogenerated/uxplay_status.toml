@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-uxplay-status"
+description = "Enables the uxplay_status command without any pre-configured scope."
+commands.allow = ["uxplay_status"]
+
+[[permission]]
+identifier = "deny-uxplay-status"
+description = "Denies the uxplay_status command without any pre-configured scope."
+commands.deny = ["uxplay_status"]

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-ai-cli-catalog"
+description = "Enables the ai_cli_catalog command without any pre-configured scope."
+commands.allow = ["ai_cli_catalog"]
+
+[[permission]]
+identifier = "deny-ai-cli-catalog"
+description = "Denies the ai_cli_catalog command without any pre-configured scope."
+commands.deny = ["ai_cli_catalog"]

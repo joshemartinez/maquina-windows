@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-usage-windows"
+description = "Enables the usage_windows command without any pre-configured scope."
+commands.allow = ["usage_windows"]
+
+[[permission]]
+identifier = "deny-usage-windows"
+description = "Denies the usage_windows command without any pre-configured scope."
+commands.deny = ["usage_windows"]

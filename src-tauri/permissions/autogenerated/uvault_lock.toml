@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-uvault-lock"
+description = "Enables the uvault_lock command without any pre-configured scope."
+commands.allow = ["uvault_lock"]
+
+[[permission]]
+identifier = "deny-uvault-lock"
+description = "Denies the uvault_lock command without any pre-configured scope."
+commands.deny = ["uvault_lock"]

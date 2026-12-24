@@ -1,0 +1,787 @@
+/* ------------------------------------------------------------------ */
+/* "Test" interface (Settings → Interfaz → Estilo de la interfaz).     */
+/* A dense, quiet workspace: a darker frame around one rounded content */
+/* card, neutral greys a few percent apart, near-invisible hairlines,  */
+/* inverted (light-on-dark) primary controls instead of coloured ones, */
+/* menus darker than the page, instant hovers and small presses.       */
+/* Builds on the base (Moderna) layer of index.css; only the look      */
+/* changes. Its colours come with the "Taller" theme.                  */
+/* ------------------------------------------------------------------ */
+
+:root[data-ui="test"] {
+  --font-ui: "Inter", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Inter", "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 750;
+
+  /* the outer frame (top row) is one step darker than the card it holds; every grey comes from the chosen
+     theme (and from the soft mode), so the style dresses any palette. With "Taller" they are the reference values. */
+  --t-frame: color-mix(in srgb, var(--background) 52%, #000);
+  --t-canvas: var(--background);
+  --t-surface: var(--card);
+  --t-raised: var(--secondary);
+  --t-control: var(--card);
+  --t-control-hover: var(--secondary);
+  --t-control-active: var(--accent);
+  --t-sheet: var(--popover);
+  --t-ink: 255, 255, 255;
+  --t-overlay: rgba(var(--t-ink), 0.06);
+  --t-line: rgba(var(--t-ink), 0.05);
+  --t-line-strong: rgba(var(--t-ink), 0.08);
+  --t-ring: rgba(var(--t-ink), 0.1);
+  --t-rim: rgba(var(--t-ink), 0.11);
+  --t-text-2: color-mix(in srgb, var(--foreground) 86%, var(--background));
+  --t-text-3: var(--muted-foreground);
+  --t-text-4: color-mix(in srgb, var(--muted-foreground) 62%, var(--background));
+  --t-accent: #007cf7;
+  --t-accent-hover: #1f8fff;
+  --t-accent-text: #42a0ff;
+  --t-accent-soft: rgba(0, 124, 247, 0.16);
+  --t-danger-text: #ff6069;
+  --t-menu-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.45), 0 2px 4px -2px rgba(0, 0, 0, 0.45);
+  --t-dialog-shadow: 0 12px 32px rgba(0, 0, 0, 0.48);
+  --t-soft-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --t-ease-ios: cubic-bezier(0.32, 0.72, 0, 1);
+  --spring: cubic-bezier(0.34, 1.25, 0.64, 1);
+
+  --success: #31cf76;
+  --warning: #ff9412;
+  --window: var(--t-canvas);
+  --glass: var(--t-canvas);
+  --glass-strong: var(--t-sheet);
+  --shadow-sm: none;
+  --shadow-md: 0 0 0 1px var(--t-ring);
+  --shadow-lg: 0 0 0 1px var(--t-ring), var(--t-dialog-shadow);
+
+  font-family: var(--font-ui);
+}
+
+:root[data-ui="test"]:not(.dark) {
+  --t-frame: color-mix(in srgb, var(--background) 95%, #000);
+  --t-raised: var(--card);
+  --t-control: var(--card);
+  --t-control-hover: color-mix(in srgb, var(--card) 50%, var(--accent));
+  --t-control-active: var(--accent);
+  --t-ink: 20, 20, 20;
+  --t-overlay: rgba(var(--t-ink), 0.05);
+  --t-line: rgba(var(--t-ink), 0.07);
+  --t-line-strong: rgba(var(--t-ink), 0.1);
+  --t-text-2: color-mix(in srgb, var(--foreground) 86%, var(--background));
+  --t-text-3: var(--muted-foreground);
+  --t-text-4: color-mix(in srgb, var(--muted-foreground) 70%, var(--background));
+  --t-accent-hover: #006ad4;
+  --t-accent-text: #0064c8;
+  --t-accent-soft: rgba(0, 124, 247, 0.12);
+  --t-danger-text: #c0141d;
+  /* light mode has no drop shadows at all: rings only */
+  --t-menu-shadow: 0 0 0 0 transparent;
+  --t-dialog-shadow: 0 0 0 0 transparent;
+  --t-soft-shadow: 0 0 0 0 transparent;
+  --success: #1fa85a;
+  --warning: #f08a00;
+}
+
+/* ---------- type: a regular-weight grotesque on a small, fixed scale ---------- */
+
+:root[data-ui="test"] body {
+  font-family: var(--font-ui);
+  font-weight: 400;
+  letter-spacing: 0;
+  font-feature-settings: "cv11", "ss01";
+}
+
+:root[data-ui="test"] h1,
+:root[data-ui="test"] h2,
+:root[data-ui="test"] h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.1px;
+}
+
+:root[data-ui="test"] .tabular-nums,
+:root[data-ui="test"] time {
+  font-variant-numeric: tabular-nums;
+}
+
+:root[data-ui="test"] ::selection {
+  background: rgba(0, 124, 247, 0.34);
+}
+
+/* ---------- geometry: a short radius ladder ---------- */
+
+:root[data-ui="test"] .rounded-sm {
+  border-radius: 4px;
+}
+
+:root[data-ui="test"] .rounded {
+  border-radius: 6px;
+}
+
+:root[data-ui="test"] .rounded-md,
+:root[data-ui="test"] .rounded-lg {
+  border-radius: 8px;
+}
+
+:root[data-ui="test"] .rounded-xl {
+  border-radius: 12px;
+}
+
+:root[data-ui="test"] .rounded-2xl,
+:root[data-ui="test"] .rounded-3xl {
+  border-radius: 14px;
+}
+
+:root[data-ui="test"] .shadow-sm,
+:root[data-ui="test"] .shadow {
+  box-shadow: none;
+}
+
+:root[data-ui="test"] .shadow-md {
+  box-shadow: 0 0 0 1px var(--t-ring);
+}
+
+:root[data-ui="test"] .shadow-lg,
+:root[data-ui="test"] .shadow-xl,
+:root[data-ui="test"] .shadow-2xl {
+  box-shadow: 0 0 0 1px var(--t-ring), var(--t-dialog-shadow);
+}
+
+/* ---------- interaction: hovers change at once, presses dip a little ---------- */
+
+:root[data-ui="test"] button,
+:root[data-ui="test"] [role="button"],
+:root[data-ui="test"] select,
+:root[data-ui="test"] input,
+:root[data-ui="test"] textarea,
+:root[data-ui="test"] a {
+  transition-property: opacity, box-shadow, scale, filter;
+  transition-duration: 120ms, 120ms, 160ms, 120ms;
+  transition-timing-function: var(--ease);
+}
+
+:root[data-ui="test"] button:not(:disabled):active,
+:root[data-ui="test"] [role="button"]:not([aria-disabled="true"]):active {
+  scale: 0.97;
+  transition-duration: 120ms, 120ms, 160ms, 120ms;
+  transition-timing-function: var(--ease);
+}
+
+:root[data-ui="test"] button.w-full:not(:disabled):active,
+:root[data-ui="test"] button.flex-1:not(:disabled):active,
+:root[data-ui="test"] [role="button"].w-full:active,
+:root[data-ui="test"] [role="option"]:active,
+:root[data-ui="test"] [role="menuitem"]:active,
+:root[data-ui="test"] [role="tab"]:active {
+  scale: 0.99;
+}
+
+:root[data-ui="test"] button:disabled,
+:root[data-ui="test"] [aria-disabled="true"] {
+  opacity: 0.42;
+}
+
+/* focus is neutral grey and for the keyboard only: never blue, never a glow */
+:root[data-ui="test"] :focus-visible {
+  outline: 1px solid var(--t-text-3);
+  outline-offset: 1px;
+}
+
+:root[data-ui="test"] input[type="checkbox"]:focus-visible,
+:root[data-ui="test"] input[type="radio"]:focus-visible {
+  outline-width: 2px;
+  outline-offset: 2px;
+}
+
+:root[data-ui="test"] input:focus-visible,
+:root[data-ui="test"] textarea:focus-visible,
+:root[data-ui="test"] select:focus-visible {
+  outline: none;
+}
+
+:root[data-ui="test"] input[class*="border"]:not([type="range"]):not([type="checkbox"]):not([type="radio"]):focus,
+:root[data-ui="test"] textarea[class*="border"]:focus {
+  border-color: var(--t-text-3) !important;
+  box-shadow: none !important;
+}
+
+:root[data-ui="test"] [class*="focus-within:shadow"]:focus-within {
+  box-shadow: inset 0 0 0 1px var(--t-text-4) !important;
+}
+
+/* ---------- scrollbars: out of the way until the pointer is over the area ---------- */
+
+:root[data-ui="test"] ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+:root[data-ui="test"] ::-webkit-scrollbar-track,
+:root[data-ui="test"] ::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+:root[data-ui="test"] ::-webkit-scrollbar-thumb {
+  background: transparent;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background-clip: padding-box;
+}
+
+:root[data-ui="test"] *:hover::-webkit-scrollbar-thumb {
+  background-color: var(--t-line-strong);
+}
+
+:root[data-ui="test"] ::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(var(--t-ink), 0.18) !important;
+}
+
+/* ---------- the frame: a darker top row around one rounded content card ---------- */
+
+:root[data-ui="test"] .app-root {
+  background: var(--t-frame);
+}
+
+:root[data-ui="test"] .app-topbar {
+  height: 2.5rem;
+  background: var(--t-frame);
+  border-bottom-color: transparent;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: none;
+}
+
+:root[data-ui="test"] .app-main {
+  margin: 0 5px 5px;
+  border: 1px solid var(--t-line);
+  border-radius: 14px;
+  background: var(--t-canvas);
+}
+
+/* with a wallpaper the card stays clear so the picture shows through */
+:root[data-ui="test"] .app-root[data-wallpaper] .app-main {
+  background: transparent;
+}
+
+:root[data-ui="test"] .app-root[data-wallpaper] {
+  background: var(--background);
+}
+
+/* full-window views sit on the card instead of painting their own floor */
+:root[data-ui="test"] .bots-root.bg-black,
+:root[data-ui="test"] .terminal-workbench {
+  background: transparent;
+}
+
+:root[data-ui="test"] .bots-aside,
+:root[data-ui="test"] .terminal-navigator,
+:root[data-ui="test"] .terminal-sidebar-dock {
+  background-color: transparent !important;
+  border-color: var(--t-line) !important;
+}
+
+:root[data-ui="test"] .bot-settings-panel {
+  background-color: transparent !important;
+  border-color: var(--t-line) !important;
+}
+
+/* ---------- segmented controls: a track with one sliding pill ---------- */
+
+:root[data-ui="test"] .seg {
+  padding: 3px;
+  border-radius: 8px;
+  background: var(--t-control);
+  box-shadow: inset 0 0 0 1px var(--t-line);
+}
+
+:root[data-ui="test"]:not(.dark) .seg {
+  background: color-mix(in srgb, var(--background) 60%, var(--accent));
+}
+
+:root[data-ui="test"] .seg > button,
+:root[data-ui="test"] .seg > [data-active] {
+  border-radius: 6px;
+}
+
+:root[data-ui="test"] .seg-thumb {
+  border-radius: 6px;
+  background: var(--t-control-active);
+  box-shadow: none;
+  transition:
+    transform 250ms var(--spring),
+    width 250ms var(--spring),
+    opacity 120ms;
+}
+
+:root[data-ui="test"]:not(.dark) .seg-thumb {
+  background: var(--card);
+  box-shadow: 0 0 0 1px var(--t-line);
+}
+
+/* ---------- buttons: the strongest action inverts the theme ---------- */
+
+:root[data-ui="test"] .btn-tint {
+  background: transparent;
+  color: var(--foreground);
+  box-shadow: inset 0 0 0 1.5px var(--primary);
+}
+
+:root[data-ui="test"] .btn-tint:not(:disabled):hover {
+  background: var(--t-control-hover);
+}
+
+:root[data-ui="test"] .btn-soft {
+  background: var(--t-control-hover);
+  box-shadow: none;
+}
+
+:root[data-ui="test"] .btn-soft:not(:disabled):hover {
+  background: var(--t-control-active);
+}
+
+:root[data-ui="test"] .btn-tint-soft {
+  background: var(--t-control-hover);
+  color: var(--foreground);
+  box-shadow: inset 0 0 0 1px var(--t-line-strong);
+}
+
+/* inside settings the accent comes forward: primary actions and "on" switches turn blue */
+:root[data-ui="test"] .settings-panel .btn-tint {
+  background: transparent;
+  color: var(--foreground);
+  box-shadow: inset 0 0 0 1.5px var(--t-accent);
+}
+
+:root[data-ui="test"] .settings-panel .btn-tint:not(:disabled):hover {
+  background: var(--t-accent-soft);
+}
+
+/* ---------- switches and checkboxes ---------- */
+
+:root[data-ui="test"] .ios-switch {
+  width: 36px;
+  height: 20px;
+  background: var(--t-control);
+  box-shadow: inset 0 0 0 1px var(--t-line-strong);
+  transition: background-color 120ms var(--ease) !important;
+}
+
+:root[data-ui="test"] .ios-switch-knob {
+  width: 16px;
+  height: 16px;
+  background: var(--foreground);
+  box-shadow: none;
+}
+
+:root[data-ui="test"] .ios-switch[aria-checked="true"],
+:root[data-ui="test"] .ios-switch[data-on="true"] {
+  background: var(--tint);
+  box-shadow: none;
+}
+
+:root[data-ui="test"] .ios-switch[aria-checked="true"] .ios-switch-knob,
+:root[data-ui="test"] .ios-switch[data-on="true"] .ios-switch-knob {
+  background: var(--tint-ink);
+}
+
+:root[data-ui="test"] .ios-switch--sm {
+  width: 24px;
+  height: 14px;
+  padding: 1px;
+}
+
+:root[data-ui="test"] .ios-switch--sm .ios-switch-knob {
+  width: 12px;
+  height: 12px;
+}
+
+:root[data-ui="test"] input[type="checkbox"] {
+  accent-color: var(--tint);
+}
+
+/* ---------- board windows: flat cards with a hairline ---------- */
+
+:root[data-ui="test"] .widget-window {
+  border-radius: 14px;
+  border-color: var(--t-line-strong);
+  background-color: var(--t-surface);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: none;
+}
+
+:root[data-ui="test"] .widget-window.is-active {
+  border-color: rgba(var(--t-ink), 0.16);
+  box-shadow: var(--t-soft-shadow);
+}
+
+:root[data-ui="test"] .widget-titlebar {
+  height: 2.375rem;
+  padding-left: 0.75rem;
+  border-color: var(--t-line);
+}
+
+/* ---------- menus: a sheet darker than the page, lifted by a rim ---------- */
+
+:root[data-ui="test"] .menu-glass,
+:root[data-ui="test"] .menu-panel,
+:root[data-ui="test"] .hud-glass {
+  background-color: var(--t-sheet) !important;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  border-color: var(--t-rim) !important;
+  border-radius: 14px;
+  box-shadow: inset 0 1px 0 rgba(var(--t-ink), 0.05), var(--t-menu-shadow);
+}
+
+:root[data-ui="test"] [role="menuitem"],
+:root[data-ui="test"] [role="option"] {
+  border-radius: 10px;
+}
+
+:root[data-ui="test"] [role="menuitem"]:not(:disabled):not([aria-disabled="true"]):hover,
+:root[data-ui="test"] [role="menuitem"]:not(:disabled):not([aria-disabled="true"]):focus-visible,
+:root[data-ui="test"] .menu-row-active {
+  background: var(--t-overlay) !important;
+  color: var(--foreground) !important;
+  box-shadow: none;
+  outline: none;
+}
+
+:root[data-ui="test"] [role="menuitem"][data-danger]:not(:disabled):hover,
+:root[data-ui="test"] [role="menuitem"][data-danger]:not(:disabled):focus-visible {
+  background: rgba(253, 47, 59, 0.16) !important;
+  color: var(--t-danger-text) !important;
+}
+
+:root[data-ui="test"] .menu-row-active .kbd {
+  background: var(--t-control-active);
+  color: var(--t-text-3);
+}
+
+@keyframes test-menu-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+}
+
+:root[data-ui="test"] .surface-enter {
+  animation: test-menu-in 150ms var(--t-ease-expo) both;
+}
+
+:root[data-ui="test"] .tooltip-enter {
+  animation: test-menu-in 120ms var(--t-ease-expo) both;
+}
+
+:root[data-ui="test"] .kbd {
+  height: 20px;
+  min-width: 20px;
+  border-radius: 4px;
+  background: var(--t-control);
+  box-shadow: inset 0 0 0 1px var(--t-line-strong);
+  color: var(--t-text-3);
+  font-family: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+  font-size: 12px;
+}
+
+/* ---------- toasts: a raised card with a ring, no blur ---------- */
+
+:root[data-ui="test"] .app-toast {
+  border-radius: 14px;
+  padding: 12px 16px;
+  min-height: 40px;
+  background: var(--t-raised);
+  color: var(--foreground);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: 0 0 0 1px var(--t-ring), var(--t-soft-shadow);
+  font-size: 13px;
+  line-height: 18px;
+}
+
+:root[data-ui="test"] .app-toast--error {
+  background: color-mix(in srgb, var(--destructive) 16%, var(--t-raised));
+  color: var(--t-danger-text);
+}
+
+/* ---------- dialogs: a light scrim with a little blur ---------- */
+
+:root[data-ui="test"] .app-scrim {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+:root[data-ui="test"]:not(.dark) .app-scrim {
+  background: rgba(20, 20, 20, 0.12);
+}
+
+:root[data-ui="test"] .scrim-enter {
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+
+:root[data-ui="test"] .modal-panel {
+  border-radius: 20px;
+  border-color: var(--t-ring) !important;
+  background-color: var(--t-canvas) !important;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: var(--t-dialog-shadow);
+}
+
+@keyframes test-sheet-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.965);
+  }
+}
+
+:root[data-ui="test"] .sheet-enter {
+  animation: test-sheet-in 240ms var(--ease) both;
+}
+
+/* ---------- settings: two columns on the canvas, grouped cards one step up ---------- */
+
+:root[data-ui="test"] .settings-panel {
+  border-radius: 14px;
+  border-color: var(--t-ring) !important;
+  background-color: var(--t-canvas) !important;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: var(--t-dialog-shadow);
+  overflow: hidden;
+}
+
+:root[data-ui="test"] .settings-aside {
+  background: var(--t-canvas) !important;
+  border-color: var(--t-line) !important;
+}
+
+:root[data-ui="test"] .settings-card {
+  border-radius: 12px;
+  background: var(--t-surface);
+  box-shadow: none;
+}
+
+:root[data-ui="test"]:not(.dark) .settings-card {
+  box-shadow: inset 0 0 0 1px var(--t-line);
+}
+
+/* ---------- the dock: a flat sheet ---------- */
+
+:root[data-ui="test"] .dock,
+:root[data-ui="test"] .dock--minimal {
+  --dock-panel: var(--t-sheet) !important;
+  --dock-panel-edge: var(--t-rim) !important;
+  --dock-panel-highlight: rgba(var(--t-ink), 0.05) !important;
+  --dock-panel-shadow: var(--t-menu-shadow) !important;
+  --dock-menu: var(--t-sheet) !important;
+}
+
+:root[data-ui="test"] .dock {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+:root[data-ui="test"] .dock .dock-item {
+  color: var(--t-text-3);
+}
+
+:root[data-ui="test"] .dock .dock-item:hover,
+:root[data-ui="test"] .dock .dock-item[data-open],
+:root[data-ui="test"] .dock .dock-item.dock-item--recording {
+  color: var(--foreground);
+}
+
+/* the dock's name tags read like the rail tooltips: a small dark sheet */
+:root[data-ui="test"] .dock .dock-label {
+  border-radius: 8px;
+  background: var(--t-sheet);
+  color: var(--foreground);
+  box-shadow: 0 0 0 1px var(--t-rim), var(--t-menu-shadow);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* ---------- terminal: tabs as filled pills on the frame ---------- */
+
+:root[data-ui="test"] .terminal-tabs-bar,
+:root[data-ui="test"] .terminal-statusbar {
+  background: transparent;
+  border-color: var(--t-line);
+}
+
+/* the terminal sits flat on the card: a hairline, no second shadowed frame */
+:root[data-ui="test"] .terminal-content {
+  border-color: var(--t-line-strong);
+  border-radius: 12px;
+  --terminal-box-bg: var(--terminal-own-background, var(--t-canvas));
+  background: var(--terminal-box-bg);
+  box-shadow: none;
+}
+
+:root[data-ui="test"] .terminal-pane,
+:root[data-ui="test"] .terminal-pane [data-terminal-presentation="terminal"],
+:root[data-ui="test"] .terminal-pane [data-terminal-presentation="terminal"] > .overflow-hidden {
+  background: var(--terminal-own-background, var(--t-canvas));
+}
+
+:root[data-ui="test"] .terminal-pane.is-focused:not(.is-single)::after {
+  border-color: var(--tint);
+  box-shadow: inset 0 0 0 0.5px var(--tint), 0 0 0 1px color-mix(in srgb, var(--tint) 28%, transparent);
+}
+
+:root[data-ui="test"] .terminal-pane-header,
+:root[data-ui="test"] .terminal-surface-menu-toggle {
+  background: var(--t-control);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+:root[data-ui="test"] .terminal-profile-menu,
+:root[data-ui="test"] .terminal-actions-menu,
+:root[data-ui="test"] .terminal-surface-toolbar,
+:root[data-ui="test"] .terminal-output-search {
+  background: var(--t-sheet);
+  border-color: var(--t-rim);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: inset 0 1px 0 rgba(var(--t-ink), 0.05), var(--t-menu-shadow);
+  animation: test-menu-in 150ms var(--t-ease-expo) both;
+}
+
+:root[data-ui="test"] .terminal-divider::after {
+  background: color-mix(in srgb, var(--foreground) 18%, transparent);
+}
+
+:root[data-ui="test"] .terminal-divider:hover::after,
+:root[data-ui="test"] .terminal-divider:focus-visible::after {
+  background: var(--tint);
+}
+
+:root[data-ui="test"] .terminal-tab {
+  border-radius: 8px;
+}
+
+:root[data-ui="test"] .terminal-tab:hover {
+  background: var(--t-control-hover);
+}
+
+:root[data-ui="test"] .terminal-tab.is-active,
+:root[data-ui="test"] .terminal-tab.is-active:hover {
+  background: transparent;
+  color: var(--foreground);
+  box-shadow: inset 0 0 0 1.5px var(--tint);
+}
+
+/* ---------- chat: soft round bubbles, a quiet composer and a solid send disc ---------- */
+
+:root[data-ui="test"] .chat-bubble {
+  border-radius: 22px;
+  padding: 8px 14px;
+  font-size: 14px;
+  line-height: 1.6;
+  letter-spacing: -0.15px;
+}
+
+:root[data-ui="test"] .chat-bubble--user {
+  background: var(--t-raised);
+  color: var(--foreground);
+}
+
+:root[data-ui="test"] .chat-bubble--bot {
+  background: var(--t-surface);
+  color: var(--foreground);
+}
+
+:root[data-ui="test"]:not(.dark) .chat-bubble--user {
+  box-shadow: inset 0 0 0 1px var(--t-line-strong);
+}
+
+:root[data-ui="test"]:not(.dark) .chat-bubble--bot {
+  box-shadow: inset 0 0 0 1px var(--t-line);
+}
+
+@keyframes test-msg-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+  }
+}
+
+:root[data-ui="test"] .chat-bubble--bot {
+  transform-origin: bottom left;
+  animation: test-msg-in 280ms var(--spring) both;
+}
+
+:root[data-ui="test"] .chat-bubble--user {
+  transform-origin: bottom right;
+  animation: test-msg-in 240ms var(--ease) both;
+}
+
+:root[data-ui="test"] .chat-composer {
+  border-radius: 14px;
+  padding: 10px;
+  background: var(--t-surface);
+  border-color: var(--t-line-strong);
+  box-shadow: none;
+}
+
+:root[data-ui="test"] .chat-composer:focus-within {
+  border-color: var(--t-text-4);
+}
+
+:root[data-ui="test"] .chat-composer textarea {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+:root[data-ui="test"] .chat-composer textarea::placeholder {
+  color: var(--t-text-3);
+}
+
+/* the chat timeline rail on the right: short neutral ticks */
+:root[data-ui="test"] .chat-rail-dash {
+  background: var(--t-line-strong);
+}
+
+:root[data-ui="test"] .chat-rail-card {
+  border-radius: 14px;
+  background: var(--t-sheet);
+  border-color: var(--t-rim);
+  box-shadow: inset 0 1px 0 rgba(var(--t-ink), 0.05), var(--t-menu-shadow);
+}
+
+/* ---------- small things ---------- */
+
+:root[data-ui="test"] .unread-dot {
+  background: #ff1e5e;
+}
+
+:root[data-ui="test"] .bot-drop-target {
+  background: var(--t-accent-soft);
+  box-shadow: inset 0 0 0 1px var(--t-accent);
+}
+
+:root[data-ui="test"] .bot-drop-line {
+  background: var(--t-accent);
+}
+
+:root[data-ui="test"] a:not([class]) {
+  color: var(--t-accent-text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-ui="test"] .chat-bubble,
+  :root[data-ui="test"] .surface-enter,
+  :root[data-ui="test"] .tooltip-enter,
+  :root[data-ui="test"] .sheet-enter {
+    animation: none;
+  }
+}

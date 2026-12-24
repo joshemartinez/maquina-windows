@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-pty-background-status"
+description = "Enables the pty_background_status command without any pre-configured scope."
+commands.allow = ["pty_background_status"]
+
+[[permission]]
+identifier = "deny-pty-background-status"
+description = "Denies the pty_background_status command without any pre-configured scope."
+commands.deny = ["pty_background_status"]

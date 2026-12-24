@@ -1,0 +1,12 @@
+[env]
+# bindgen (whisper-rs-sys) needs libclang; install it locally with `pnpm setup:voice` (see README)
+LIBCLANG_PATH = { value = ".toolchain/libclang/clang/native", relative = true }
+# whisper.cpp must use the same static C runtime as the rest of the app (see crt-static below)
+CMAKE_MSVC_RUNTIME_LIBRARY = "MultiThreaded"
+# without this CMake ignores the setting above for projects that declare an old minimum version
+CMAKE_POLICY_DEFAULT_CMP0091 = "NEW"
+
+# sherpa-onnx ships static libraries built against the static C runtime. Build the whole app the same way so
+# the two engines (whisper.cpp and sherpa-onnx) link together; it also removes the VC++ redistributable dependency.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-team-vault-list"
+description = "Enables the team_vault_list command without any pre-configured scope."
+commands.allow = ["team_vault_list"]
+
+[[permission]]
+identifier = "deny-team-vault-list"
+description = "Denies the team_vault_list command without any pre-configured scope."
+commands.deny = ["team_vault_list"]

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-team-skill-remove"
+description = "Enables the team_skill_remove command without any pre-configured scope."
+commands.allow = ["team_skill_remove"]
+
+[[permission]]
+identifier = "deny-team-skill-remove"
+description = "Denies the team_skill_remove command without any pre-configured scope."
+commands.deny = ["team_skill_remove"]

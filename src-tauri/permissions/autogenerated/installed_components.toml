@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-installed-components"
+description = "Enables the installed_components command without any pre-configured scope."
+commands.allow = ["installed_components"]
+
+[[permission]]
+identifier = "deny-installed-components"
+description = "Denies the installed_components command without any pre-configured scope."
+commands.deny = ["installed_components"]

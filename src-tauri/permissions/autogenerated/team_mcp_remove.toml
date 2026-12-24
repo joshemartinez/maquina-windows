@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-team-mcp-remove"
+description = "Enables the team_mcp_remove command without any pre-configured scope."
+commands.allow = ["team_mcp_remove"]
+
+[[permission]]
+identifier = "deny-team-mcp-remove"
+description = "Denies the team_mcp_remove command without any pre-configured scope."
+commands.deny = ["team_mcp_remove"]

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-team-file-preview"
+description = "Enables the team_file_preview command without any pre-configured scope."
+commands.allow = ["team_file_preview"]
+
+[[permission]]
+identifier = "deny-team-file-preview"
+description = "Denies the team_file_preview command without any pre-configured scope."
+commands.deny = ["team_file_preview"]

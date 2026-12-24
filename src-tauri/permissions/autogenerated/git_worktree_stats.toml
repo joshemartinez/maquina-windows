@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-git-worktree-stats"
+description = "Enables the git_worktree_stats command without any pre-configured scope."
+commands.allow = ["git_worktree_stats"]
+
+[[permission]]
+identifier = "deny-git-worktree-stats"
+description = "Denies the git_worktree_stats command without any pre-configured scope."
+commands.deny = ["git_worktree_stats"]

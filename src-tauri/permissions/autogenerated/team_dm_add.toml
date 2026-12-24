@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-team-dm-add"
+description = "Enables the team_dm_add command without any pre-configured scope."
+commands.allow = ["team_dm_add"]
+
+[[permission]]
+identifier = "deny-team-dm-add"
+description = "Denies the team_dm_add command without any pre-configured scope."
+commands.deny = ["team_dm_add"]

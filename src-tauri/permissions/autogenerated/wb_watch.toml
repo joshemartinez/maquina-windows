@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-wb-watch"
+description = "Enables the wb_watch command without any pre-configured scope."
+commands.allow = ["wb_watch"]
+
+[[permission]]
+identifier = "deny-wb-watch"
+description = "Denies the wb_watch command without any pre-configured scope."
+commands.deny = ["wb_watch"]

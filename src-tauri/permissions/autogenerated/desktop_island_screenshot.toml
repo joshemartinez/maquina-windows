@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-desktop-island-screenshot"
+description = "Enables the desktop_island_screenshot command without any pre-configured scope."
+commands.allow = ["desktop_island_screenshot"]
+
+[[permission]]
+identifier = "deny-desktop-island-screenshot"
+description = "Denies the desktop_island_screenshot command without any pre-configured scope."
+commands.deny = ["desktop_island_screenshot"]

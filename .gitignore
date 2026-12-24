@@ -1,0 +1,43 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+src-tauri/extensions/
+src-tauri/extensions-store/
+.DS_Store
+*.log
+.env
+.env.*
+
+src-tauri/.toolchain/
+
+# Instalador y respaldo local de OpenBot (2.6 GB, no versionar)
+openbot-version-anterior/
+.tmp/openbot-reference/
+.tmp/browser-regression/
+.tmp/bot-menu-dist/
+.tmp/vault-tauri-target/
+.tmp/market-quotes-build/
+.tmp/desktop-overlays-dist/
+.tmp/desktop-overlays-preview.png
+.tmp/vault-security-tests/target/
+.tmp/bot-instructions-tests/target/
+.tmp/mcp-catalog-smoke.json
+
+# Instalador portable: compilación y salida
+installer/src-tauri/target/
+installer/src-tauri/gen/
+release/
+
+# Compilaciones Rust y temporales locales de cualquier herramienta
+target/
+.tmp/
+
+# Copias de respaldo / borradores locales (no son parte del build)
+GetBots/
+Workspaces/
+T3R/
+omarchy/
+lazpaint7.3_x86_64.AppImage
+__pycache__/
+*.pyc

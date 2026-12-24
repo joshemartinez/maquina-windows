@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-agent-chat-list-files"
+description = "Enables the agent_chat_list_files command without any pre-configured scope."
+commands.allow = ["agent_chat_list_files"]
+
+[[permission]]
+identifier = "deny-agent-chat-list-files"
+description = "Denies the agent_chat_list_files command without any pre-configured scope."
+commands.deny = ["agent_chat_list_files"]

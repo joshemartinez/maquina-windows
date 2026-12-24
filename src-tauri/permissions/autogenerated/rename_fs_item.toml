@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-rename-fs-item"
+description = "Enables the rename_fs_item command without any pre-configured scope."
+commands.allow = ["rename_fs_item"]
+
+[[permission]]
+identifier = "deny-rename-fs-item"
+description = "Denies the rename_fs_item command without any pre-configured scope."
+commands.deny = ["rename_fs_item"]

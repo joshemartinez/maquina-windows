@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instalar Maquina</title>
+<style>
+  /* Maquina's interface: Geist, the Cristal palette, capsule buttons, springy entrances. */
+  @font-face { font-family: "Geist"; src: url("fonts/Geist.ttf") format("truetype"); font-weight: 100 900; }
+
+  :root {
+    color-scheme: light;
+    --background: #f5f5f7; --foreground: #1d1d1f; --card: #ffffff; --muted-foreground: #6e6e73;
+    --border: rgba(0, 0, 0, 0.08); --input: rgba(0, 0, 0, 0.11); --tint: #1d1d1f; --tint-ink: #ffffff;
+    --success: #1e9e4a; --destructive: #e5372b; --focus: #0a84ff;
+    --shadow-md: 0 2px 4px rgba(0, 0, 0, 0.04), 0 12px 28px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 0 0 0.5px rgba(0, 0, 0, 0.06), 0 24px 64px rgba(0, 0, 0, 0.2);
+    --ease: cubic-bezier(0.22, 0.8, 0.24, 1); --spring: cubic-bezier(0.3, 1.3, 0.5, 1);
+  }
+  /* The theme is chosen before paint (head script): the system's, or the one picked with the titlebar button. */
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --background: #000000; --foreground: #f5f5f7; --card: #1c1c1e; --muted-foreground: #98989d;
+    --border: rgba(255, 255, 255, 0.10); --input: rgba(255, 255, 255, 0.14); --tint: #f5f5f7; --tint-ink: #000000;
+    --success: #32d74b; --destructive: #ff453a;
+    --shadow-md: 0 0 0 0.5px rgba(255, 255, 255, 0.08), 0 14px 32px rgba(0, 0, 0, 0.55);
+    --shadow-lg: 0 0 0 0.5px rgba(255, 255, 255, 0.12), 0 28px 70px rgba(0, 0, 0, 0.75);
+  }
+  ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+  ::view-transition-new(root) { z-index: 2; }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; }
+  body {
+    font: 13px/1.45 "Geist", "Segoe UI", system-ui, sans-serif; color: var(--foreground); background: var(--background);
+    -webkit-font-smoothing: antialiased; user-select: none; cursor: default;
+  }
+
+  .titlebar { position: fixed; inset: 0 0 auto 0; height: 40px; display: flex; justify-content: flex-end; align-items: center; padding: 0 8px; z-index: 5; }
+  .titlebar .controls { display: flex; gap: 2px; }
+  .win-btn {
+    width: 30px; height: 26px; border: 0; border-radius: 8px; background: transparent; color: var(--muted-foreground);
+    display: grid; place-items: center; transition: background-color .2s var(--ease), color .2s var(--ease);
+  }
+  .win-btn:hover:not(:disabled) { background: color-mix(in srgb, var(--foreground) 8%, transparent); color: var(--foreground); }
+  .win-btn.close:hover:not(:disabled) { background: var(--destructive); color: #fff; }
+  .win-btn:disabled { opacity: .3; }
+  .theme-btn svg { transition: transform .5s var(--spring), opacity .2s var(--ease); }
+  .theme-btn .sun, :root[data-theme="dark"] .theme-btn .moon { display: none; }
+  :root[data-theme="dark"] .theme-btn .sun { display: block; }
+  .theme-btn:active svg { transform: rotate(-30deg) scale(.86); }
+  .titlebar .sep { width: 1px; height: 14px; margin: 0 4px; background: var(--border); align-self: center; }
+
+  main { height: 100%; padding: 46px 40px 28px; display: flex; flex-direction: column; }
+  .view { display: none; flex: 1; flex-direction: column; min-height: 0; }
+  .view.active { display: flex; animation: view-in 560ms var(--ease) both; }
+  .view.active > * { animation: rise 560ms var(--ease) backwards; }
+  .view.active > :nth-child(2) { animation-delay: 40ms; }
+  .view.active > :nth-child(3) { animation-delay: 80ms; }
+  .view.active > :nth-child(4) { animation-delay: 120ms; }
+  @keyframes view-in { from { opacity: 0; } }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+
+  .hero { display: flex; align-items: center; gap: 16px; margin-bottom: 22px; }
+  .logo { width: 60px; height: 60px; border-radius: 15px; box-shadow: var(--shadow-md); flex: none; }
+  h1 { margin: 0; font-size: 22px; font-weight: 650; letter-spacing: -0.02em; }
+  .sub { margin: 2px 0 0; color: var(--muted-foreground); font-size: 12.5px; }
+
+  .card { background: var(--card); border-radius: 16px; box-shadow: var(--shadow-md); overflow: hidden; }
+  .field { padding: 14px 16px 15px; }
+  .label { font-size: 11.5px; font-weight: 550; color: var(--muted-foreground); margin-bottom: 8px; }
+  .section-label { margin: 0; padding: 8px 16px; border-top: 1px solid var(--border); }
+  .path-row { display: flex; gap: 8px; }
+  .input {
+    flex: 1; min-width: 0; height: 32px; border-radius: 10px; border: 1px solid transparent; padding: 0 11px;
+    font: inherit; font-size: 12.5px; color: var(--foreground); background: color-mix(in srgb, var(--foreground) 6%, transparent);
+    outline: none; user-select: text; transition: border-color .2s var(--ease), background-color .2s var(--ease);
+  }
+  .input:focus { border-color: var(--focus); background: transparent; }
+  .row {
+    width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 42px; padding: 0 16px;
+    border: 0; border-top: 1px solid var(--border); background: transparent; color: inherit; font: inherit; text-align: left;
+  }
+  .row:hover { background: color-mix(in srgb, var(--foreground) 3%, transparent); }
+
+  .switch { position: relative; width: 38px; height: 22px; padding: 2px; border-radius: 999px; flex: none;
+    background: color-mix(in srgb, var(--foreground) 16%, transparent); transition: background-color .3s var(--ease); }
+  .switch[data-on="true"] { background: var(--success); }
+  .knob { display: block; width: 18px; height: 18px; border-radius: 999px; background: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .25); transition: transform .35s var(--spring), width .2s var(--ease); }
+  .switch[data-on="true"] .knob { transform: translateX(16px); }
+  .row:active .knob { width: 22px; }
+  .row:active .switch[data-on="true"] .knob { transform: translateX(12px); }
+
+  .note { min-height: 20px; margin: 12px 2px 0; font-size: 12px; color: var(--muted-foreground); display: flex; gap: 6px; align-items: center; }
+  .note.warn { color: var(--destructive); }
+
+  .actions { margin-top: auto; display: flex; justify-content: flex-end; align-items: center; gap: 8px; }
+  .btn {
+    height: 34px; padding: 0 18px; border-radius: 999px; border: 0; font: inherit; font-size: 13px; font-weight: 550;
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px; white-space: nowrap;
+    transition: filter .2s var(--ease), background-color .2s var(--ease), scale .25s var(--spring), opacity .2s;
+  }
+  .btn:active:not(:disabled) { scale: 0.96; }
+  .btn:disabled { opacity: .4; }
+  .btn-tint { background: var(--tint); color: var(--tint-ink); }
+  .btn-tint:hover:not(:disabled) { filter: brightness(1.08); }
+  .btn-soft { background: color-mix(in srgb, var(--foreground) 8%, transparent); color: var(--foreground); }
+  .btn-soft:hover:not(:disabled) { background: color-mix(in srgb, var(--foreground) 13%, transparent); }
+  .btn-sm { height: 32px; padding: 0 14px; font-size: 12.5px; }
+  .btn:focus-visible, .row:focus-visible, .win-btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+  .progress-card { padding: 22px 20px; }
+  .phase { display: flex; justify-content: space-between; align-items: baseline; font-size: 12.5px; margin-bottom: 12px; }
+  .phase b { font-weight: 550; }
+  .phase span { color: var(--muted-foreground); font-size: 20px; font-weight: 600; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+  .bar { position: relative; height: 10px; border-radius: 999px; overflow: hidden; background: color-mix(in srgb, var(--foreground) 10%, transparent); }
+  .bar i { position: relative; display: block; height: 100%; width: 0; min-width: 10px; border-radius: inherit; background: var(--tint); overflow: hidden; }
+  /* a light sweeping across the filled part while work is under way */
+  .bar i::after { content: ""; position: absolute; inset: 0; transform: translateX(-100%);
+    background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--tint-ink) 38%, transparent), transparent);
+    animation: sweep 1.3s var(--ease) infinite; }
+  .bar.complete i { background: var(--success); transition: background-color .35s var(--ease); }
+  .bar.complete i::after { animation: none; opacity: 0; }
+  /* closing Maquina before updating: no amount to show, a segment travels instead */
+  .bar.indeterminate i { position: absolute; inset: 0 auto 0 0; width: 34% !important; animation: travel 1.25s var(--ease) infinite; }
+  @keyframes sweep { to { transform: translateX(100%); } }
+  @keyframes travel { from { transform: translateX(-100%); } to { transform: translateX(300%); } }
+  .where { margin-top: 12px; font-size: 11.5px; color: var(--muted-foreground); word-break: break-all; }
+
+  .done { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 6px; }
+  .check { width: 62px; height: 62px; border-radius: 999px; background: color-mix(in srgb, var(--success) 16%, transparent);
+    color: var(--success); display: grid; place-items: center; margin-bottom: 10px; animation: pop 600ms var(--spring) both 120ms; }
+  .check.fail { background: color-mix(in srgb, var(--destructive) 14%, transparent); color: var(--destructive); }
+  @keyframes pop { from { opacity: 0; transform: scale(.6); } }
+  .done p { margin: 0; color: var(--muted-foreground); max-width: 440px; word-break: break-word; }
+
+  .scrim { position: fixed; inset: 0; z-index: 10; display: none; place-items: center; padding: 24px;
+    background: rgba(0, 0, 0, .32); -webkit-backdrop-filter: blur(10px) saturate(140%); backdrop-filter: blur(10px) saturate(140%); }
+  .scrim.open { display: grid; animation: view-in 300ms ease both; }
+  .sheet { width: 100%; max-width: 420px; background: var(--card); border-radius: 18px; box-shadow: var(--shadow-lg); padding: 20px; animation: sheet-in 520ms var(--spring) both; }
+  @keyframes sheet-in { from { opacity: 0; transform: translateY(24px) scale(.92); } }
+  .sheet h2 { margin: 0 0 6px; font-size: 15px; font-weight: 650; }
+  .sheet p { margin: 0 0 18px; color: var(--muted-foreground); }
+
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+<script>
+  // Before the first paint, so the window never flashes the other theme.
+  (() => {
+    let saved = null;
+    try { saved = localStorage.getItem("maquina-installer-theme"); } catch {}
+    const system = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.dataset.theme = saved === "light" || saved === "dark" ? saved : system;
+  })();
+</script>
+</head>
+<body>
+  <div class="titlebar" data-tauri-drag-region>
+    <div class="controls">
+      <button class="win-btn theme-btn" id="theme">
+        <svg class="moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.8 6.8 0 0 0 10.7 10.7z"/></svg>
+        <svg class="sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+      </button>
+      <span class="sep"></span>
+      <button class="win-btn" id="minimize" data-i18n-title="minimize" tabindex="-1">
+        <svg width="10" height="10" viewBox="0 0 10 10"><path d="M1.5 5h7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+      </button>
+      <button class="win-btn close" id="close" data-i18n-title="close" tabindex="-1">
+        <svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 2l6 6M8 2l-6 6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <main>
+    <!-- 1. where -->
+    <section class="view active" id="view-choose">
+      <div class="hero" data-tauri-drag-region>
+        <img class="logo" src="logo.png" alt="">
+        <div>
+          <h1 data-i18n="title"></h1>
+          <p class="sub" id="meta"></p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="field">
+          <div class="label" data-i18n="folder"></div>
+          <div class="path-row">
+            <input class="input" id="path" spellcheck="false" autocomplete="off">
+            <button class="btn btn-soft btn-sm" id="browse" data-i18n="browse"></button>
+          </div>
+        </div>
+        <div role="group" aria-labelledby="components-label">
+          <h2 class="label section-label" id="components-label" data-i18n="components"></h2>
+          <button type="button" class="row" role="switch" aria-checked="true" data-toggle="terminal"><span data-i18n="terminal"></span><span class="switch" data-on="true" aria-hidden="true"><span class="knob"></span></span></button>
+          <button type="button" class="row" role="switch" aria-checked="true" data-toggle="spaces"><span data-i18n="spaces"></span><span class="switch" data-on="true" aria-hidden="true"><span class="knob"></span></span></button>
+          <button type="button" class="row" role="switch" aria-checked="true" data-toggle="bots"><span data-i18n="bots"></span><span class="switch" data-on="true" aria-hidden="true"><span class="knob"></span></span></button>
+        </div>
+        <h2 class="label section-label" data-i18n="shortcutOptions"></h2>
+        <button type="button" class="row" role="switch" aria-checked="true" data-toggle="desktop"><span data-i18n="desktop"></span><span class="switch" data-on="true" aria-hidden="true"><span class="knob"></span></span></button>
+        <button type="button" class="row" role="switch" aria-checked="true" data-toggle="startMenu"><span data-i18n="startMenu"></span><span class="switch" data-on="true" aria-hidden="true"><span class="knob"></span></span></button>
+      </div>
+      <div class="note" id="note" role="status"></div>
+      <div class="actions">
+        <button class="btn btn-tint" id="install" data-i18n="install" disabled></button>
+      </div>
+    </section>
+
+    <!-- 2. installing -->
+    <section class="view" id="view-progress">
+      <div class="hero">
+        <img class="logo" src="logo.png" alt="">
+        <div>
+          <h1 id="progress-title" data-i18n="installing"></h1>
+          <p class="sub" data-i18n="installingSub"></p>
+        </div>
+      </div>
+      <div class="card progress-card">
+        <div class="phase"><b id="phase"></b><span id="percent">0 %</span></div>
+        <div class="bar" id="bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="bar"></i></div>
+        <div class="where" id="where"></div>
+      </div>
+    </section>
+
+    <!-- 3. finished (or failed) -->
+    <section class="view" id="view-done">
+      <div class="done">
+        <div class="check" id="result-icon"></div>
+        <h1 id="result-title"></h1>
+        <p id="result-text"></p>
+      </div>
+      <div class="actions" id="result-actions"></div>
+    </section>
+  </main>
+
+  <div class="scrim" id="running">
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="running-title">
+      <h2 id="running-title" data-i18n="runningTitle"></h2>
+      <p data-i18n="runningText"></p>
+      <div class="actions">
+        <button class="btn btn-soft btn-sm" id="running-cancel" data-i18n="cancel"></button>
+        <button class="btn btn-tint btn-sm" id="running-close" data-i18n="closeAndInstall"></button>
+      </div>
+    </div>
+  </div>
+
+<script>
+const T = {
+  es: {
+    components: "Componentes", terminal: "Terminal", spaces: "Espacios", bots: "Bots",
+    shortcutOptions: "Accesos directos", chooseComponent: "Activa al menos un componente.",
+    title: "Instalar Maquina", meta: "Versión {v} · {size}", folder: "Carpeta de instalación", browse: "Cambiar…",
+    pickTitle: "Elige dónde instalar Maquina", desktop: "Acceso directo en el escritorio", startMenu: "Acceso en el menú Inicio",
+    install: "Instalar", update: "Actualizar", installing: "Instalando Maquina", installingSub: "Esto tarda unos segundos.",
+    prepare: "Preparando…", copy: "Copiando Maquina…", shortcuts: "Creando accesos directos…", register: "Registrando la aplicación…", finish: "Listo",
+    existing: "Ya hay una instalación en esta carpeta: se actualizará.", invalidPath: "Escribe una ruta completa, por ejemplo C:\\Programas\\Maquina.",
+    doneTitle: "Maquina está instalada", doneText: "Se instaló en {dir}.", open: "Abrir Maquina", close: "Cerrar", retry: "Reintentar", back: "Atrás",
+    failTitle: "No se pudo instalar", errPermission: "No hay permiso para escribir en esta carpeta. Elige otra o abre el instalador como administrador.",
+    errDisk: "No queda espacio suficiente en el disco.", errInUse: "Maquina sigue abierta y no se pudo reemplazar. Ciérrala e inténtalo de nuevo.",
+    errInvalid: "La ruta no es válida.", errOther: "Ocurrió un error inesperado: {detail}",
+    runningTitle: "Maquina está abierta", runningText: "Para actualizarla hay que cerrarla. Tus terminales siguen funcionando en segundo plano y se recuperan al volver a abrirla.",
+    cancel: "Cancelar", closeAndInstall: "Cerrar Maquina e instalar", minimize: "Minimizar",
+    updating: "Actualizando Maquina", closing: "Cerrando Maquina…", write: "Guardando en el disco…",
+    doneTitleUpdate: "Maquina está actualizada", doneTextUpdate: "Se actualizó en {dir}.", themeLight: "Modo claro", themeDark: "Modo oscuro",
+  },
+  en: {
+    components: "Components", terminal: "Terminal", spaces: "Spaces", bots: "Bots",
+    shortcutOptions: "Shortcuts", chooseComponent: "Turn on at least one component.",
+    title: "Install Maquina", meta: "Version {v} · {size}", folder: "Install folder", browse: "Change…",
+    pickTitle: "Choose where to install Maquina", desktop: "Desktop shortcut", startMenu: "Start menu shortcut",
+    install: "Install", update: "Update", installing: "Installing Maquina", installingSub: "This takes a few seconds.",
+    prepare: "Preparing…", copy: "Copying Maquina…", shortcuts: "Creating shortcuts…", register: "Registering the app…", finish: "Done",
+    existing: "Maquina is already installed in this folder: it will be updated.", invalidPath: "Type a full path, for example C:\\Programs\\Maquina.",
+    doneTitle: "Maquina is installed", doneText: "It was installed in {dir}.", open: "Open Maquina", close: "Close", retry: "Try again", back: "Back",
+    failTitle: "Could not install", errPermission: "There is no permission to write to this folder. Choose another one or run the installer as administrator.",
+    errDisk: "There is not enough disk space.", errInUse: "Maquina is still open and could not be replaced. Close it and try again.",
+    errInvalid: "The path is not valid.", errOther: "Something unexpected went wrong: {detail}",
+    runningTitle: "Maquina is open", runningText: "It has to close to be updated. Your terminals keep running in the background and come back when you open it again.",
+    cancel: "Cancel", closeAndInstall: "Close Maquina and install", minimize: "Minimize",
+    updating: "Updating Maquina", closing: "Closing Maquina…", write: "Saving to disk…",
+    doneTitleUpdate: "Maquina is up to date", doneTextUpdate: "It was updated in {dir}.", themeLight: "Light mode", themeDark: "Dark mode",
+  },
+  zh: {
+    components: "组件", terminal: "终端", spaces: "工作区", bots: "机器人",
+    shortcutOptions: "快捷方式", chooseComponent: "请至少启用一个组件。",
+    title: "安装 Maquina", meta: "版本 {v} · {size}", folder: "安装文件夹", browse: "更改…",
+    pickTitle: "选择 Maquina 的安装位置", desktop: "桌面快捷方式", startMenu: "开始菜单快捷方式",
+    install: "安装", update: "更新", installing: "正在安装 Maquina", installingSub: "只需几秒钟。",
+    prepare: "正在准备…", copy: "正在复制 Maquina…", shortcuts: "正在创建快捷方式…", register: "正在注册应用…", finish: "完成",
+    existing: "此文件夹中已安装 Maquina：将进行更新。", invalidPath: "请输入完整路径，例如 C:\\Programs\\Maquina。",
+    doneTitle: "Maquina 已安装", doneText: "已安装到 {dir}。", open: "打开 Maquina", close: "关闭", retry: "重试", back: "返回",
+    failTitle: "无法安装", errPermission: "没有写入此文件夹的权限。请选择其他文件夹，或以管理员身份运行安装程序。",
+    errDisk: "磁盘空间不足。", errInUse: "Maquina 仍在运行，无法替换。请关闭后重试。",
+    errInvalid: "路径无效。", errOther: "发生意外错误：{detail}",
+    runningTitle: "Maquina 正在运行", runningText: "需要关闭后才能更新。你的终端会在后台继续运行，重新打开后即可恢复。",
+    cancel: "取消", closeAndInstall: "关闭 Maquina 并安装", minimize: "最小化",
+    updating: "正在更新 Maquina", closing: "正在关闭 Maquina…", write: "正在写入磁盘…",
+    doneTitleUpdate: "Maquina 已更新", doneTextUpdate: "已更新到 {dir}。", themeLight: "浅色模式", themeDark: "深色模式",
+  },
+};
+const lang = (navigator.language || "es").slice(0, 2).toLowerCase();
+const L = T[lang] || T.es;
+document.documentElement.lang = T[lang] ? lang : "es";
+const t = (key, vars = {}) => (L[key] ?? T.es[key] ?? key).replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? "");
+document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
+document.querySelectorAll("[data-i18n-title]").forEach((el) => { el.title = t(el.dataset.i18nTitle); el.setAttribute("aria-label", el.title); });
+
+const { invoke } = window.__TAURI__.core;
+const { listen } = window.__TAURI__.event;
+const win = window.__TAURI__.window.getCurrentWindow();
+const $ = (id) => document.getElementById(id);
+const options = { desktop: true, startMenu: true };
+const components = { terminal: true, spaces: true, bots: true };
+let selectionPath;
+let pathStatus;
+let busy = false;
+let updating = false;
+
+$("minimize").onclick = () => win.minimize();
+$("close").onclick = () => { if (!busy) win.close(); };
+
+// ------------------------------------------------------------------ light / dark
+const THEME_KEY = "maquina-installer-theme";
+const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+
+function labelThemeButton() {
+  const dark = document.documentElement.dataset.theme === "dark";
+  const label = t(dark ? "themeLight" : "themeDark");
+  $("theme").title = label;
+  $("theme").setAttribute("aria-label", label);
+}
+
+function applyTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  labelThemeButton();
+}
+
+$("theme").onclick = () => {
+  const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  try { localStorage.setItem(THEME_KEY, next); } catch {}
+  if (!document.startViewTransition || reducedMotion.matches) { applyTheme(next); return; }
+  // the new theme spreads out from the button
+  const r = $("theme").getBoundingClientRect();
+  const x = r.left + r.width / 2, y = r.top + r.height / 2;
+  const radius = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+  document.startViewTransition(() => applyTheme(next)).ready.then(() => {
+    document.documentElement.animate(
+      { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${radius}px at ${x}px ${y}px)`] },
+      { duration: 560, easing: "cubic-bezier(0.22, 0.8, 0.24, 1)", pseudoElement: "::view-transition-new(root)" },
+    );
+  }).catch(() => {});
+};
+
+// Without a choice of its own, the window keeps following Windows.
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => {
+  let saved = null;
+  try { saved = localStorage.getItem(THEME_KEY); } catch {}
+  if (saved !== "light" && saved !== "dark") applyTheme(e.matches ? "dark" : "light");
+});
+labelThemeButton();
+
+function show(view) {
+  document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.id === `view-${view}`));
+}
+
+function formatSize(bytes) {
+  const mb = bytes / (1024 * 1024);
+  return `${mb >= 100 ? Math.round(mb) : mb.toFixed(1)} MB`;
+}
+
+const switches = document.querySelectorAll("[data-toggle]");
+function drawSwitches() {
+  for (const row of switches) {
+    const key = row.dataset.toggle;
+    const checked = String(components[key] ?? options[key]);
+    row.setAttribute("aria-checked", checked);
+    row.querySelector(".switch").dataset.on = checked;
+  }
+}
+
+function hasComponents() {
+  return Object.values(components).some(Boolean);
+}
+
+function drawStatus() {
+  const note = $("note");
+  const selected = hasComponents();
+  const invalid = pathStatus?.valid === false;
+  note.classList.toggle("warn", !selected || invalid);
+  note.textContent = !selected ? t("chooseComponent") : invalid ? t("invalidPath") : pathStatus?.existing ? t("existing") : "";
+  $("install").textContent = pathStatus?.existing ? t("update") : t("install");
+  $("install").disabled = !pathStatus?.valid || !selected;
+}
+
+switches.forEach((row) => {
+  row.onclick = () => {
+    const key = row.dataset.toggle;
+    const selection = key in components ? components : options;
+    selection[key] = !selection[key];
+    drawSwitches();
+    drawStatus();
+  };
+});
+
+let checkSeq = 0;
+async function refreshStatus() {
+  const seq = ++checkSeq;
+  const dir = $("path").value.trim();
+  const status = await invoke("status", { dir });
+  if (seq !== checkSeq || dir !== $("path").value.trim()) return;
+  if (status.valid && dir !== selectionPath) {
+    selectionPath = dir;
+    if (status.existing) {
+      Object.assign(components, status.components);
+      drawSwitches();
+    }
+  }
+  pathStatus = status;
+  drawStatus();
+  return status;
+}
+
+let typing;
+$("path").addEventListener("input", () => {
+  pathStatus = undefined;
+  drawStatus();
+  clearTimeout(typing);
+  typing = setTimeout(refreshStatus, 250);
+});
+
+$("browse").onclick = async () => {
+  const picked = await invoke("pick_folder", { current: $("path").value, title: t("pickTitle") });
+  if (picked) { $("path").value = picked; refreshStatus(); }
+};
+
+$("install").onclick = async () => {
+  if (busy || !hasComponents()) return;
+  const status = await refreshStatus();
+  if (busy || !status?.valid || !hasComponents()) return;
+  if (status.running > 0) { $("running").classList.add("open"); return; }
+  runInstall();
+};
+
+$("running-cancel").onclick = () => $("running").classList.remove("open");
+$("running-close").onclick = () => {
+  $("running").classList.remove("open");
+  runInstall({ closeFirst: true });
+};
+
+// ------------------------------------------------------------------ progress
+// Unpacking Maquina takes well under a second, so the bar is paced: it follows what the installer reports but
+// never fills faster than MIN_FILL_MS, and the phase shown is the one the bar has reached, not the one the
+// installer is already on. The same value goes to the taskbar button.
+const MIN_FILL_MS = 2400;
+const bar = { target: 0, shown: 0, phases: [], last: 0, raf: 0, pct: -1, waiting: [] };
+
+function taskbar(state) { win.setProgressBar(state).catch(() => {}); }
+
+function resetBar(phase) {
+  cancelAnimationFrame(bar.raf);
+  Object.assign(bar, { target: 0, shown: 0, phases: [[0, phase]], last: 0, raf: 0, pct: -1, waiting: [] });
+  $("bar-track").classList.remove("complete", "indeterminate");
+  drawBar();
+}
+
+function reportProgress(phase, value) {
+  if (value < bar.target) return;
+  bar.target = Math.min(1, value);
+  if (bar.phases[bar.phases.length - 1][1] !== phase) bar.phases.push([bar.target, phase]);
+  if (!bar.raf) bar.raf = requestAnimationFrame(stepBar);
+}
+
+function stepBar(now) {
+  const dt = bar.last ? Math.min(64, now - bar.last) : 16;
+  bar.last = now;
+  const gap = bar.target - bar.shown;
+  // eases into what was reported, at most at the paced speed
+  bar.shown += Math.min(gap, Math.max(dt / MIN_FILL_MS * 0.35, gap * 0.12), dt / MIN_FILL_MS);
+  if (bar.target - bar.shown < 0.0005) bar.shown = bar.target;
+  drawBar();
+  if (bar.shown < bar.target) { bar.raf = requestAnimationFrame(stepBar); return; }
+  bar.raf = 0;
+  bar.last = 0;
+  if (bar.shown >= 1) bar.waiting.splice(0).forEach((resolve) => resolve());
+}
+
+function drawBar() {
+  const pct = Math.floor(bar.shown * 100 + 1e-6);
+  let phase = bar.phases[0]?.[1] ?? "prepare";
+  for (const [from, name] of bar.phases) if (bar.shown + 1e-6 >= from) phase = name;
+  $("phase").textContent = t(phase === "done" ? "finish" : phase);
+  $("bar").style.width = `${bar.shown * 100}%`;
+  if (pct === bar.pct) return;
+  bar.pct = pct;
+  $("percent").textContent = `${pct} %`;
+  $("bar-track").setAttribute("aria-valuenow", String(pct));
+  taskbar({ status: "normal", progress: pct });
+}
+
+/** Resolves once the bar is drawn full. */
+function barFull() {
+  return bar.shown >= 1 ? Promise.resolve() : new Promise((resolve) => bar.waiting.push(resolve));
+}
+
+listen("install-progress", (event) => reportProgress(event.payload.phase, event.payload.progress));
+
+async function runInstall({ closeFirst = false } = {}) {
+  if (busy || !pathStatus?.valid || !hasComponents()) return;
+  const dir = $("path").value.trim();
+  const selection = { ...components };
+  updating = pathStatus.existing;
+  busy = true;
+  $("close").disabled = true;
+  $("where").textContent = dir;
+  $("progress-title").textContent = t(updating ? "updating" : "installing");
+  show("progress");
+  try {
+    if (closeFirst) {
+      resetBar("closing");
+      $("percent").textContent = "";
+      $("bar-track").classList.add("indeterminate");
+      taskbar({ status: "indeterminate" });
+      await invoke("close_maquina", { dir });
+    }
+    resetBar("prepare");
+    await invoke("install", { dir, desktop: options.desktop, startMenu: options.startMenu, components: selection });
+    reportProgress("done", 1);
+    await barFull();
+    $("bar-track").classList.add("complete");
+    taskbar({ status: "none" });
+    await new Promise((r) => setTimeout(r, 650));
+    showSuccess(dir);
+  } catch (error) {
+    cancelAnimationFrame(bar.raf);
+    bar.raf = 0;
+    taskbar({ status: "error", progress: Math.max(bar.pct, 1) });
+    await new Promise((r) => setTimeout(r, 400));
+    taskbar({ status: "none" });
+    showFailure(String(error));
+  } finally {
+    busy = false;
+    $("close").disabled = false;
+  }
+}
+
+function button(label, kind, onClick) {
+  const b = document.createElement("button");
+  b.className = `btn ${kind}`;
+  b.textContent = label;
+  b.onclick = onClick;
+  return b;
+}
+
+const CHECK = '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const CROSS = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg>';
+
+function showSuccess(dir) {
+  $("result-icon").className = "check";
+  $("result-icon").innerHTML = CHECK;
+  $("result-title").textContent = t(updating ? "doneTitleUpdate" : "doneTitle");
+  $("result-text").textContent = t(updating ? "doneTextUpdate" : "doneText", { dir });
+  const open = button(t("open"), "btn-tint", async () => {
+    open.disabled = true;
+    try { await invoke("launch", { dir }); win.close(); }
+    catch (error) { open.disabled = false; showFailure(String(error)); }
+  });
+  $("result-actions").replaceChildren(button(t("close"), "btn-soft", () => win.close()), open);
+  show("done");
+}
+
+function showFailure(code) {
+  const [kind, ...rest] = code.split(":");
+  const messages = { permission: "errPermission", disk: "errDisk", in_use: "errInUse", still_running: "errInUse", invalid: "errInvalid", no_components: "chooseComponent" };
+  $("result-icon").className = "check fail";
+  $("result-icon").innerHTML = CROSS;
+  $("result-title").textContent = t("failTitle");
+  $("result-text").textContent = messages[kind] ? t(messages[kind]) : t("errOther", { detail: rest.join(":") || code });
+  const retry = button(t("retry"), "btn-tint", () => { show("choose"); refreshStatus(); });
+  $("result-actions").replaceChildren(button(t("close"), "btn-soft", () => win.close()), retry);
+  show("done");
+}
+
+(async () => {
+  const info = await invoke("info");
+  $("meta").textContent = t("meta", { v: info.version, size: formatSize(info.size) });
+  $("path").value = info.target;
+  await refreshStatus();
+})();
+
+// Enter confirms what is in front, Esc backs out of the sheet.
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && $("running").classList.contains("open")) $("running-cancel").click();
+  else if (e.key === "Enter" && $("running").classList.contains("open")) $("running-close").click();
+  else if (e.key === "Enter" && $("view-choose").classList.contains("active") && document.activeElement?.tagName !== "BUTTON") $("install").click();
+});
+</script>
+</body>
+</html>

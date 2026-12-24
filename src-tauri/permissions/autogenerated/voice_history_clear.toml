@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-voice-history-clear"
+description = "Enables the voice_history_clear command without any pre-configured scope."
+commands.allow = ["voice_history_clear"]
+
+[[permission]]
+identifier = "deny-voice-history-clear"
+description = "Denies the voice_history_clear command without any pre-configured scope."
+commands.deny = ["voice_history_clear"]

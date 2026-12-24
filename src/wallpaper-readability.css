@@ -1,0 +1,43 @@
+/* Wallpaper can be bright, dark or detailed within the same line of text.
+   Protect the glyphs rather than dimming the image or changing panel opacity. */
+:root[data-wallpaper] {
+  --wallpaper-text-halo: rgb(255, 255, 255);
+  --wallpaper-text-outline:
+    -0.65px 0 0 var(--wallpaper-text-halo),
+    0.65px 0 0 var(--wallpaper-text-halo),
+    0 -0.65px 0 var(--wallpaper-text-halo),
+    0 0.65px 0 var(--wallpaper-text-halo),
+    0 1px 2px var(--wallpaper-text-halo);
+}
+
+:root.dark[data-wallpaper] {
+  --wallpaper-text-halo: rgb(0, 0, 0);
+}
+
+:root[data-wallpaper] body {
+  --muted-foreground: color-mix(in srgb, var(--foreground) 84%, var(--background));
+  text-shadow: var(--wallpaper-text-outline);
+}
+
+/* Fields and portals retain the same protection as ordinary labels and chat. */
+:root[data-wallpaper] :is(input, textarea, select, button) {
+  text-shadow: inherit;
+}
+
+:root[data-wallpaper] :is(.text-neutral-400, .text-neutral-500, .text-neutral-600, .text-neutral-700) {
+  color: var(--muted-foreground);
+}
+
+:root[data-wallpaper] :is(input, textarea)::placeholder {
+  color: var(--muted-foreground);
+  text-shadow: var(--wallpaper-text-outline);
+  opacity: 1;
+}
+
+/* Canvas glyphs do not inherit text-shadow. Filter their transparent drawing
+   surface instead, keeping the terminal background and ANSI colours intact. */
+:root[data-wallpaper] .xterm-screen {
+  text-shadow: none;
+  filter: drop-shadow(0 0 0.75px var(--wallpaper-text-halo))
+          drop-shadow(0 1px 0.75px var(--wallpaper-text-halo));
+}

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-list-detached-workspace-windows"
+description = "Enables the list_detached_workspace_windows command without any pre-configured scope."
+commands.allow = ["list_detached_workspace_windows"]
+
+[[permission]]
+identifier = "deny-list-detached-workspace-windows"
+description = "Denies the list_detached_workspace_windows command without any pre-configured scope."
+commands.deny = ["list_detached_workspace_windows"]

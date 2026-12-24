@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-team-workflow-run"
+description = "Enables the team_workflow_run command without any pre-configured scope."
+commands.allow = ["team_workflow_run"]
+
+[[permission]]
+identifier = "deny-team-workflow-run"
+description = "Denies the team_workflow_run command without any pre-configured scope."
+commands.deny = ["team_workflow_run"]

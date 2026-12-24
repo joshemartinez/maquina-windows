@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-team-queue"
+description = "Enables the team_queue command without any pre-configured scope."
+commands.allow = ["team_queue"]
+
+[[permission]]
+identifier = "deny-team-queue"
+description = "Denies the team_queue command without any pre-configured scope."
+commands.deny = ["team_queue"]

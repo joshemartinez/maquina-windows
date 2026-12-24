@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-team-answer"
+description = "Enables the team_answer command without any pre-configured scope."
+commands.allow = ["team_answer"]
+
+[[permission]]
+identifier = "deny-team-answer"
+description = "Denies the team_answer command without any pre-configured scope."
+commands.deny = ["team_answer"]

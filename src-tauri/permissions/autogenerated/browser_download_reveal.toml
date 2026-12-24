@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-browser-download-reveal"
+description = "Enables the browser_download_reveal command without any pre-configured scope."
+commands.allow = ["browser_download_reveal"]
+
+[[permission]]
+identifier = "deny-browser-download-reveal"
+description = "Denies the browser_download_reveal command without any pre-configured scope."
+commands.deny = ["browser_download_reveal"]

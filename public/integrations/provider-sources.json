@@ -1,0 +1,1188 @@
+{
+  "source": "https://models.dev/api.json",
+  "retrieved": "2026-11-08",
+  "logoSource": "https://models.dev/logos/{provider}.svg",
+  "providers": [
+    {
+      "id": "302ai",
+      "docsUrl": "https://doc.302.ai",
+      "logoSource": "https://models.dev/logos/302ai.svg"
+    },
+    {
+      "id": "abacus",
+      "docsUrl": "https://abacus.ai/help/api",
+      "logoSource": "https://models.dev/logos/abacus.svg"
+    },
+    {
+      "id": "abliteration-ai",
+      "docsUrl": "https://docs.abliteration.ai/models",
+      "logoSource": "https://models.dev/logos/abliteration-ai.svg"
+    },
+    {
+      "id": "above",
+      "docsUrl": "https://above.dev/docs",
+      "logoSource": "https://models.dev/logos/above.svg"
+    },
+    {
+      "id": "agentrouter",
+      "docsUrl": "https://agentrouter.org/docs/opencode.html",
+      "logoSource": "https://models.dev/logos/agentrouter.svg"
+    },
+    {
+      "id": "agnes",
+      "docsUrl": "https://agnes-ai.com/doc",
+      "logoSource": "https://models.dev/logos/agnes.svg"
+    },
+    {
+      "id": "ai-router",
+      "docsUrl": "https://ai-router.dev/openai-compatible-api-gateway/",
+      "logoSource": "https://models.dev/logos/ai-router.svg"
+    },
+    {
+      "id": "aimlapi",
+      "docsUrl": "https://docs.aimlapi.com",
+      "logoSource": "https://models.dev/logos/aimlapi.svg"
+    },
+    {
+      "id": "aiand",
+      "docsUrl": "https://docs.aiand.com/",
+      "logoSource": "https://models.dev/logos/aiand.svg"
+    },
+    {
+      "id": "ai21",
+      "docsUrl": "https://docs.ai21.com/docs/jamba-foundation-models",
+      "logoSource": "https://models.dev/logos/ai21.svg"
+    },
+    {
+      "id": "aihubmix",
+      "docsUrl": "https://docs.aihubmix.com",
+      "logoSource": "https://models.dev/logos/aihubmix.svg"
+    },
+    {
+      "id": "ainetcafe",
+      "docsUrl": "https://ainetcafe.com/k3/guides/",
+      "logoSource": "https://models.dev/logos/ainetcafe.svg"
+    },
+    {
+      "id": "aixy",
+      "docsUrl": "https://docs.aixy-gateway.com/integrations/overview",
+      "logoSource": "https://models.dev/logos/aixy.svg"
+    },
+    {
+      "id": "aki-io",
+      "docsUrl": "https://aki.io/docs/",
+      "logoSource": "https://models.dev/logos/aki-io.svg"
+    },
+    {
+      "id": "alibaba",
+      "docsUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
+      "logoSource": "https://models.dev/logos/alibaba.svg"
+    },
+    {
+      "id": "alibaba-cn",
+      "docsUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
+      "logoSource": "https://models.dev/logos/alibaba-cn.svg"
+    },
+    {
+      "id": "alibaba-coding-plan",
+      "docsUrl": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
+      "logoSource": "https://models.dev/logos/alibaba-coding-plan.svg"
+    },
+    {
+      "id": "alibaba-coding-plan-cn",
+      "docsUrl": "https://help.aliyun.com/zh/model-studio/coding-plan",
+      "logoSource": "https://models.dev/logos/alibaba-coding-plan-cn.svg"
+    },
+    {
+      "id": "alibaba-token-plan",
+      "docsUrl": "https://www.alibabacloud.com/help/en/model-studio/token-plan-overview",
+      "logoSource": "https://models.dev/logos/alibaba-token-plan.svg"
+    },
+    {
+      "id": "alibaba-token-plan-cn",
+      "docsUrl": "https://www.alibabacloud.com/help/zh/model-studio/token-plan-overview",
+      "logoSource": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/alibaba.svg"
+    },
+    {
+      "id": "amazon-bedrock",
+      "docsUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
+      "logoSource": "https://models.dev/logos/amazon-bedrock.svg"
+    },
+    {
+      "id": "ambient",
+      "docsUrl": "https://ambient.xyz",
+      "logoSource": "https://models.dev/logos/ambient.svg"
+    },
+    {
+      "id": "amd",
+      "docsUrl": "https://developer.amd.com.cn/radeon/tokenfactory",
+      "logoSource": "https://models.dev/logos/amd.svg"
+    },
+    {
+      "id": "anthropic",
+      "docsUrl": "https://docs.anthropic.com/en/docs/about-claude/models",
+      "logoSource": "https://models.dev/logos/anthropic.svg"
+    },
+    {
+      "id": "anyapi",
+      "docsUrl": "https://docs.anyapi.ai",
+      "logoSource": "https://models.dev/logos/anyapi.svg"
+    },
+    {
+      "id": "arcee",
+      "docsUrl": "https://docs.arcee.ai",
+      "logoSource": "https://models.dev/logos/arcee.svg"
+    },
+    {
+      "id": "atomic-chat",
+      "docsUrl": "https://atomic.chat",
+      "logoSource": "https://models.dev/logos/atomic-chat.svg"
+    },
+    {
+      "id": "auriko",
+      "docsUrl": "https://docs.auriko.ai",
+      "logoSource": "https://models.dev/logos/auriko.svg"
+    },
+    {
+      "id": "azure",
+      "docsUrl": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models",
+      "logoSource": "https://models.dev/logos/azure.svg"
+    },
+    {
+      "id": "azure-cognitive-services",
+      "docsUrl": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models",
+      "logoSource": "https://models.dev/logos/azure-cognitive-services.svg"
+    },
+    {
+      "id": "bailing",
+      "docsUrl": "https://alipaytbox.yuque.com/sxs0ba/ling/intro",
+      "logoSource": "https://models.dev/logos/bailing.svg"
+    },
+    {
+      "id": "baseten",
+      "docsUrl": "https://docs.baseten.co/inference/model-apis/overview",
+      "logoSource": "https://models.dev/logos/baseten.svg"
+    },
+    {
+      "id": "bee",
+      "docsUrl": "https://bee.heossi.com/docs/sdks",
+      "logoSource": "https://models.dev/logos/bee.svg"
+    },
+    {
+      "id": "berget",
+      "docsUrl": "https://api.berget.ai",
+      "logoSource": "https://models.dev/logos/berget.svg"
+    },
+    {
+      "id": "blueclaw",
+      "docsUrl": "https://blueclaw.network",
+      "logoSource": "https://models.dev/logos/blueclaw.svg"
+    },
+    {
+      "id": "bothub",
+      "docsUrl": "https://bothub.ru/models",
+      "logoSource": "https://models.dev/logos/bothub.svg"
+    },
+    {
+      "id": "boundless",
+      "docsUrl": "https://inference.boundless.network/models",
+      "logoSource": "https://models.dev/logos/boundless.svg"
+    },
+    {
+      "id": "cerebras",
+      "docsUrl": "https://inference-docs.cerebras.ai/models/overview",
+      "logoSource": "https://models.dev/logos/cerebras.svg"
+    },
+    {
+      "id": "hyper",
+      "docsUrl": "https://hyper.charm.land",
+      "logoSource": "https://models.dev/logos/hyper.svg"
+    },
+    {
+      "id": "chutes",
+      "docsUrl": "https://llm.chutes.ai/v1/models",
+      "logoSource": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/chutes.svg"
+    },
+    {
+      "id": "clarifai",
+      "docsUrl": "https://docs.clarifai.com/compute/inference/",
+      "logoSource": "https://models.dev/logos/clarifai.svg"
+    },
+    {
+      "id": "claudinio",
+      "docsUrl": "https://claudin.io",
+      "logoSource": "https://models.dev/logos/claudinio.svg"
+    },
+    {
+      "id": "cline-pass",
+      "docsUrl": "https://docs.cline.bot/getting-started/clinepass",
+      "logoSource": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/cline.svg"
+    },
+    {
+      "id": "cloudferro-sherlock",
+      "docsUrl": "https://docs.sherlock.cloudferro.com/",
+      "logoSource": "https://models.dev/logos/cloudferro-sherlock.svg"
+    },
+    {
+      "id": "cloudflare-ai-gateway",
+      "docsUrl": "https://developers.cloudflare.com/ai-gateway/",
+      "logoSource": "https://models.dev/logos/cloudflare-ai-gateway.svg"
+    },
+    {
+      "id": "cloudflare-workers-ai",
+      "docsUrl": "https://developers.cloudflare.com/workers-ai/models/",
+      "logoSource": "https://models.dev/logos/cloudflare-workers-ai.svg"
+    },
+    {
+      "id": "cohere",
+      "docsUrl": "https://docs.cohere.com/docs/models",
+      "logoSource": "https://models.dev/logos/cohere.svg"
+    },
+    {
+      "id": "commandcode",
+      "docsUrl": "https://commandcode.ai/docs/provider",
+      "logoSource": "https://models.dev/logos/commandcode.svg"
+    },
+    {
+      "id": "coralbricks",
+      "docsUrl": "https://www.coralbricks.ai/docs",
+      "logoSource": "https://models.dev/logos/coralbricks.svg"
+    },
+    {
+      "id": "wandb",
+      "docsUrl": "https://docs.wandb.ai/inference",
+      "logoSource": "https://models.dev/logos/wandb.svg"
+    },
+    {
+      "id": "cortecs",
+      "docsUrl": "https://api.cortecs.ai/v1/models",
+      "logoSource": "https://cortecs.ai/"
+    },
+    {
+      "id": "crossmodel",
+      "docsUrl": "https://www.crossmodel.ai/docs",
+      "logoSource": "https://models.dev/logos/crossmodel.svg"
+    },
+    {
+      "id": "crusoe",
+      "docsUrl": "https://docs.crusoecloud.com/managed-inference/overview",
+      "logoSource": "https://models.dev/logos/crusoe.svg"
+    },
+    {
+      "id": "drun",
+      "docsUrl": "https://www.d.run",
+      "logoSource": "https://models.dev/logos/drun.svg"
+    },
+    {
+      "id": "daoxe",
+      "docsUrl": "https://daoxe.com/pricing",
+      "logoSource": "https://models.dev/logos/daoxe.svg"
+    },
+    {
+      "id": "databricks",
+      "docsUrl": "https://docs.databricks.com/aws/en/machine-learning/foundation-models/",
+      "logoSource": "https://models.dev/logos/databricks.svg"
+    },
+    {
+      "id": "deepinfra",
+      "docsUrl": "https://deepinfra.com/models",
+      "logoSource": "https://models.dev/logos/deepinfra.svg"
+    },
+    {
+      "id": "deepseek",
+      "docsUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+      "logoSource": "https://raw.githubusercontent.com/deepseek-ai/deepseek-harness/master/apps/web/public/favicon.svg"
+    },
+    {
+      "id": "llmgateway",
+      "docsUrl": "https://llmgateway.io/docs",
+      "logoSource": "https://models.dev/logos/llmgateway.svg"
+    },
+    {
+      "id": "digitalocean",
+      "docsUrl": "https://docs.digitalocean.com/products/gradient-ai-platform/details/models/",
+      "logoSource": "https://models.dev/logos/digitalocean.svg"
+    },
+    {
+      "id": "dinference",
+      "docsUrl": "https://dinference.com",
+      "logoSource": "https://models.dev/logos/dinference.svg"
+    },
+    {
+      "id": "ebcloud",
+      "docsUrl": "https://docs.ebtech.com/ai/model-api.html",
+      "logoSource": "https://models.dev/logos/ebcloud.svg"
+    },
+    {
+      "id": "echo",
+      "docsUrl": "https://echo.tracerml.ai/docs/api",
+      "logoSource": "https://models.dev/logos/echo.svg"
+    },
+    {
+      "id": "edenai",
+      "docsUrl": "https://docs.edenai.co",
+      "logoSource": "https://models.dev/logos/edenai.svg"
+    },
+    {
+      "id": "empiriolabs",
+      "docsUrl": "https://docs.empiriolabs.ai",
+      "logoSource": "https://models.dev/logos/empiriolabs.svg"
+    },
+    {
+      "id": "engy",
+      "docsUrl": "https://engy.ai/pricing",
+      "logoSource": "https://models.dev/logos/engy.svg"
+    },
+    {
+      "id": "evroc",
+      "docsUrl": "https://docs.evroc.com/products/think/overview.html",
+      "logoSource": "https://models.dev/logos/evroc.svg"
+    },
+    {
+      "id": "fastrouter",
+      "docsUrl": "https://fastrouter.ai/models",
+      "logoSource": "https://models.dev/logos/fastrouter.svg"
+    },
+    {
+      "id": "fireworks-ai",
+      "docsUrl": "https://fireworks.ai/docs/",
+      "logoSource": "https://models.dev/logos/fireworks-ai.svg"
+    },
+    {
+      "id": "freemodel",
+      "docsUrl": "https://freemodel.dev",
+      "logoSource": "https://models.dev/logos/freemodel.svg"
+    },
+    {
+      "id": "friendli",
+      "docsUrl": "https://friendli.ai/docs/guides/serverless_endpoints/introduction",
+      "logoSource": "https://models.dev/logos/friendli.svg"
+    },
+    {
+      "id": "frogbot",
+      "docsUrl": "https://docs.frogbot.ai",
+      "logoSource": "https://models.dev/logos/frogbot.svg"
+    },
+    {
+      "id": "github-copilot",
+      "docsUrl": "https://docs.github.com/en/copilot",
+      "logoSource": "https://models.dev/logos/github-copilot.svg"
+    },
+    {
+      "id": "gitlab",
+      "docsUrl": "https://docs.gitlab.com/user/duo_agent_platform/",
+      "logoSource": "https://models.dev/logos/gitlab.svg"
+    },
+    {
+      "id": "gmicloud",
+      "docsUrl": "https://docs.gmicloud.ai/inference-engine/api-reference/llm-api-reference",
+      "logoSource": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/gmicloud.svg"
+    },
+    {
+      "id": "gemini",
+      "docsUrl": "https://ai.google.dev/gemini-api/docs/models",
+      "logoSource": "https://models.dev/logos/google.svg"
+    },
+    {
+      "id": "greenpt",
+      "docsUrl": "https://docs.greenpt.ai",
+      "logoSource": "https://models.dev/logos/greenpt.svg"
+    },
+    {
+      "id": "groq",
+      "docsUrl": "https://console.groq.com/docs/models",
+      "logoSource": "https://models.dev/logos/groq.svg"
+    },
+    {
+      "id": "helicone",
+      "docsUrl": "https://helicone.ai/models",
+      "logoSource": "https://models.dev/logos/helicone.svg"
+    },
+    {
+      "id": "hetzner",
+      "docsUrl": "https://experiments.hetzner.com/docs/inference",
+      "logoSource": "https://models.dev/logos/hetzner.svg"
+    },
+    {
+      "id": "hopper",
+      "docsUrl": "https://withhopper.com/agents/deepseek-v4.1-flash-1017",
+      "logoSource": "https://models.dev/logos/hopper.svg"
+    },
+    {
+      "id": "hpc-ai",
+      "docsUrl": "https://www.hpc-ai.com/doc/docs/quickstart/",
+      "logoSource": "https://models.dev/logos/hpc-ai.svg"
+    },
+    {
+      "id": "huggingface",
+      "docsUrl": "https://huggingface.co/docs/inference-providers",
+      "logoSource": "https://models.dev/logos/huggingface.svg"
+    },
+    {
+      "id": "impossibl",
+      "docsUrl": "https://impossibl.com/docs/models",
+      "logoSource": "https://models.dev/logos/impossibl.svg"
+    },
+    {
+      "id": "inception",
+      "docsUrl": "https://docs.inceptionlabs.ai/get-started/models",
+      "logoSource": "https://models.dev/logos/inception.svg"
+    },
+    {
+      "id": "inceptron",
+      "docsUrl": "https://docs.inceptron.io",
+      "logoSource": "https://models.dev/logos/inceptron.svg"
+    },
+    {
+      "id": "inco",
+      "docsUrl": "https://platform.inco.ai/docs",
+      "logoSource": "https://models.dev/logos/inco.svg"
+    },
+    {
+      "id": "infer",
+      "docsUrl": "https://infer.flow7.org/opencode",
+      "logoSource": "https://models.dev/logos/infer.svg"
+    },
+    {
+      "id": "inference",
+      "docsUrl": "https://inference.net/models",
+      "logoSource": "https://models.dev/logos/inference.svg"
+    },
+    {
+      "id": "inferx",
+      "docsUrl": "https://model.inferx.net/endpoints",
+      "logoSource": "https://models.dev/logos/inferx.svg"
+    },
+    {
+      "id": "infomaniak",
+      "docsUrl": "https://www.infomaniak.com/en/hosting/ai-services/open-source-models",
+      "logoSource": "https://models.dev/logos/infomaniak.svg"
+    },
+    {
+      "id": "io-net",
+      "docsUrl": "https://io.net/docs/guides/intelligence/io-intelligence",
+      "logoSource": "https://models.dev/logos/io-net.svg"
+    },
+    {
+      "id": "iteracompute",
+      "docsUrl": "https://iteracompute.com/docs.html",
+      "logoSource": "https://models.dev/logos/iteracompute.svg"
+    },
+    {
+      "id": "jalapeno",
+      "docsUrl": "https://www.jalapeno-cloud.ai/docs/",
+      "logoSource": "https://models.dev/logos/jalapeno.svg"
+    },
+    {
+      "id": "jiekou",
+      "docsUrl": "https://docs.jiekou.ai/docs/support/quickstart?utm_source=github_models.dev",
+      "logoSource": "https://models.dev/logos/jiekou.svg"
+    },
+    {
+      "id": "kenari",
+      "docsUrl": "https://kenari.id/docs",
+      "logoSource": "https://models.dev/logos/kenari.svg"
+    },
+    {
+      "id": "kilo",
+      "docsUrl": "https://kilo.ai",
+      "logoSource": "https://models.dev/logos/kilo.svg"
+    },
+    {
+      "id": "kimi-code-plan-global",
+      "docsUrl": "https://www.kimi.ai/code/docs/en/kimi-code/models.html",
+      "logoSource": "https://models.dev/logos/kimi-code-plan-global.svg"
+    },
+    {
+      "id": "kimi-code-plan-cn",
+      "docsUrl": "https://www.kimi.com/code/docs/en/kimi-code/models.html",
+      "logoSource": "https://models.dev/logos/kimi-code-plan-cn.svg"
+    },
+    {
+      "id": "klokintegration",
+      "docsUrl": "https://klokintegration.se/docs/ai-api",
+      "logoSource": "https://models.dev/logos/klokintegration.svg"
+    },
+    {
+      "id": "kosmik",
+      "docsUrl": "https://api.koscompute.com/docs/",
+      "logoSource": "https://models.dev/logos/kosmik.svg"
+    },
+    {
+      "id": "kuae-cloud-coding-plan",
+      "docsUrl": "https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/coding_plan/",
+      "logoSource": "https://models.dev/logos/kuae-cloud-coding-plan.svg"
+    },
+    {
+      "id": "lilac",
+      "docsUrl": "https://docs.getlilac.com/inference/models",
+      "logoSource": "https://models.dev/logos/lilac.svg"
+    },
+    {
+      "id": "liquid",
+      "docsUrl": "https://inference.ai.exchange/docs",
+      "logoSource": "https://models.dev/logos/liquid.svg"
+    },
+    {
+      "id": "llmgateway-providers",
+      "docsUrl": "https://llmgateway.io/docs",
+      "logoSource": "https://models.dev/logos/llmgateway-providers.svg"
+    },
+    {
+      "id": "llmtech",
+      "docsUrl": "https://llmtech.eu/models/qwen3.8-27b",
+      "logoSource": "https://models.dev/logos/llmtech.svg"
+    },
+    {
+      "id": "llmtr",
+      "docsUrl": "https://llmtr.com/docs",
+      "logoSource": "https://models.dev/logos/llmtr.svg"
+    },
+    {
+      "id": "lmstudio",
+      "docsUrl": "https://lmstudio.ai/models",
+      "logoSource": "https://models.dev/logos/lmstudio.svg"
+    },
+    {
+      "id": "longcat",
+      "docsUrl": "https://longcat.chat/platform/docs/",
+      "logoSource": "https://models.dev/logos/longcat.svg"
+    },
+    {
+      "id": "lowrouter",
+      "docsUrl": "https://lowrouter.ai/docs/models/available",
+      "logoSource": "https://models.dev/logos/lowrouter.svg"
+    },
+    {
+      "id": "lucidquery",
+      "docsUrl": "https://lucidquery.com/docs",
+      "logoSource": "https://models.dev/logos/lucidquery.svg"
+    },
+    {
+      "id": "lynkr",
+      "docsUrl": "https://github.com/Fast-Editor/Lynkr",
+      "logoSource": "https://models.dev/logos/lynkr.svg"
+    },
+    {
+      "id": "meganova",
+      "docsUrl": "https://docs.meganova.ai",
+      "logoSource": "https://models.dev/logos/meganova.svg"
+    },
+    {
+      "id": "melious",
+      "docsUrl": "https://melious.ai/docs/reference/models",
+      "logoSource": "https://models.dev/logos/melious.svg"
+    },
+    {
+      "id": "merge-gateway",
+      "docsUrl": "https://docs.merge.dev/merge-gateway",
+      "logoSource": "https://models.dev/logos/merge-gateway.svg"
+    },
+    {
+      "id": "meta",
+      "docsUrl": "https://dev.meta.ai/docs",
+      "logoSource": "https://models.dev/logos/meta.svg"
+    },
+    {
+      "id": "minimax-cn",
+      "docsUrl": "https://platform.minimaxi.com/docs/guides/quickstart",
+      "logoSource": "https://models.dev/logos/minimax-cn.svg"
+    },
+    {
+      "id": "minimax",
+      "docsUrl": "https://platform.minimax.io/docs/guides/quickstart",
+      "logoSource": "https://models.dev/logos/minimax.svg"
+    },
+    {
+      "id": "minimax-cn-coding-plan",
+      "docsUrl": "https://platform.minimaxi.com/docs/token-plan/intro",
+      "logoSource": "https://models.dev/logos/minimax-cn-coding-plan.svg"
+    },
+    {
+      "id": "minimax-coding-plan",
+      "docsUrl": "https://platform.minimax.io/docs/token-plan/intro",
+      "logoSource": "https://models.dev/logos/minimax-coding-plan.svg"
+    },
+    {
+      "id": "mistral",
+      "docsUrl": "https://docs.mistral.ai/getting-started/models/",
+      "logoSource": "https://models.dev/logos/mistral.svg"
+    },
+    {
+      "id": "mixlayer",
+      "docsUrl": "https://docs.mixlayer.com",
+      "logoSource": "https://models.dev/logos/mixlayer.svg"
+    },
+    {
+      "id": "moark",
+      "docsUrl": "https://moark.com/docs/openapi/v1#tag/%E6%96%87%E6%9C%AC%E7%94%9F%E6%88%90",
+      "logoSource": "https://models.dev/logos/moark.svg"
+    },
+    {
+      "id": "modal",
+      "docsUrl": "https://modal.com/docs/guide/endpoints",
+      "logoSource": "https://models.dev/logos/modal.svg"
+    },
+    {
+      "id": "model-oracle-ai",
+      "docsUrl": "https://modeloracle.com/setup/",
+      "logoSource": "https://models.dev/logos/model-oracle-ai.svg"
+    },
+    {
+      "id": "modelis",
+      "docsUrl": "https://modelishub.com/pricing",
+      "logoSource": "https://models.dev/logos/modelis.svg"
+    },
+    {
+      "id": "modelscope",
+      "docsUrl": "https://modelscope.cn/docs/model-service/API-Inference/intro",
+      "logoSource": "https://models.dev/logos/modelscope.svg"
+    },
+    {
+      "id": "modular",
+      "docsUrl": "https://docs.modular.com/models",
+      "logoSource": "https://models.dev/logos/modular.svg"
+    },
+    {
+      "id": "moonshotai",
+      "docsUrl": "https://platform.moonshot.ai/docs/api/chat",
+      "logoSource": "https://models.dev/logos/moonshotai.svg"
+    },
+    {
+      "id": "moonshotai-cn",
+      "docsUrl": "https://platform.moonshot.cn/docs/api/chat",
+      "logoSource": "https://models.dev/logos/moonshotai-cn.svg"
+    },
+    {
+      "id": "morph",
+      "docsUrl": "https://docs.morphllm.com/api-reference/introduction",
+      "logoSource": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/morph.svg"
+    },
+    {
+      "id": "munito",
+      "docsUrl": "https://docs.munito.ai/models",
+      "logoSource": "https://models.dev/logos/munito.svg"
+    },
+    {
+      "id": "munito-eu",
+      "docsUrl": "https://docs.munito.ai/regions",
+      "logoSource": "https://models.dev/logos/munito-eu.svg"
+    },
+    {
+      "id": "nan",
+      "docsUrl": "https://nan.builders/docs/models",
+      "logoSource": "https://models.dev/logos/nan.svg"
+    },
+    {
+      "id": "nano-gpt",
+      "docsUrl": "https://docs.nano-gpt.com",
+      "logoSource": "https://models.dev/logos/nano-gpt.svg"
+    },
+    {
+      "id": "nearai",
+      "docsUrl": "https://docs.near.ai/",
+      "logoSource": "https://models.dev/logos/nearai.svg"
+    },
+    {
+      "id": "nebius",
+      "docsUrl": "https://docs.tokenfactory.nebius.com/",
+      "logoSource": "https://models.dev/logos/nebius.svg"
+    },
+    {
+      "id": "neon",
+      "docsUrl": "https://neon.com/docs",
+      "logoSource": "https://models.dev/logos/neon.svg"
+    },
+    {
+      "id": "neosmith",
+      "docsUrl": "https://neosmith.ai/docs",
+      "logoSource": "https://models.dev/logos/neosmith.svg"
+    },
+    {
+      "id": "neuralwatt",
+      "docsUrl": "https://portal.neuralwatt.com/docs",
+      "logoSource": "https://models.dev/logos/neuralwatt.svg"
+    },
+    {
+      "id": "nova",
+      "docsUrl": "https://nova.amazon.com/dev/documentation",
+      "logoSource": "https://models.dev/logos/nova.svg"
+    },
+    {
+      "id": "novita-ai",
+      "docsUrl": "https://novita.ai/docs/guides/introduction",
+      "logoSource": "https://models.dev/logos/novita-ai.svg"
+    },
+    {
+      "id": "nvidia",
+      "docsUrl": "https://docs.api.nvidia.com/nim/",
+      "logoSource": "https://models.dev/logos/nvidia.svg"
+    },
+    {
+      "id": "oci",
+      "docsUrl": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/pretrained-models.htm",
+      "logoSource": "https://models.dev/logos/oci.svg"
+    },
+    {
+      "id": "ofox",
+      "docsUrl": "https://ofox.ai/docs",
+      "logoSource": "https://models.dev/logos/ofox.svg"
+    },
+    {
+      "id": "ollama",
+      "docsUrl": "https://docs.ollama.com/api/openai-compatibility",
+      "logoSource": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/ollama.svg"
+    },
+    {
+      "id": "ollama-cloud",
+      "docsUrl": "https://docs.ollama.com/cloud",
+      "logoSource": "https://models.dev/logos/ollama-cloud.svg"
+    },
+    {
+      "id": "openai",
+      "docsUrl": "https://platform.openai.com/docs/models",
+      "logoSource": "https://models.dev/logos/openai.svg"
+    },
+    {
+      "id": "opencode",
+      "docsUrl": "https://opencode.ai/v2/docs/console/models/",
+      "logoSource": "https://models.dev/logos/opencode.svg"
+    },
+    {
+      "id": "opencode-go",
+      "docsUrl": "https://opencode.ai/v2/docs/console/go/",
+      "logoSource": "https://models.dev/logos/opencode-go.svg"
+    },
+    {
+      "id": "openreason",
+      "docsUrl": "https://openreason.app/docs",
+      "logoSource": "https://models.dev/logos/openreason.svg"
+    },
+    {
+      "id": "openrouter",
+      "docsUrl": "https://openrouter.ai/models",
+      "logoSource": "https://models.dev/logos/openrouter.svg"
+    },
+    {
+      "id": "opper",
+      "docsUrl": "https://opper.ai/models",
+      "logoSource": "https://models.dev/logos/opper.svg"
+    },
+    {
+      "id": "orcarouter",
+      "docsUrl": "https://docs.orcarouter.ai",
+      "logoSource": "https://models.dev/logos/orcarouter.svg"
+    },
+    {
+      "id": "ovhcloud",
+      "docsUrl": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog//",
+      "logoSource": "https://models.dev/logos/ovhcloud.svg"
+    },
+    {
+      "id": "pareto",
+      "docsUrl": "https://docs.paretoinference.com/",
+      "logoSource": "https://models.dev/logos/pareto.svg"
+    },
+    {
+      "id": "pendra",
+      "docsUrl": "https://pendra.ai/docs/integrations/opencode",
+      "logoSource": "https://models.dev/logos/pendra.svg"
+    },
+    {
+      "id": "perplexity",
+      "docsUrl": "https://docs.perplexity.ai",
+      "logoSource": "https://models.dev/logos/perplexity.svg"
+    },
+    {
+      "id": "perplexity-agent",
+      "docsUrl": "https://docs.perplexity.ai/docs/agent-api/models",
+      "logoSource": "https://models.dev/logos/perplexity-agent.svg"
+    },
+    {
+      "id": "pioneer",
+      "docsUrl": "https://agent.pioneer.ai/llms.txt",
+      "logoSource": "https://models.dev/logos/pioneer.svg"
+    },
+    {
+      "id": "poe",
+      "docsUrl": "https://creator.poe.com/docs/external-applications/openai-compatible-api",
+      "logoSource": "https://models.dev/logos/poe.svg"
+    },
+    {
+      "id": "poolside",
+      "docsUrl": "https://platform.poolside.ai",
+      "logoSource": "https://models.dev/logos/poolside.svg"
+    },
+    {
+      "id": "prime",
+      "docsUrl": "https://docs.primeintellect.ai/inference/overview",
+      "logoSource": "https://models.dev/logos/prime.svg"
+    },
+    {
+      "id": "privatemode-ai",
+      "docsUrl": "https://docs.privatemode.ai/api/overview",
+      "logoSource": "https://models.dev/logos/privatemode-ai.svg"
+    },
+    {
+      "id": "qihang-ai",
+      "docsUrl": "https://www.qhaigc.net/docs",
+      "logoSource": "https://models.dev/logos/qihang-ai.svg"
+    },
+    {
+      "id": "qiniu-ai",
+      "docsUrl": "https://developer.qiniu.com/aitokenapi",
+      "logoSource": "https://models.dev/logos/qiniu-ai.svg"
+    },
+    {
+      "id": "qvac",
+      "docsUrl": "https://www.npmjs.com/package/@qvac/ai-sdk-provider",
+      "logoSource": "https://models.dev/logos/qvac.svg"
+    },
+    {
+      "id": "reflection",
+      "docsUrl": "https://developers.reflection.ai/models",
+      "logoSource": "https://models.dev/logos/reflection.svg"
+    },
+    {
+      "id": "regolo-ai",
+      "docsUrl": "https://docs.regolo.ai/",
+      "logoSource": "https://models.dev/logos/regolo-ai.svg"
+    },
+    {
+      "id": "requesty",
+      "docsUrl": "https://requesty.ai/solution/llm-routing/models",
+      "logoSource": "https://docs.requesty.ai/logo/light.svg"
+    },
+    {
+      "id": "routing-run",
+      "docsUrl": "https://docs.routing.run/api-reference/models",
+      "logoSource": "https://models.dev/logos/routing-run.svg"
+    },
+    {
+      "id": "runinfra",
+      "docsUrl": "https://runinfra.ai/docs",
+      "logoSource": "https://models.dev/logos/runinfra.svg"
+    },
+    {
+      "id": "sakana",
+      "docsUrl": "https://console.sakana.ai/models",
+      "logoSource": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/sakana.svg"
+    },
+    {
+      "id": "salad-cloud",
+      "docsUrl": "https://docs.salad.com/ai-gateway/explanation/overview",
+      "logoSource": "https://models.dev/logos/salad-cloud.svg"
+    },
+    {
+      "id": "sambanova",
+      "docsUrl": "https://docs.sambanova.ai/cloud/docs/get-started/supported-models",
+      "logoSource": "https://models.dev/logos/sambanova.svg"
+    },
+    {
+      "id": "sap-ai-core",
+      "docsUrl": "https://help.sap.com/docs/sap-ai-core",
+      "logoSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/sap.svg"
+    },
+    {
+      "id": "sarvam",
+      "docsUrl": "https://docs.sarvam.ai/api-reference-docs/getting-started/models",
+      "logoSource": "https://www.sarvam.ai/favicon.svg"
+    },
+    {
+      "id": "scaleway",
+      "docsUrl": "https://www.scaleway.com/en/docs/generative-apis/",
+      "logoSource": "https://models.dev/logos/scaleway.svg"
+    },
+    {
+      "id": "scnet-token-plan",
+      "docsUrl": "https://www.scnet.cn/ac/openapi/doc/2.0/moduleapi/plans/token-plan.html",
+      "logoSource": "https://models.dev/logos/scnet-token-plan.svg"
+    },
+    {
+      "id": "scx-ai",
+      "docsUrl": "https://platform.scx.ai/docs",
+      "logoSource": "https://models.dev/logos/scx-ai.svg"
+    },
+    {
+      "id": "sensenova",
+      "docsUrl": "https://platform.sensenova.cn/docs",
+      "logoSource": "https://models.dev/logos/sensenova.svg"
+    },
+    {
+      "id": "siliconflow",
+      "docsUrl": "https://cloud.siliconflow.com/models",
+      "logoSource": "https://models.dev/logos/siliconflow.svg"
+    },
+    {
+      "id": "siliconflow-cn",
+      "docsUrl": "https://cloud.siliconflow.com/models",
+      "logoSource": "https://models.dev/logos/siliconflow-cn.svg"
+    },
+    {
+      "id": "snowflake-cortex",
+      "docsUrl": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-rest-api",
+      "logoSource": "https://models.dev/logos/snowflake-cortex.svg"
+    },
+    {
+      "id": "stackit",
+      "docsUrl": "https://docs.stackit.cloud/products/data-and-ai/ai-model-serving/basics/available-shared-models",
+      "logoSource": "https://models.dev/logos/stackit.svg"
+    },
+    {
+      "id": "standardcompute",
+      "docsUrl": "https://docs.standardcompute.com/models",
+      "logoSource": "https://models.dev/logos/standardcompute.svg"
+    },
+    {
+      "id": "stepfun",
+      "docsUrl": "https://platform.stepfun.com/docs/zh/overview/concept",
+      "logoSource": "https://models.dev/logos/stepfun.svg"
+    },
+    {
+      "id": "stepfun-ai",
+      "docsUrl": "https://platform.stepfun.ai/docs/en/overview/concept",
+      "logoSource": "https://models.dev/logos/stepfun-ai.svg"
+    },
+    {
+      "id": "stepfun-step-plan",
+      "docsUrl": "https://platform.stepfun.com/docs/zh/step-plan/integrations/reasoning-api",
+      "logoSource": "https://models.dev/logos/stepfun-step-plan.svg"
+    },
+    {
+      "id": "stepfun-ai-step-plan",
+      "docsUrl": "https://platform.stepfun.ai/docs/en/step-plan/integrations/reasoning-api",
+      "logoSource": "https://models.dev/logos/stepfun-ai-step-plan.svg"
+    },
+    {
+      "id": "subconscious",
+      "docsUrl": "https://docs.subconscious.dev",
+      "logoSource": "https://models.dev/logos/subconscious.svg"
+    },
+    {
+      "id": "submodel",
+      "docsUrl": "https://submodel.gitbook.io",
+      "logoSource": "https://models.dev/logos/submodel.svg"
+    },
+    {
+      "id": "synthetic",
+      "docsUrl": "https://synthetic.new/pricing",
+      "logoSource": "https://synthetic.new/favicon.svg"
+    },
+    {
+      "id": "tempr",
+      "docsUrl": "https://temprhq.io/docs/gateway-reference.html",
+      "logoSource": "https://models.dev/logos/tempr.svg"
+    },
+    {
+      "id": "tencent-coding-plan",
+      "docsUrl": "https://cloud.tencent.com/document/product/1772/128947",
+      "logoSource": "https://models.dev/logos/tencent-coding-plan.svg"
+    },
+    {
+      "id": "tencent-token-plan",
+      "docsUrl": "https://cloud.tencent.com/document/product/1823/130060",
+      "logoSource": "https://models.dev/logos/tencent-token-plan.svg"
+    },
+    {
+      "id": "tencent-tokenhub",
+      "docsUrl": "https://cloud.tencent.com/document/product/1823/130050",
+      "logoSource": "https://models.dev/logos/tencent-tokenhub.svg"
+    },
+    {
+      "id": "tensorx",
+      "docsUrl": "https://docs.tensorx.ai/",
+      "logoSource": "https://models.dev/logos/tensorx.svg"
+    },
+    {
+      "id": "the-grid-ai",
+      "docsUrl": "https://thegrid.ai/docs",
+      "logoSource": "https://models.dev/logos/the-grid-ai.svg"
+    },
+    {
+      "id": "thinkingmachines",
+      "docsUrl": "https://tinker-docs.thinkingmachines.ai/tinker/compatible-apis/anthropic/",
+      "logoSource": "https://models.dev/logos/thinkingmachines.svg"
+    },
+    {
+      "id": "tinfoil",
+      "docsUrl": "https://docs.tinfoil.sh",
+      "logoSource": "https://models.dev/logos/tinfoil.svg"
+    },
+    {
+      "id": "togetherai",
+      "docsUrl": "https://docs.together.ai/docs/serverless-models",
+      "logoSource": "https://models.dev/logos/togetherai.svg"
+    },
+    {
+      "id": "tokengo",
+      "docsUrl": "https://www.tokengo.com/docs",
+      "logoSource": "https://models.dev/logos/tokengo.svg"
+    },
+    {
+      "id": "tokenrouter",
+      "docsUrl": "https://www.tokenrouter.com/docs/tokenrouter-feature-guide/",
+      "logoSource": "https://models.dev/logos/tokenrouter.svg"
+    },
+    {
+      "id": "trustedrouter",
+      "docsUrl": "https://trustedrouter.com/docs",
+      "logoSource": "https://models.dev/logos/trustedrouter.svg"
+    },
+    {
+      "id": "umans-ai",
+      "docsUrl": "https://app.umans.ai/offers/code/docs/orgs",
+      "logoSource": "https://models.dev/logos/umans-ai.svg"
+    },
+    {
+      "id": "umans-ai-coding-plan",
+      "docsUrl": "https://app.umans.ai/offers/code/docs",
+      "logoSource": "https://models.dev/logos/umans-ai-coding-plan.svg"
+    },
+    {
+      "id": "unorouter",
+      "docsUrl": "https://unorouter.com/models",
+      "logoSource": "https://models.dev/logos/unorouter.svg"
+    },
+    {
+      "id": "upstage",
+      "docsUrl": "https://developers.upstage.ai/docs/apis/chat",
+      "logoSource": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/upstage.svg"
+    },
+    {
+      "id": "vancine",
+      "docsUrl": "https://vancine.com/docs",
+      "logoSource": "https://models.dev/logos/vancine.svg"
+    },
+    {
+      "id": "venice",
+      "docsUrl": "https://docs.venice.ai",
+      "logoSource": "https://models.dev/logos/venice.svg"
+    },
+    {
+      "id": "vercel",
+      "docsUrl": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
+      "logoSource": "https://models.dev/logos/vercel.svg"
+    },
+    {
+      "id": "google-vertex",
+      "docsUrl": "https://cloud.google.com/vertex-ai/generative-ai/docs/models",
+      "logoSource": "https://models.dev/logos/google-vertex.svg"
+    },
+    {
+      "id": "google-vertex-anthropic",
+      "docsUrl": "https://cloud.google.com/vertex-ai/generative-ai/docs/partner-models/claude",
+      "logoSource": "https://models.dev/logos/google-vertex-anthropic.svg"
+    },
+    {
+      "id": "vispark",
+      "docsUrl": "https://lab.vispark.in/#vision",
+      "logoSource": "https://models.dev/logos/vispark.svg"
+    },
+    {
+      "id": "vivgrid",
+      "docsUrl": "https://docs.vivgrid.com/models",
+      "logoSource": "https://models.dev/logos/vivgrid.svg"
+    },
+    {
+      "id": "volcengine",
+      "docsUrl": "https://www.volcengine.com/docs/82379/1330310",
+      "logoSource": "https://models.dev/logos/volcengine.svg"
+    },
+    {
+      "id": "volcengine-coding-plan",
+      "docsUrl": "https://www.volcengine.com/docs/82379/1928261",
+      "logoSource": "https://models.dev/logos/volcengine-coding-plan.svg"
+    },
+    {
+      "id": "vultr",
+      "docsUrl": "https://api.vultrinference.com/",
+      "logoSource": "https://models.dev/logos/vultr.svg"
+    },
+    {
+      "id": "wafer.ai",
+      "docsUrl": "https://docs.wafer.ai/wafer-pass",
+      "logoSource": "https://models.dev/logos/wafer.ai.svg"
+    },
+    {
+      "id": "wallaby",
+      "docsUrl": "https://wallabytoken.com/docs",
+      "logoSource": "https://models.dev/logos/wallaby.svg"
+    },
+    {
+      "id": "wally",
+      "docsUrl": "https://docs.runanywhere.ai/wally-cloud/api",
+      "logoSource": "https://models.dev/logos/wally.svg"
+    },
+    {
+      "id": "watsonx",
+      "docsUrl": "https://www.ibm.com/docs/en/watsonx/saas?topic=solutions-supported-foundation-models",
+      "logoSource": "https://models.dev/logos/watsonx.svg"
+    },
+    {
+      "id": "xai",
+      "docsUrl": "https://docs.x.ai/docs/models",
+      "logoSource": "https://models.dev/logos/xai.svg"
+    },
+    {
+      "id": "xiaomi",
+      "docsUrl": "https://platform.xiaomimimo.com/#/docs",
+      "logoSource": "https://models.dev/logos/xiaomi.svg"
+    },
+    {
+      "id": "xiaomi-token-plan-cn",
+      "docsUrl": "https://platform.xiaomimimo.com/#/docs",
+      "logoSource": "https://models.dev/logos/xiaomi-token-plan-cn.svg"
+    },
+    {
+      "id": "xiaomi-token-plan-ams",
+      "docsUrl": "https://platform.xiaomimimo.com/#/docs",
+      "logoSource": "https://models.dev/logos/xiaomi-token-plan-ams.svg"
+    },
+    {
+      "id": "xiaomi-token-plan-sgp",
+      "docsUrl": "https://platform.xiaomimimo.com/#/docs",
+      "logoSource": "https://models.dev/logos/xiaomi-token-plan-sgp.svg"
+    },
+    {
+      "id": "xpersona",
+      "docsUrl": "https://www.xpersona.co/docs",
+      "logoSource": "https://models.dev/logos/xpersona.svg"
+    },
+    {
+      "id": "zai",
+      "docsUrl": "https://docs.z.ai/guides/overview/pricing",
+      "logoSource": "https://models.dev/logos/zai.svg"
+    },
+    {
+      "id": "zai-coding-plan",
+      "docsUrl": "https://docs.z.ai/devpack/overview",
+      "logoSource": "https://models.dev/logos/zai-coding-plan.svg"
+    },
+    {
+      "id": "zeldoc",
+      "docsUrl": "https://docs.zeldoc.ai",
+      "logoSource": "https://models.dev/logos/zeldoc.svg"
+    },
+    {
+      "id": "zenifra",
+      "docsUrl": "https://docs.zenifra.com",
+      "logoSource": "https://models.dev/logos/zenifra.svg"
+    },
+    {
+      "id": "zenmux",
+      "docsUrl": "https://docs.zenmux.ai",
+      "logoSource": "https://models.dev/logos/zenmux.svg"
+    },
+    {
+      "id": "zhipuai",
+      "docsUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+      "logoSource": "https://models.dev/logos/zhipuai.svg"
+    },
+    {
+      "id": "zhipuai-coding-plan",
+      "docsUrl": "https://docs.bigmodel.cn/cn/coding-plan/overview",
+      "logoSource": "https://models.dev/logos/zhipuai-coding-plan.svg"
+    }
+  ],
+  "missingIcons": []
+}

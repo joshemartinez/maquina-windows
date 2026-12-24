@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-uxplay-start"
+description = "Enables the uxplay_start command without any pre-configured scope."
+commands.allow = ["uxplay_start"]
+
+[[permission]]
+identifier = "deny-uxplay-start"
+description = "Denies the uxplay_start command without any pre-configured scope."
+commands.deny = ["uxplay_start"]

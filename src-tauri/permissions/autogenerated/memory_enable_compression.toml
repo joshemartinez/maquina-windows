@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-memory-enable-compression"
+description = "Enables the memory_enable_compression command without any pre-configured scope."
+commands.allow = ["memory_enable_compression"]
+
+[[permission]]
+identifier = "deny-memory-enable-compression"
+description = "Denies the memory_enable_compression command without any pre-configured scope."
+commands.deny = ["memory_enable_compression"]

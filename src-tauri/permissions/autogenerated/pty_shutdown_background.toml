@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-pty-shutdown-background"
+description = "Enables the pty_shutdown_background command without any pre-configured scope."
+commands.allow = ["pty_shutdown_background"]
+
+[[permission]]
+identifier = "deny-pty-shutdown-background"
+description = "Denies the pty_shutdown_background command without any pre-configured scope."
+commands.deny = ["pty_shutdown_background"]

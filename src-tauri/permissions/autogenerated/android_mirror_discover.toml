@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-android-mirror-discover"
+description = "Enables the android_mirror_discover command without any pre-configured scope."
+commands.allow = ["android_mirror_discover"]
+
+[[permission]]
+identifier = "deny-android-mirror-discover"
+description = "Denies the android_mirror_discover command without any pre-configured scope."
+commands.deny = ["android_mirror_discover"]

@@ -1,0 +1,87 @@
+# Builds the two Windows executables (release/Maquina.exe and release/Instalar Maquina.exe) on GitHub's machines,
+# with the same script as `pnpm release:portable`. Runs by hand or by pushing to main or ci/windows-exe.
+name: windows
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, ci/windows-exe]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: windows-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  exe:
+    name: Maquina.exe + instalador
+    runs-on: windows-2022
+    timeout-minutes: 100
+    env:
+      RUSTUP_TOOLCHAIN: 1.95.0
+      CARGO_TERM_COLOR: never
+      # whisper.cpp tunes itself to the processor it is built on. These machines may have AVX-512 and the PCs that
+      # run Maquina may not (it would crash when dictating), so the instructions are fixed: AVX2, like a local build.
+      GGML_NATIVE: "OFF"
+      GGML_AVX: "ON"
+      GGML_AVX2: "ON"
+      GGML_FMA: "ON"
+      GGML_F16C: "ON"
+      GGML_BMI2: "OFF"
+      GGML_AVX512: "OFF"
+    steps:
+      # scripts embedded in the program (Python, shell, JS) must keep their LF line endings
+      - run: git config --global core.autocrlf false
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.13.0
+      - name: Tools
+        run: |
+          npm install --global pnpm@11.2.2
+          rustup toolchain install 1.95.0 --profile minimal
+          python -m pip install --quiet libclang==18.1.1 --target src-tauri/.toolchain/libclang
+          rustc --version
+          cmake --version
+      - run: pnpm install --frozen-lockfile
+      - name: Build Maquina and its installer
+        run: pnpm release:portable
+      - name: Check the processor instructions and the files
+        run: |
+          $cache = Get-ChildItem src-tauri/target/release/build/whisper-rs-sys-*/out/build/CMakeCache.txt | Select-Object -First 1
+          $flags = Select-String -Path $cache -Pattern '^GGML_(NATIVE|AVX|AVX2|AVX512):' | ForEach-Object Line
+          $flags
+          if ($flags -notcontains 'GGML_NATIVE:BOOL=OFF' -or $flags -notcontains 'GGML_AVX2:BOOL=ON' -or $flags -notcontains 'GGML_AVX512:BOOL=OFF') { throw 'whisper.cpp was not built for AVX2' }
+          Get-FileHash release/*.exe -Algorithm SHA256 | Format-List Hash, Path
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Maquina-Windows
+          path: release/*.exe
+          if-no-files-found: error
+          retention-days: 1
+      # opens the real program on this disposable machine and keeps what it shows
+      - name: Open Maquina
+        continue-on-error: true
+        run: |
+          New-Item -ItemType Directory -Force prueba | Out-Null
+          $app = Start-Process release/Maquina.exe -PassThru
+          Start-Sleep 45
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+          $area = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
+          $shot = New-Object System.Drawing.Bitmap $area.Width, $area.Height
+          [System.Drawing.Graphics]::FromImage($shot).CopyFromScreen($area.Location, [System.Drawing.Point]::Empty, $area.Size)
+          $shot.Save("$PWD/prueba/pantalla.png")
+          $alive = -not $app.HasExited
+          "Sigue abierta tras 45 s: $alive" | Tee-Object prueba/estado.txt
+          Get-ChildItem "$env:APPDATA/dev.maquina.workspace", "$env:LOCALAPPDATA/dev.maquina.workspace" -Recurse -Filter *.log -ErrorAction SilentlyContinue |
+            Where-Object FullName -notmatch 'EBWebView' | Copy-Item -Destination prueba -ErrorAction SilentlyContinue
+          if (-not $alive) { throw "Maquina closed with code $($app.ExitCode)" }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prueba
+          path: prueba
+          if-no-files-found: ignore
+          retention-days: 1

@@ -1,0 +1,416 @@
+/* ------------------------------------------------------------------ */
+/* "Optimizada" interface (Settings → Interfaz → Estilo de la interfaz). */
+/* Everything here is scoped to html[data-ui="classic"] and undoes the */
+/* Apple-style layer of index.css: system type, soft geometry, glass,  */
+/* geometry and springy motion go back to the flat look Maquina had    */
+/* before the redesign. Nothing changes what the app does.             */
+/* ------------------------------------------------------------------ */
+
+html[data-ui="classic"] {
+  --font-ui: "Geist", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Geist", "Segoe UI", system-ui, sans-serif;
+  /* Interaction accents are shared with the other interface styles. */
+  --success: var(--primary);
+  --window: var(--background);
+  --glass: var(--background);
+  --glass-strong: var(--background);
+  --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 0 0 1px color-mix(in srgb, var(--foreground) 4%, transparent), 0 18px 50px -18px rgb(0 0 0 / 0.55);
+  font-family: var(--font-ui);
+}
+
+html[data-ui="classic"] body {
+  font-family: var(--font-ui);
+  font-feature-settings: normal;
+}
+
+html[data-ui="classic"] h1,
+html[data-ui="classic"] h2,
+html[data-ui="classic"] h3 {
+  letter-spacing: normal;
+}
+
+html[data-ui="classic"] code,
+html[data-ui="classic"] pre,
+html[data-ui="classic"] .font-mono {
+  font-family: "JetBrains Mono", Consolas, monospace;
+}
+
+/* scrollbars: thin, on the page colour */
+html[data-ui="classic"] ::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+html[data-ui="classic"] ::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+html[data-ui="classic"] ::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--foreground) 22%, transparent);
+  border: 0;
+}
+
+html[data-ui="classic"] ::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in srgb, var(--foreground) 45%, transparent);
+}
+
+/* focus: one thin outline; fields only change their border */
+html[data-ui="classic"] :focus-visible {
+  outline: 1px solid color-mix(in srgb, var(--tint) 50%, transparent);
+  outline-offset: 1px;
+}
+
+html[data-ui="classic"] input:focus-visible,
+html[data-ui="classic"] textarea:focus-visible,
+html[data-ui="classic"] select:focus-visible {
+  outline: none;
+}
+
+html[data-ui="classic"] input[class*="border"]:not([type="range"]):not([type="checkbox"]):not([type="radio"]):focus,
+html[data-ui="classic"] textarea[class*="border"]:focus {
+  border-color: color-mix(in srgb, var(--foreground) 45%, transparent) !important;
+  box-shadow: none;
+}
+
+html[data-ui="classic"] [class*="focus-within:shadow"]:focus-within {
+  box-shadow: none !important;
+}
+
+html[data-ui="classic"] .font-semibold {
+  font-weight: 500;
+}
+
+/* geometry: small, tight corners */
+html[data-ui="classic"] .rounded-sm,
+html[data-ui="classic"] .rounded {
+  border-radius: 0.25rem;
+}
+
+html[data-ui="classic"] .rounded-md,
+html[data-ui="classic"] .rounded-lg {
+  border-radius: 0.375rem;
+}
+
+html[data-ui="classic"] .rounded-xl {
+  border-radius: 0.5rem;
+}
+
+html[data-ui="classic"] .rounded-2xl {
+  border-radius: 0.75rem;
+}
+
+html[data-ui="classic"] .rounded-3xl {
+  border-radius: 1.5rem;
+}
+
+/* buttons that became pills go back to small rectangles */
+html[data-ui="classic"] .btn-tint.rounded-full,
+html[data-ui="classic"] .btn-soft.rounded-full,
+html[data-ui="classic"] .btn-tint-soft.rounded-full {
+  border-radius: 0.375rem;
+}
+
+/* elevation */
+html[data-ui="classic"] .shadow-sm {
+  box-shadow: var(--shadow-sm);
+}
+
+html[data-ui="classic"] .shadow,
+html[data-ui="classic"] .shadow-md {
+  box-shadow: var(--shadow-md);
+}
+
+html[data-ui="classic"] .shadow-2xl,
+html[data-ui="classic"] .shadow-lg,
+html[data-ui="classic"] .shadow-xl {
+  box-shadow: var(--shadow-lg);
+}
+
+/* interaction: quick colour changes, no press, no springs */
+html[data-ui="classic"] button,
+html[data-ui="classic"] [role="button"],
+html[data-ui="classic"] select,
+html[data-ui="classic"] input,
+html[data-ui="classic"] textarea,
+html[data-ui="classic"] a {
+  transition-property: background-color, border-color, color, opacity, box-shadow;
+  transition-duration: 120ms;
+  transition-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+html[data-ui="classic"] button:active,
+html[data-ui="classic"] [role="button"]:active,
+html[data-ui="classic"] [role="option"]:active,
+html[data-ui="classic"] [role="menuitem"]:active,
+html[data-ui="classic"] [role="tab"]:active {
+  scale: none !important;
+}
+
+/* overlays: a short, plain fade and lift */
+@keyframes classic-surface-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes classic-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+html[data-ui="classic"] .surface-enter,
+html[data-ui="classic"] .sheet-enter,
+html[data-ui="classic"] .toast-enter,
+html[data-ui="classic"] .tooltip-enter {
+  animation: classic-surface-in 160ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+html[data-ui="classic"] .bots-side-enter,
+html[data-ui="classic"] .sheet-enter > *,
+html[data-ui="classic"] .view-enter,
+html[data-ui="classic"] .pop-enter,
+html[data-ui="classic"] .empty-orb,
+html[data-ui="classic"] .empty-reveal > p {
+  animation: none;
+}
+
+html[data-ui="classic"] .scrim-enter {
+  animation: classic-fade-in 140ms ease-out both;
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+}
+
+html[data-ui="classic"] .app-scrim {
+  background: color-mix(in srgb, var(--background) 65%, transparent);
+}
+
+html[data-ui="classic"] .kbd {
+  border-radius: 0.3rem;
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  font-weight: 400;
+}
+
+/* top bar: flat, on the page colour, 40px */
+html[data-ui="classic"] .app-topbar {
+  height: 2.5rem;
+  background: var(--background);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+/* segmented controls: a framed strip with a flat grey active option */
+html[data-ui="classic"] .seg {
+  gap: 2px;
+  padding: 2px;
+  border-radius: 0.375rem;
+  border: 1px solid var(--border);
+  background: var(--background);
+}
+
+html[data-ui="classic"] .seg > button,
+html[data-ui="classic"] .seg > [data-active] {
+  border-radius: 0.25rem;
+}
+
+html[data-ui="classic"] .seg-thumb {
+  background: var(--border) !important;
+  box-shadow: none !important;
+  border-radius: 0.25rem;
+  transition: none !important;
+}
+
+/* board windows: square-ish, flat title bar, a brighter border when focused */
+html[data-ui="classic"] .widget-window {
+  border-color: var(--border);
+  box-shadow: var(--shadow-lg);
+  transition: border-color 120ms ease;
+}
+
+html[data-ui="classic"] .widget-window:hover {
+  border-color: var(--input);
+}
+
+html[data-ui="classic"] .widget-window.is-active {
+  border-color: var(--ring);
+  box-shadow: var(--shadow-lg);
+}
+
+html[data-ui="classic"] .widget-titlebar {
+  height: 2rem;
+  padding-left: 0.625rem;
+  background: var(--card);
+}
+
+/* floating controls, menus, tooltips: solid panels */
+html[data-ui="classic"] .hud-glass {
+  background: color-mix(in srgb, var(--card) 90%, transparent);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  box-shadow: none;
+}
+
+html[data-ui="classic"] .menu-glass {
+  background: var(--card);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+html[data-ui="classic"] [role="menuitem"]:not(:disabled):not([aria-disabled="true"]):hover,
+html[data-ui="classic"] [role="menuitem"]:not(:disabled):not([aria-disabled="true"]):focus-visible {
+  background: var(--secondary);
+  color: var(--foreground);
+}
+
+html[data-ui="classic"] [role="menuitem"][data-danger]:not(:disabled):hover,
+html[data-ui="classic"] [role="menuitem"][data-danger]:not(:disabled):focus-visible {
+  background: color-mix(in srgb, var(--destructive) 12%, transparent);
+  color: var(--destructive);
+}
+
+html[data-ui="classic"] .menu-row-active {
+  background: var(--secondary) !important;
+  color: var(--foreground) !important;
+}
+
+html[data-ui="classic"] .menu-row-active .kbd {
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  border-color: var(--border);
+}
+
+/* the dock: the panel it had before */
+html[data-ui="classic"] .dock--minimal {
+  --dock-panel: color-mix(in srgb, var(--card) 92%, transparent) !important;
+  --dock-panel-highlight: transparent !important;
+  --dock-panel-shadow: 0 12px 30px -12px rgb(0 0 0 / 0.45) !important;
+}
+
+/* buttons */
+html[data-ui="classic"] .btn-tint {
+  background: transparent;
+  color: var(--foreground);
+  box-shadow: inset 0 0 0 1px var(--tint);
+}
+
+html[data-ui="classic"] .btn-tint:hover:not(:disabled) {
+  filter: none;
+  background: var(--tint-soft);
+}
+
+html[data-ui="classic"] .btn-soft {
+  background: var(--card);
+  color: color-mix(in srgb, var(--foreground) 92%, var(--background));
+  box-shadow: inset 0 0 0 1px var(--border);
+}
+
+html[data-ui="classic"] .btn-soft:hover:not(:disabled) {
+  background: var(--secondary);
+  color: var(--foreground);
+}
+
+html[data-ui="classic"] .btn-tint-soft {
+  background: transparent;
+  color: var(--muted-foreground);
+}
+
+html[data-ui="classic"] .btn-tint-soft:hover:not(:disabled) {
+  background: var(--secondary);
+  color: var(--foreground);
+}
+
+/* toasts: small framed notes */
+html[data-ui="classic"] .app-toast {
+  background: var(--card);
+  color: color-mix(in srgb, var(--foreground) 92%, var(--background));
+  border: 1px solid var(--input);
+  border-radius: 0.5rem;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 400;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: var(--shadow-lg);
+}
+
+html[data-ui="classic"] .app-toast--error {
+  border-color: color-mix(in srgb, var(--destructive) 40%, transparent);
+  color: var(--destructive);
+}
+
+html[data-ui="classic"] .row-selected {
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+html[data-ui="classic"] .bot-section {
+  border-radius: 0.375rem;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--border);
+}
+
+/* settings groups: framed cards */
+html[data-ui="classic"] .settings-card {
+  box-shadow: inset 0 0 0 1px var(--border);
+}
+
+/* switches: the small rectangle-ish toggle in the theme's primary colour */
+html[data-ui="classic"] .ios-switch {
+  width: 36px;
+  height: 20px;
+  padding: 2px;
+  background: var(--secondary);
+  box-shadow: inset 0 0 0 1px var(--border);
+  transition: background-color 120ms ease !important;
+}
+
+html[data-ui="classic"] .ios-switch[aria-checked="true"],
+html[data-ui="classic"] .ios-switch[data-on="true"] {
+  background: var(--tint);
+}
+
+html[data-ui="classic"] .ios-switch .ios-switch-knob {
+  width: 14px !important;
+  height: 14px;
+  background: var(--foreground);
+  box-shadow: none;
+  transition: transform 150ms ease;
+}
+
+html[data-ui="classic"] .ios-switch[aria-checked="true"] .ios-switch-knob,
+html[data-ui="classic"] .ios-switch[data-on="true"] .ios-switch-knob {
+  background: var(--tint-ink);
+  transform: translateX(16px) !important;
+}
+
+html[data-ui="classic"] .ios-switch--sm {
+  width: 28px;
+  height: 16px;
+}
+
+html[data-ui="classic"] .ios-switch--sm .ios-switch-knob {
+  width: 12px !important;
+  height: 12px;
+}
+
+html[data-ui="classic"] .ios-switch--sm[aria-checked="true"] .ios-switch-knob,
+html[data-ui="classic"] .ios-switch--sm[data-on="true"] .ios-switch-knob {
+  transform: translateX(12px) !important;
+}
+
+/* empty states: a quiet grey icon */
+html[data-ui="classic"] .empty-orb {
+  width: auto;
+  height: auto;
+  margin-bottom: 0;
+  background: none;
+  color: var(--ring);
+}

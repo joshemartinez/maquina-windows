@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-create-fs-item"
+description = "Enables the create_fs_item command without any pre-configured scope."
+commands.allow = ["create_fs_item"]
+
+[[permission]]
+identifier = "deny-create-fs-item"
+description = "Denies the create_fs_item command without any pre-configured scope."
+commands.deny = ["create_fs_item"]

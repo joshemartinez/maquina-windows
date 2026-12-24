@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-pty-set-persistent"
+description = "Enables the pty_set_persistent command without any pre-configured scope."
+commands.allow = ["pty_set_persistent"]
+
+[[permission]]
+identifier = "deny-pty-set-persistent"
+description = "Denies the pty_set_persistent command without any pre-configured scope."
+commands.deny = ["pty_set_persistent"]

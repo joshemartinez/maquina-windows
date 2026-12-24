@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-uvault-totp"
+description = "Enables the uvault_totp command without any pre-configured scope."
+commands.allow = ["uvault_totp"]
+
+[[permission]]
+identifier = "deny-uvault-totp"
+description = "Denies the uvault_totp command without any pre-configured scope."
+commands.deny = ["uvault_totp"]

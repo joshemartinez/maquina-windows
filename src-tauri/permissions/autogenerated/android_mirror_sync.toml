@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-android-mirror-sync"
+description = "Enables the android_mirror_sync command without any pre-configured scope."
+commands.allow = ["android_mirror_sync"]
+
+[[permission]]
+identifier = "deny-android-mirror-sync"
+description = "Denies the android_mirror_sync command without any pre-configured scope."
+commands.deny = ["android_mirror_sync"]

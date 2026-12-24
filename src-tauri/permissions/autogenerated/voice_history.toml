@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-voice-history"
+description = "Enables the voice_history command without any pre-configured scope."
+commands.allow = ["voice_history"]
+
+[[permission]]
+identifier = "deny-voice-history"
+description = "Denies the voice_history command without any pre-configured scope."
+commands.deny = ["voice_history"]

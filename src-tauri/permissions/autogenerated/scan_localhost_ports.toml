@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-scan-localhost-ports"
+description = "Enables the scan_localhost_ports command without any pre-configured scope."
+commands.allow = ["scan_localhost_ports"]
+
+[[permission]]
+identifier = "deny-scan-localhost-ports"
+description = "Denies the scan_localhost_ports command without any pre-configured scope."
+commands.deny = ["scan_localhost_ports"]

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-team-workflow-cancel"
+description = "Enables the team_workflow_cancel command without any pre-configured scope."
+commands.allow = ["team_workflow_cancel"]
+
+[[permission]]
+identifier = "deny-team-workflow-cancel"
+description = "Denies the team_workflow_cancel command without any pre-configured scope."
+commands.deny = ["team_workflow_cancel"]

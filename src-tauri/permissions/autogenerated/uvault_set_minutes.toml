@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-uvault-set-minutes"
+description = "Enables the uvault_set_minutes command without any pre-configured scope."
+commands.allow = ["uvault_set_minutes"]
+
+[[permission]]
+identifier = "deny-uvault-set-minutes"
+description = "Denies the uvault_set_minutes command without any pre-configured scope."
+commands.deny = ["uvault_set_minutes"]

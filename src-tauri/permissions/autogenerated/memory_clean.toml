@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-memory-clean"
+description = "Enables the memory_clean command without any pre-configured scope."
+commands.allow = ["memory_clean"]
+
+[[permission]]
+identifier = "deny-memory-clean"
+description = "Denies the memory_clean command without any pre-configured scope."
+commands.deny = ["memory_clean"]

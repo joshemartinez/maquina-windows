@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-agent-chat-integrations"
+description = "Enables the agent_chat_integrations command without any pre-configured scope."
+commands.allow = ["agent_chat_integrations"]
+
+[[permission]]
+identifier = "deny-agent-chat-integrations"
+description = "Denies the agent_chat_integrations command without any pre-configured scope."
+commands.deny = ["agent_chat_integrations"]

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-tts-local-benchmark"
+description = "Enables the tts_local_benchmark command without any pre-configured scope."
+commands.allow = ["tts_local_benchmark"]
+
+[[permission]]
+identifier = "deny-tts-local-benchmark"
+description = "Denies the tts_local_benchmark command without any pre-configured scope."
+commands.deny = ["tts_local_benchmark"]

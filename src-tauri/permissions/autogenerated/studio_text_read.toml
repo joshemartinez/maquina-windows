@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-studio-text-read"
+description = "Enables the studio_text_read command without any pre-configured scope."
+commands.allow = ["studio_text_read"]
+
+[[permission]]
+identifier = "deny-studio-text-read"
+description = "Denies the studio_text_read command without any pre-configured scope."
+commands.deny = ["studio_text_read"]

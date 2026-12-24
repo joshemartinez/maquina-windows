@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-team-wallet-disconnect"
+description = "Enables the team_wallet_disconnect command without any pre-configured scope."
+commands.allow = ["team_wallet_disconnect"]
+
+[[permission]]
+identifier = "deny-team-wallet-disconnect"
+description = "Denies the team_wallet_disconnect command without any pre-configured scope."
+commands.deny = ["team_wallet_disconnect"]

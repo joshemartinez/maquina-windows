@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-control-child-webview"
+description = "Enables the control_child_webview command without any pre-configured scope."
+commands.allow = ["control_child_webview"]
+
+[[permission]]
+identifier = "deny-control-child-webview"
+description = "Denies the control_child_webview command without any pre-configured scope."
+commands.deny = ["control_child_webview"]
